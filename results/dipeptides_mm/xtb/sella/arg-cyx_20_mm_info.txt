@@ -1,0 +1,129 @@
+molecule: arg-cyx_20_mm
+input_xyz: inputs/dipeptides_mm/arg-cyx_20_mm.xyz
+potential: xtb
+minimizer: minimizers/sella_wrapper.py
+status: failed
+error: Traceback (most recent call last):
+  File "<repository>/minimize_folder.py", line 294, in _work
+    info = run_one(
+           ^^^^^^^^
+  File "<repository>/minimize_folder.py", line 201, in run_one
+    returned_pos, returned_calls = minimize_func(
+                                   ^^^^^^^^^^^^^^
+  File "<repository>/minimizers/sella_wrapper.py", line 68, in minimize_func
+    for _ in opt.irun(fmax=0, steps=max_force_calls - 1):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/ase/optimize/optimize.py", line 344, in irun
+    self.step()
+  File "<environment>/lib/python3.12/site-packages/sella/optimize/optimize.py", line 376, in step
+    rho = self.pes.kick(s, ev, **self.diagkwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/sella/peswrapper.py", line 1210, in kick
+    ratio = PES.kick(self, dx, diag=diag, **diag_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/sella/peswrapper.py", line 574, in kick
+    dg_actual = self.get_g() - g_par
+                ^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/sella/peswrapper.py", line 480, in get_g
+    self._update()
+  File "<environment>/lib/python3.12/site-packages/sella/peswrapper.py", line 1225, in _update
+    if not PES._update(self, feval=feval):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/sella/peswrapper.py", line 439, in _update
+    f, g = self.eval()
+           ^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/sella/peswrapper.py", line 1111, in eval
+    f, g_cart = PES.eval(self)
+                ^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/sella/peswrapper.py", line 402, in eval
+    f = self.atoms.get_potential_energy()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/ase/atoms.py", line 1971, in get_potential_energy
+    energy = self._calc.get_potential_energy(self)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/ase/calculators/abc.py", line 25, in get_potential_energy
+    return self.get_property(name, atoms)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/ase/calculators/calculator.py", line 517, in get_property
+    self.calculate(atoms, [name], system_changes)
+  File "<repository>/minimizers/sella_wrapper.py", line 48, in calculate
+    energy_kj, forces_kj_nm = self.calc_func(pos_nm)
+                              ^^^^^^^^^^^^^^^^^^^^^^
+  File "<repository>/minimize_folder.py", line 187, in calc
+    energy, forces = system.compute(pos_arr)
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repository>/xtb_molecular_system.py", line 242, in compute
+    raise RuntimeError(
+RuntimeError: xtb exited with status 1: 26       1.0  T
+ 231    -71.0477176  0.692482E+00  0.460E+00    0.10       1.0  T
+ 232    -71.6526998 -0.604982E+00  0.277E+00    2.36       1.0  T
+ 233    -71.7234211 -0.707213E-01  0.117E+00    2.90       1.0  T
+ 234    -71.7367410 -0.133199E-01  0.520E-01    1.16       1.0  T
+ 235    -71.7412791 -0.453801E-02  0.106E-01    0.19       1.0  T
+ 236    -71.6144614  0.126818E+00  0.193E+00    0.03       1.0  T
+ 237    -71.7203645 -0.105903E+00  0.128E+00    3.07       1.0  T
+ 238    -71.7361265 -0.157621E-01  0.569E-01    1.32       1.0  T
+ 239    -71.7403273 -0.420074E-02  0.204E-01    0.25       1.0  T
+ 240    -70.9935182  0.746809E+00  0.479E+00    0.12       1.0  T
+ 241    -71.6470700 -0.653552E+00  0.286E+00    2.18       1.0  T
+ 242    -71.7227365 -0.756666E-01  0.119E+00    2.95       1.0  T
+ 243    -71.7366157 -0.138792E-01  0.529E-01    1.19       1.0  T
+ 244    -71.7411071 -0.449135E-02  0.128E-01    0.20       1.0  T
+ 245    -71.4918945  0.249213E+00  0.272E+00    0.02       1.0  T
+ 246    -71.7050521 -0.213158E+00  0.172E+00    3.58       1.0  T
+ 247    -71.7329565 -0.279044E-01  0.762E-01    1.98       1.0  T
+ 248    -71.7388625 -0.590603E-02  0.332E-01    0.52       1.0  T
+ 249    -71.1409978  0.597865E+00  0.427E+00    0.08       1.0  T
+ 250    -71.6632531 -0.522255E+00  0.259E+00    2.69       1.0  T
+
+   *** convergence criteria cannot be satisfied within 250 iterations ***
+
+         #    Occupation            Energy/Eh            Energy/eV
+      -------------------------------------------------------------
+         1        2.0000           -0.7384567             -20.0944
+       ...           ...                  ...                  ...
+        57        2.0000           -0.4040766             -10.9955
+        58        2.0000           -0.4004250             -10.8961
+        59        2.0000           -0.3940876             -10.7237
+        60        2.0000           -0.3873315             -10.5398
+        61        2.0000           -0.3846432             -10.4667
+        62        2.0000           -0.3374723              -9.1831
+        63        2.0000           -0.3296244              -8.9695 (HOMO)
+        64                         -0.2308599              -6.2820 (LUMO)
+        65                         -0.2109545              -5.7404
+        66                         -0.2049572              -5.5772
+        67                         -0.1981928              -5.3931
+        68                         -0.1144338              -3.1139
+       ...                                ...                  ...
+       117                          0.6517990              17.7364
+      -------------------------------------------------------------
+                  HL-Gap            0.0987644 Eh            2.6875 eV
+             Fermi-level           -0.2802421 Eh           -7.6258 eV
+
+ SCC (total)                   0 d,  0 h,  0 min,  1.026 sec
+ SCC setup                      ...        0 min,  0.000 sec (  0.037%)
+ Dispersion                     ...        0 min,  0.001 sec (  0.079%)
+ classical contributions        ...        0 min,  0.000 sec (  0.020%)
+ integral evaluation            ...        0 min,  0.012 sec (  1.212%)
+ iterations                     ...        0 min,  0.954 sec ( 92.959%)
+ molecular gradient             ...        0 min,  0.058 sec (  5.639%)
+ printout                       ...        0 min,  0.001 sec (  0.051%)
+
+########################################################################
+[ERROR] Program stopped due to fatal error
+-3- Single point calculation terminated
+-2- xtb_calculator_singlepoint: Electronic structure method terminated
+-1- scf: Self consistent charge iterator did not converge
+########################################################################
+stderr:
+abnormal termination of xtb
+ERROR STOP 
+
+Error termination. Backtrace:
+#0  0x7f6804ec37b5 in ???
+#1  0x55cafe50fdf9 in ???
+#2  0x55cafe4fe224 in ???
+#3  0x7f6804566d8f in ???
+#4  0x7f6804566e3f in ???
+#5  0x55cafe4fe2c8 in ???
+

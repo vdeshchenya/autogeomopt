@@ -1,0 +1,83 @@
+<?xml version="1.0" ?>
+<System openmmVersion="8.5.2" type="System" version="1">
+	<PeriodicBoxVectors>
+		<A x="2" y="0" z="0"/>
+		<B x="0" y="2" z="0"/>
+		<C x="0" y="0" z="2"/>
+	</PeriodicBoxVectors>
+	<Particles>
+		<Particle mass="18.99840325"/>
+		<Particle mass="79.9041"/>
+		<Particle mass="12.01078"/>
+		<Particle mass="12.01078"/>
+		<Particle mass="1.007947"/>
+		<Particle mass="1.007947"/>
+	</Particles>
+	<Constraints/>
+	<Forces>
+		<Force alpha="0" cutoff=".9" dispersionCorrection="1" ewaldTolerance=".0005" exceptionsUsePeriodic="0" forceGroup="0" includeDirectSpace="1" ljAlpha="0" ljnx="0" ljny="0" ljnz="0" method="0" name="Nonbonded force" nx="0" ny="0" nz="0" recipForceGroup="-1" rfDielectric="78.3" switchingDistance=".8" type="NonbondedForce" useSwitchingFunction="1" version="4">
+			<GlobalParameters/>
+			<ParticleOffsets/>
+			<ExceptionOffsets/>
+			<Particles>
+				<Particle eps=".255224" q="-.16325121807555357" sig=".31181455134911873"/>
+				<Particle eps="1.4054275588236034" q="-.05461812081436316" sig=".3500314975216958"/>
+				<Particle eps=".43228491513144485" q=".08568066669007142" sig=".34890324369885395"/>
+				<Particle eps=".43228491513144485" q="-.1818012415120999" sig=".34890324369885395"/>
+				<Particle eps=".07369612800482937" q=".13760248137017092" sig=".24424975589396117"/>
+				<Particle eps=".07369612800482937" q=".17638743234177431" sig=".24424975589396117"/>
+			</Particles>
+			<Exceptions>
+				<Exception eps=".299457360601303" p1="0" p2="1" q=".007430395626321561" sig=".3309230244354073"/>
+				<Exception eps="0" p1="0" p2="2" q="0" sig="1"/>
+				<Exception eps="0" p1="1" p2="2" q="0" sig="1"/>
+				<Exception eps="0" p1="0" p2="3" q="0" sig="1"/>
+				<Exception eps="0" p1="1" p2="3" q="0" sig="1"/>
+				<Exception eps="0" p1="2" p2="3" q="0" sig="1"/>
+				<Exception eps="0" p1="0" p2="4" q="0" sig="1"/>
+				<Exception eps=".1609150158286814" p1="1" p2="4" q="-.00626299079294294" sig=".2971406267078285"/>
+				<Exception eps="0" p1="2" p2="4" q="0" sig="1"/>
+				<Exception eps="0" p1="3" p2="4" q="0" sig="1"/>
+				<Exception eps=".06857299135575276" p1="0" p2="5" q="-.02399621931821844" sig=".27803215362153993"/>
+				<Exception eps="0" p1="1" p2="5" q="0" sig="1"/>
+				<Exception eps="0" p1="2" p2="5" q="0" sig="1"/>
+				<Exception eps="0" p1="3" p2="5" q="0" sig="1"/>
+				<Exception eps=".036848064002414686" p1="4" p2="5" q=".020226123643142024" sig=".24424975589396117"/>
+			</Exceptions>
+		</Force>
+		<Force forceGroup="0" name="PeriodicTorsionForce" type="PeriodicTorsionForce" usesPeriodic="0" version="2">
+			<Torsions>
+				<Torsion k="17.96916609436199" p1="0" p2="2" p3="3" p4="1" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="17.96916609436199" p1="0" p2="2" p3="3" p4="5" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="17.96916609436199" p1="1" p2="3" p3="2" p4="4" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="17.96916609436199" p1="4" p2="2" p3="3" p4="5" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="14.144246018204909" p1="2" p2="0" p3="3" p4="4" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="14.144246018204909" p1="2" p2="3" p3="4" p4="0" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="14.144246018204909" p1="2" p2="4" p3="0" p4="3" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="14.144246018204909" p1="3" p2="1" p3="2" p4="5" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="14.144246018204909" p1="3" p2="2" p3="5" p4="1" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="14.144246018204909" p1="3" p2="5" p3="1" p4="2" periodicity="2" phase="3.141592653589793"/>
+			</Torsions>
+		</Force>
+		<Force forceGroup="0" name="HarmonicAngleForce" type="HarmonicAngleForce" usesPeriodic="0" version="2">
+			<Angles>
+				<Angle a="2.1448319390914405" k="411.40592596611515" p1="0" p2="2" p3="3"/>
+				<Angle a="2.056450997949977" k="202.28180897253614" p1="0" p2="2" p3="4"/>
+				<Angle a="2.1448319390914405" k="411.40592596611515" p1="1" p2="3" p3="2"/>
+				<Angle a="2.056450997949977" k="202.28180897253614" p1="1" p2="3" p3="5"/>
+				<Angle a="2.056450997949977" k="202.28180897253614" p1="2" p2="3" p3="5"/>
+				<Angle a="2.056450997949977" k="202.28180897253614" p1="3" p2="2" p3="4"/>
+			</Angles>
+		</Force>
+		<Force forceGroup="0" name="HarmonicBondForce" type="HarmonicBondForce" usesPeriodic="0" version="2">
+			<Bonds>
+				<Bond d=".13547480805929998" k="297151.66610332706" p1="0" p2="2"/>
+				<Bond d=".19060044623539998" k="121806.28519941153" p1="1" p2="3"/>
+				<Bond d=".1365993605152" k="381476.4283654815" p1="2" p2="3"/>
+				<Bond d=".1086635786448" k="334487.95230689336" p1="2" p2="4"/>
+				<Bond d=".1086635786448" k="334487.95230689336" p1="3" p2="5"/>
+			</Bonds>
+		</Force>
+		<Force forceGroup="0" frequency="1" name="CMMotionRemover" type="CMMotionRemover" version="1"/>
+	</Forces>
+</System>

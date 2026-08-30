@@ -1,0 +1,13 @@
+molecule: 135125478_7
+input_xyz: inputs/test/135125478_7.xyz
+potential: xtb
+minimizer: minimizers/autosella_h.py
+status: failed
+error: Traceback (most recent call last):
+  File "<repository>/minimize_folder.py", line 294, in _work
+    info = run_one(
+           ^^^^^^^^
+  File "<repository>/minimize_folder.py", line 214, in run_one
+    raise RuntimeError(
+RuntimeError: force-call mismatch: counted=10, returned=14
+

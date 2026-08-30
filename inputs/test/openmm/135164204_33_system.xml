@@ -1,0 +1,213 @@
+<?xml version="1.0" ?>
+<System openmmVersion="8.5.2" type="System" version="1">
+	<PeriodicBoxVectors>
+		<A x="2" y="0" z="0"/>
+		<B x="0" y="2" z="0"/>
+		<C x="0" y="0" z="2"/>
+	</PeriodicBoxVectors>
+	<Particles>
+		<Particle mass="15.99943"/>
+		<Particle mass="32.0655"/>
+		<Particle mass="12.01078"/>
+		<Particle mass="14.00672"/>
+		<Particle mass="14.00672"/>
+		<Particle mass="12.01078"/>
+		<Particle mass="12.01078"/>
+		<Particle mass="1.007947"/>
+		<Particle mass="1.007947"/>
+		<Particle mass="1.007947"/>
+		<Particle mass="1.007947"/>
+		<Particle mass="1.007947"/>
+		<Particle mass="1.007947"/>
+	</Particles>
+	<Constraints/>
+	<Forces>
+		<Force alpha="0" cutoff=".9" dispersionCorrection="1" ewaldTolerance=".0005" exceptionsUsePeriodic="0" forceGroup="0" includeDirectSpace="1" ljAlpha="0" ljnx="0" ljny="0" ljnz="0" method="0" name="Nonbonded force" nx="0" ny="0" nz="0" recipForceGroup="-1" rfDielectric="78.3" switchingDistance=".8" type="NonbondedForce" useSwitchingFunction="1" version="4">
+			<GlobalParameters/>
+			<ParticleOffsets/>
+			<ExceptionOffsets/>
+			<Particles>
+				<Particle eps=".9395611736136456" q="-.5350591454368371" sig=".3032495809281765"/>
+				<Particle eps="1.046" q=".6334568944114906" sig=".3563594872561357"/>
+				<Particle eps=".43228491513144485" q=".049819187476084784" sig=".34890324369885395"/>
+				<Particle eps=".4292594481741016" q="-.6737293515067834" sig=".32880617259183825"/>
+				<Particle eps=".4292594481741016" q="-.6737293515067834" sig=".32880617259183825"/>
+				<Particle eps=".5044644278506009" q=".12829517687742525" sig=".33879710734289814"/>
+				<Particle eps=".5044644278506009" q=".12829517687742525" sig=".33879710734289814"/>
+				<Particle eps=".058024106682368404" q=".37922037507479006" sig=".11592764057959054"/>
+				<Particle eps=".058024106682368404" q=".37922037507479006" sig=".11592764057959054"/>
+				<Particle eps=".07916117199426585" q=".04605266566459949" sig=".25586037672254885"/>
+				<Particle eps=".07916117199426585" q=".04605266566459949" sig=".25586037672254885"/>
+				<Particle eps=".07916117199426585" q=".04605266566459949" sig=".25586037672254885"/>
+				<Particle eps=".07916117199426585" q=".04605266566459949" sig=".25586037672254885"/>
+			</Particles>
+			<Exceptions>
+				<Exception eps="0" p1="0" p2="1" q="0" sig="1"/>
+				<Exception eps="0" p1="0" p2="2" q="0" sig="1"/>
+				<Exception eps="0" p1="1" p2="2" q="0" sig="1"/>
+				<Exception eps=".31753563221755315" p1="0" p2="3" q=".30040420921542876" sig=".3160278767600074"/>
+				<Exception eps="0" p1="1" p2="3" q="0" sig="1"/>
+				<Exception eps="0" p1="2" p2="3" q="0" sig="1"/>
+				<Exception eps=".31753563221755315" p1="0" p2="4" q=".30040420921542876" sig=".3160278767600074"/>
+				<Exception eps="0" p1="1" p2="4" q="0" sig="1"/>
+				<Exception eps="0" p1="2" p2="4" q="0" sig="1"/>
+				<Exception eps="0" p1="3" p2="4" q="0" sig="1"/>
+				<Exception eps=".36320441611155024" p1="1" p2="5" q=".06772455359124659" sig=".34757829729951695"/>
+				<Exception eps="0" p1="2" p2="5" q="0" sig="1"/>
+				<Exception eps="0" p1="3" p2="5" q="0" sig="1"/>
+				<Exception eps="0" p1="4" p2="5" q="0" sig="1"/>
+				<Exception eps=".36320441611155024" p1="1" p2="6" q=".06772455359124659" sig=".34757829729951695"/>
+				<Exception eps="0" p1="2" p2="6" q="0" sig="1"/>
+				<Exception eps="0" p1="3" p2="6" q="0" sig="1"/>
+				<Exception eps="0" p1="4" p2="6" q="0" sig="1"/>
+				<Exception eps="0" p1="5" p2="6" q="0" sig="1"/>
+				<Exception eps=".12317996548724691" p1="1" p2="7" q=".2001831342356903" sig=".23614356391786312"/>
+				<Exception eps="0" p1="2" p2="7" q="0" sig="1"/>
+				<Exception eps="0" p1="3" p2="7" q="0" sig="1"/>
+				<Exception eps=".07891038590589433" p1="4" p2="7" q="-.21290991447256483" sig=".2223669065857144"/>
+				<Exception eps="0" p1="5" p2="7" q="0" sig="1"/>
+				<Exception eps=".08554399128381725" p1="6" p2="7" q=".04054345424483138" sig=".22736237396124434"/>
+				<Exception eps=".12317996548724691" p1="1" p2="8" q=".2001831342356903" sig=".23614356391786312"/>
+				<Exception eps="0" p1="2" p2="8" q="0" sig="1"/>
+				<Exception eps=".07891038590589433" p1="3" p2="8" q="-.21290991447256483" sig=".2223669065857144"/>
+				<Exception eps="0" p1="4" p2="8" q="0" sig="1"/>
+				<Exception eps=".08554399128381725" p1="5" p2="8" q=".04054345424483138" sig=".22736237396124434"/>
+				<Exception eps="0" p1="6" p2="8" q="0" sig="1"/>
+				<Exception eps=".09249348695617292" p1="2" p2="9" q=".001911921987021969" sig=".30238181021070143"/>
+				<Exception eps="0" p1="3" p2="9" q="0" sig="1"/>
+				<Exception eps=".09216924786374481" p1="4" p2="9" q="-.02585586047677354" sig=".29233327465719355"/>
+				<Exception eps="0" p1="5" p2="9" q="0" sig="1"/>
+				<Exception eps="0" p1="6" p2="9" q="0" sig="1"/>
+				<Exception eps=".033886783149542965" p1="7" p2="9" q=".014553424288187303" sig=".1858940086510697"/>
+				<Exception eps=".09249348695617292" p1="2" p2="10" q=".001911921987021969" sig=".30238181021070143"/>
+				<Exception eps="0" p1="3" p2="10" q="0" sig="1"/>
+				<Exception eps=".09216924786374481" p1="4" p2="10" q="-.02585586047677354" sig=".29233327465719355"/>
+				<Exception eps="0" p1="5" p2="10" q="0" sig="1"/>
+				<Exception eps="0" p1="6" p2="10" q="0" sig="1"/>
+				<Exception eps=".033886783149542965" p1="7" p2="10" q=".014553424288187303" sig=".1858940086510697"/>
+				<Exception eps="0" p1="9" p2="10" q="0" sig="1"/>
+				<Exception eps=".09249348695617292" p1="2" p2="11" q=".001911921987021969" sig=".30238181021070143"/>
+				<Exception eps=".09216924786374481" p1="3" p2="11" q="-.02585586047677354" sig=".29233327465719355"/>
+				<Exception eps="0" p1="4" p2="11" q="0" sig="1"/>
+				<Exception eps="0" p1="5" p2="11" q="0" sig="1"/>
+				<Exception eps="0" p1="6" p2="11" q="0" sig="1"/>
+				<Exception eps=".033886783149542965" p1="8" p2="11" q=".014553424288187303" sig=".1858940086510697"/>
+				<Exception eps=".039580585997132926" p1="9" p2="11" q=".0017673733456087892" sig=".25586037672254885"/>
+				<Exception eps=".039580585997132926" p1="10" p2="11" q=".0017673733456087892" sig=".25586037672254885"/>
+				<Exception eps=".09249348695617292" p1="2" p2="12" q=".001911921987021969" sig=".30238181021070143"/>
+				<Exception eps=".09216924786374481" p1="3" p2="12" q="-.02585586047677354" sig=".29233327465719355"/>
+				<Exception eps="0" p1="4" p2="12" q="0" sig="1"/>
+				<Exception eps="0" p1="5" p2="12" q="0" sig="1"/>
+				<Exception eps="0" p1="6" p2="12" q="0" sig="1"/>
+				<Exception eps=".033886783149542965" p1="8" p2="12" q=".014553424288187303" sig=".1858940086510697"/>
+				<Exception eps=".039580585997132926" p1="9" p2="12" q=".0017673733456087892" sig=".25586037672254885"/>
+				<Exception eps=".039580585997132926" p1="10" p2="12" q=".0017673733456087892" sig=".25586037672254885"/>
+				<Exception eps="0" p1="11" p2="12" q="0" sig="1"/>
+			</Exceptions>
+		</Force>
+		<Force forceGroup="0" name="PeriodicTorsionForce" type="PeriodicTorsionForce" usesPeriodic="0" version="2">
+			<Torsions>
+				<Torsion k="0" p1="0" p2="1" p3="2" p4="3" periodicity="1" phase="0"/>
+				<Torsion k="0" p1="0" p2="1" p3="2" p4="4" periodicity="1" phase="0"/>
+				<Torsion k="6.90206552023844" p1="1" p2="2" p3="3" p4="5" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="6.90206552023844" p1="1" p2="2" p3="3" p4="7" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="6.90206552023844" p1="1" p2="2" p3="4" p4="6" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="6.90206552023844" p1="1" p2="2" p3="4" p4="8" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="-.8018352483616272" p1="2" p2="3" p3="5" p4="6" periodicity="4" phase="3.141592653589793"/>
+				<Torsion k="-.5894290281759385" p1="2" p2="3" p3="5" p4="6" periodicity="3" phase="3.141592653589793"/>
+				<Torsion k="1.098396864127088" p1="2" p2="3" p3="5" p4="6" periodicity="2" phase="0"/>
+				<Torsion k="-1.6891582536665903" p1="2" p2="3" p3="5" p4="6" periodicity="1" phase="0"/>
+				<Torsion k="1.007005084051072" p1="2" p2="3" p3="5" p4="9" periodicity="2" phase="0"/>
+				<Torsion k="1.0131314661290176" p1="2" p2="3" p3="5" p4="9" periodicity="3" phase="0"/>
+				<Torsion k="1.007005084051072" p1="2" p2="3" p3="5" p4="10" periodicity="2" phase="0"/>
+				<Torsion k="1.0131314661290176" p1="2" p2="3" p3="5" p4="10" periodicity="3" phase="0"/>
+				<Torsion k="-.8018352483616272" p1="2" p2="4" p3="6" p4="5" periodicity="4" phase="3.141592653589793"/>
+				<Torsion k="-.5894290281759385" p1="2" p2="4" p3="6" p4="5" periodicity="3" phase="3.141592653589793"/>
+				<Torsion k="1.098396864127088" p1="2" p2="4" p3="6" p4="5" periodicity="2" phase="0"/>
+				<Torsion k="-1.6891582536665903" p1="2" p2="4" p3="6" p4="5" periodicity="1" phase="0"/>
+				<Torsion k="1.007005084051072" p1="2" p2="4" p3="6" p4="11" periodicity="2" phase="0"/>
+				<Torsion k="1.0131314661290176" p1="2" p2="4" p3="6" p4="11" periodicity="3" phase="0"/>
+				<Torsion k="1.007005084051072" p1="2" p2="4" p3="6" p4="12" periodicity="2" phase="0"/>
+				<Torsion k="1.0131314661290176" p1="2" p2="4" p3="6" p4="12" periodicity="3" phase="0"/>
+				<Torsion k="6.90206552023844" p1="3" p2="2" p3="4" p4="6" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="6.90206552023844" p1="3" p2="2" p3="4" p4="8" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k=".65855850825412" p1="3" p2="5" p3="6" p4="4" periodicity="3" phase="0"/>
+				<Torsion k=".65855850825412" p1="3" p2="5" p3="6" p4="11" periodicity="3" phase="0"/>
+				<Torsion k=".65855850825412" p1="3" p2="5" p3="6" p4="12" periodicity="3" phase="0"/>
+				<Torsion k="6.90206552023844" p1="4" p2="2" p3="3" p4="5" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="6.90206552023844" p1="4" p2="2" p3="3" p4="7" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k=".65855850825412" p1="4" p2="6" p3="5" p4="9" periodicity="3" phase="0"/>
+				<Torsion k=".65855850825412" p1="4" p2="6" p3="5" p4="10" periodicity="3" phase="0"/>
+				<Torsion k="1.007005084051072" p1="5" p2="6" p3="4" p4="8" periodicity="2" phase="0"/>
+				<Torsion k="1.0131314661290176" p1="5" p2="6" p3="4" p4="8" periodicity="3" phase="0"/>
+				<Torsion k="1.007005084051072" p1="6" p2="5" p3="3" p4="7" periodicity="2" phase="0"/>
+				<Torsion k="1.0131314661290176" p1="6" p2="5" p3="3" p4="7" periodicity="3" phase="0"/>
+				<Torsion k="1.007005084051072" p1="7" p2="3" p3="5" p4="9" periodicity="2" phase="0"/>
+				<Torsion k="1.0131314661290176" p1="7" p2="3" p3="5" p4="9" periodicity="3" phase="0"/>
+				<Torsion k="1.007005084051072" p1="7" p2="3" p3="5" p4="10" periodicity="2" phase="0"/>
+				<Torsion k="1.0131314661290176" p1="7" p2="3" p3="5" p4="10" periodicity="3" phase="0"/>
+				<Torsion k="1.007005084051072" p1="8" p2="4" p3="6" p4="11" periodicity="2" phase="0"/>
+				<Torsion k="1.0131314661290176" p1="8" p2="4" p3="6" p4="11" periodicity="3" phase="0"/>
+				<Torsion k="1.007005084051072" p1="8" p2="4" p3="6" p4="12" periodicity="2" phase="0"/>
+				<Torsion k="1.0131314661290176" p1="8" p2="4" p3="6" p4="12" periodicity="3" phase="0"/>
+				<Torsion k="1.0008524355503976" p1="9" p2="5" p3="6" p4="11" periodicity="3" phase="0"/>
+				<Torsion k="1.0008524355503976" p1="9" p2="5" p3="6" p4="12" periodicity="3" phase="0"/>
+				<Torsion k="1.0008524355503976" p1="10" p2="5" p3="6" p4="11" periodicity="3" phase="0"/>
+				<Torsion k="1.0008524355503976" p1="10" p2="5" p3="6" p4="12" periodicity="3" phase="0"/>
+				<Torsion k="14.144246018204909" p1="2" p2="1" p3="3" p4="4" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="14.144246018204909" p1="2" p2="3" p3="4" p4="1" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="14.144246018204909" p1="2" p2="4" p3="1" p4="3" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="1.0520193269088376" p1="3" p2="2" p3="5" p4="7" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="1.0520193269088376" p1="3" p2="5" p3="7" p4="2" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="1.0520193269088376" p1="3" p2="7" p3="2" p4="5" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="1.0520193269088376" p1="4" p2="2" p3="6" p4="8" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="1.0520193269088376" p1="4" p2="6" p3="8" p4="2" periodicity="2" phase="3.141592653589793"/>
+				<Torsion k="1.0520193269088376" p1="4" p2="8" p3="2" p4="6" periodicity="2" phase="3.141592653589793"/>
+			</Torsions>
+		</Force>
+		<Force forceGroup="0" name="HarmonicAngleForce" type="HarmonicAngleForce" usesPeriodic="0" version="2">
+			<Angles>
+				<Angle a="1.8399407084413488" k="1030.327251544112" p1="0" p2="1" p3="2"/>
+				<Angle a="2.208905232253667" k="222.15444937177824" p1="1" p2="2" p3="3"/>
+				<Angle a="2.208905232253667" k="222.15444937177824" p1="1" p2="2" p3="4"/>
+				<Angle a="2.0188631738361913" k="466.49171294524643" p1="2" p2="3" p3="5"/>
+				<Angle a="2.0446775737181633" k="538.1584277467432" p1="2" p2="3" p3="7"/>
+				<Angle a="2.0188631738361913" k="466.49171294524643" p1="2" p2="4" p3="6"/>
+				<Angle a="2.0446775737181633" k="538.1584277467432" p1="2" p2="4" p3="8"/>
+				<Angle a="1.9221545716374058" k="777.1037238048473" p1="3" p2="2" p3="4"/>
+				<Angle a="1.9221545716374058" k="777.1037238048473" p1="3" p2="5" p3="6"/>
+				<Angle a="1.9137632227721684" k="417.1119631909894" p1="3" p2="5" p3="9"/>
+				<Angle a="1.9137632227721684" k="417.1119631909894" p1="3" p2="5" p3="10"/>
+				<Angle a="1.9221545716374058" k="777.1037238048473" p1="4" p2="6" p3="5"/>
+				<Angle a="1.9137632227721684" k="417.1119631909894" p1="4" p2="6" p3="11"/>
+				<Angle a="1.9137632227721684" k="417.1119631909894" p1="4" p2="6" p3="12"/>
+				<Angle a="2.0446775737181633" k="538.1584277467432" p1="5" p2="3" p3="7"/>
+				<Angle a="1.9137632227721684" k="417.1119631909894" p1="5" p2="6" p3="11"/>
+				<Angle a="1.9137632227721684" k="417.1119631909894" p1="5" p2="6" p3="12"/>
+				<Angle a="2.0446775737181633" k="538.1584277467432" p1="6" p2="4" p3="8"/>
+				<Angle a="1.9137632227721684" k="417.1119631909894" p1="6" p2="5" p3="9"/>
+				<Angle a="1.9137632227721684" k="417.1119631909894" p1="6" p2="5" p3="10"/>
+				<Angle a="1.8850428776126391" k="164.98310955456407" p1="9" p2="5" p3="10"/>
+				<Angle a="1.8850428776126391" k="164.98310955456407" p1="11" p2="6" p3="12"/>
+			</Angles>
+		</Force>
+		<Force forceGroup="0" name="HarmonicBondForce" type="HarmonicBondForce" usesPeriodic="0" version="2">
+			<Bonds>
+				<Bond d=".1533176348507" k="408889.15266435005" p1="0" p2="1"/>
+				<Bond d=".15902232583599998" k="250304.8829658264" p1="1" p2="2"/>
+				<Bond d=".1389102014851" k="261095.9839346936" p1="2" p2="3"/>
+				<Bond d=".1389102014851" k="261095.9839346936" p1="2" p2="4"/>
+				<Bond d=".1455998757608" k="177013.14003271906" p1="3" p2="5"/>
+				<Bond d=".10141686237289999" k="412534.90914919897" p1="3" p2="7"/>
+				<Bond d=".1455998757608" k="177013.14003271906" p1="4" p2="6"/>
+				<Bond d=".10141686237289999" k="412534.90914919897" p1="4" p2="8"/>
+				<Bond d=".1525970013793" k="191596.16303465402" p1="5" p2="6"/>
+				<Bond d=".1092445809108" k="284832.6804974164" p1="5" p2="9"/>
+				<Bond d=".1092445809108" k="284832.6804974164" p1="5" p2="10"/>
+				<Bond d=".1092445809108" k="284832.6804974164" p1="6" p2="11"/>
+				<Bond d=".1092445809108" k="284832.6804974164" p1="6" p2="12"/>
+			</Bonds>
+		</Force>
+		<Force forceGroup="0" frequency="1" name="CMMotionRemover" type="CMMotionRemover" version="1"/>
+	</Forces>
+</System>

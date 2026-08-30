@@ -1,0 +1,5 @@
+{
+  "constraints": null,
+  "forcefield": "openff_unconstrained-2.3.0.offxml",
+  "nonbonded_method": "NoCutoff"
+}

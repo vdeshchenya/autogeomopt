@@ -1,0 +1,86 @@
+molecule: 135064957_55
+input_xyz: inputs/test/135064957_55.xyz
+potential: xtb
+minimizer: minimizers/sella_wrapper.py
+status: failed
+error: Traceback (most recent call last):
+  File "<repository>/minimize_folder.py", line 294, in _work
+    info = run_one(
+           ^^^^^^^^
+  File "<repository>/minimize_folder.py", line 198, in run_one
+    initial_energy_kj = system.compute(initial_pos)[0]
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repository>/xtb_molecular_system.py", line 242, in compute
+    raise RuntimeError(
+RuntimeError: xtb exited with status 1: 69987E+00  0.255E+02    4.00       1.0  T
+ 231    -15.1817157  0.219463E+00  0.434E+01    1.33       1.0  T
+ 232    -15.6966770 -0.514961E+00  0.308E+02    1.78       1.0  T
+ 233    -16.3453368 -0.648660E+00  0.733E+01    1.73       1.0  T
+ 234    -16.9895386 -0.644202E+00  0.276E+01    3.51       1.0  T
+ 235    -15.3022064  0.168733E+01  0.403E+01    3.43       1.0  T
+ 236    -16.5437617 -0.124156E+01  0.166E+02    1.84       1.0  T
+ 237    -16.4390234  0.104738E+00  0.494E+01    2.82       1.0  T
+ 238    -16.2478655  0.191158E+00  0.413E+01    3.77       1.0  T
+ 239    -14.6141427  0.163372E+01  0.660E+01    0.92       1.0  T
+ 240    -16.5286031 -0.191446E+01  0.146E+02    2.07       1.0  T
+ 241    -14.7597721  0.176883E+01  0.592E+01    1.95       1.0  T
+ 242    -16.4132451 -0.165347E+01  0.196E+02    1.94       1.0  T
+ 243    -15.7273660  0.685879E+00  0.149E+02    1.76       1.0  T
+ 244    -14.9041238  0.823242E+00  0.887E+01    3.07       1.0  T
+ 245    -15.5058598 -0.601736E+00  0.207E+02    3.09       1.0  T
+ 246    -14.6448792  0.860981E+00  0.666E+01    1.59       1.0  T
+ 247    -16.4785242 -0.183364E+01  0.678E+01    1.77       1.0  T
+ 248    -16.5181585 -0.396343E-01  0.166E+02    1.75       1.0  T
+ 249    -16.6713781 -0.153220E+00  0.511E+01    3.13       1.0  T
+ 250    -16.3203684  0.351010E+00  0.200E+02    1.67       1.0  T
+
+   *** convergence criteria cannot be satisfied within 250 iterations ***
+
+         #    Occupation            Energy/Eh            Energy/eV
+      -------------------------------------------------------------
+         1        2.0000           -4.8099717            -130.8860
+       ...           ...                  ...                  ...
+         7        2.0000            0.4169593              11.3460
+         8        2.0000            0.5504621              14.9788
+         9        2.0000            0.5964506              16.2302
+        10        2.0000            0.9874812              26.8707
+        11        2.0000            1.0541061              28.6837
+        12        2.0000            1.0828588              29.4661
+        13        2.0000            1.2909843              35.1295 (HOMO)
+        14                          1.3523654              36.7997 (LUMO)
+        15                          1.5672205              42.6462
+        16                          1.6118346              43.8603
+        17                          1.6288769              44.3240
+        18                          1.6741589              45.5562
+       ...                                ...                  ...
+        21                          2.5986085              70.7117
+      -------------------------------------------------------------
+                  HL-Gap            0.0613811 Eh            1.6703 eV
+             Fermi-level            1.3216748 Eh           35.9646 eV
+
+ SCC (total)                   0 d,  0 h,  0 min,  0.190 sec
+ SCC setup                      ...        0 min,  0.000 sec (  0.069%)
+ Dispersion                     ...        0 min,  0.000 sec (  0.009%)
+ classical contributions        ...        0 min,  0.000 sec (  0.006%)
+ integral evaluation            ...        0 min,  0.025 sec ( 13.426%)
+ iterations                     ...        0 min,  0.163 sec ( 85.803%)
+ molecular gradient             ...        0 min,  0.001 sec (  0.519%)
+ printout                       ...        0 min,  0.000 sec (  0.159%)
+
+########################################################################
+[ERROR] Program stopped due to fatal error
+-3- Single point calculation terminated
+-2- xtb_calculator_singlepoint: Electronic structure method terminated
+-1- scf: Self consistent charge iterator did not converge
+########################################################################
+stderr:
+abnormal termination of xtb
+ERROR STOP 
+
+Error termination. Backtrace:
+#0  0x7f61fecdb7b5 in ???
+#1  0x55e8c0993df9 in ???
+#2  0x55e8c0982224 in ???
+#3  0x7f61fe346082 in ???
+#4  0x55e8c09822c8 in ???
+
