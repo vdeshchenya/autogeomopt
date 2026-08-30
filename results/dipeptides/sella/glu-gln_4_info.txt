@@ -1,0 +1,23 @@
+molecule: glu-gln_4
+input_xyz: inputs/dipeptides/glu-gln_4.xyz
+final_xyz: results/dipeptides/sella/glu-gln_4_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -3093491.536931497045
+final_energy_kj_mol: -3093812.590905095916
+delta_energy_kj_mol: -321.053973598871
+initial_energy_hartree: -1178.248699948138
+final_energy_hartree: -1178.370982948589
+delta_energy_hartree: -0.122283000451
+elapsed_seconds: 875.6
+elapsed_seconds_per_step: 22.5

@@ -1,0 +1,23 @@
+molecule: hid-lyn_17
+input_xyz: inputs/dipeptides/hid-lyn_17.xyz
+final_xyz: results/dipeptides/autosella_h/hid-lyn_17_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -2995999.358381517231
+final_energy_kj_mol: -2996386.933022349607
+delta_energy_kj_mol: -387.574640832376
+initial_energy_hartree: -1141.115890221570
+final_energy_hartree: -1141.263509606088
+delta_energy_hartree: -0.147619384518
+elapsed_seconds: 612.7
+elapsed_seconds_per_step: 22.7

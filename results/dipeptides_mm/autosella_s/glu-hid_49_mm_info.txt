@@ -1,0 +1,23 @@
+molecule: glu-hid_49_mm
+input_xyz: inputs/dipeptides_mm/glu-hid_49_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/glu-hid_49_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 45
+converged: True
+status: ok
+initial_energy_kj_mol: -3138414.427158456761
+final_energy_kj_mol: -3138464.453004367184
+delta_energy_kj_mol: -50.025845910423
+initial_energy_hartree: -1195.358925198772
+final_energy_hartree: -1195.377979037195
+delta_energy_hartree: -0.019053838423
+elapsed_seconds: 1047.2
+elapsed_seconds_per_step: 23.3

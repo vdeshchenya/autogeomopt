@@ -1,0 +1,23 @@
+molecule: cyx-phe_46
+input_xyz: inputs/dipeptides/cyx-phe_46.xyz
+final_xyz: results/dipeptides/sella/cyx-phe_46_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 42
+converged: True
+status: ok
+initial_energy_kj_mol: -3601028.648048663512
+final_energy_kj_mol: -3601316.917563905939
+delta_energy_kj_mol: -288.269515242428
+initial_energy_hartree: -1371.559376318182
+final_energy_hartree: -1371.669172377914
+delta_energy_hartree: -0.109796059732
+elapsed_seconds: 824.9
+elapsed_seconds_per_step: 19.6

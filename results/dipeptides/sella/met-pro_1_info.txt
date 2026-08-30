@@ -1,0 +1,23 @@
+molecule: met-pro_1
+input_xyz: inputs/dipeptides/met-pro_1.xyz
+final_xyz: results/dipeptides/sella/met-pro_1_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -3405491.233128780499
+final_energy_kj_mol: -3405787.501617850270
+delta_energy_kj_mol: -296.268489069771
+initial_energy_hartree: -1297.083108266354
+final_energy_hartree: -1297.195950974315
+delta_energy_hartree: -0.112842707961
+elapsed_seconds: 717.7
+elapsed_seconds_per_step: 21.7

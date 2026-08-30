@@ -1,0 +1,23 @@
+molecule: glh-leu_35
+input_xyz: inputs/dipeptides/glh-leu_35.xyz
+final_xyz: results/dipeptides/autosella_s/glh-leu_35_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -2858577.792067403905
+final_energy_kj_mol: -2858664.071791891940
+delta_energy_kj_mol: -86.279724488035
+initial_energy_hartree: -1088.774779886725
+final_energy_hartree: -1088.807642098241
+delta_energy_hartree: -0.032862211516
+elapsed_seconds: 784.3
+elapsed_seconds_per_step: 23.1

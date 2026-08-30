@@ -1,0 +1,23 @@
+molecule: hie-trp_49
+input_xyz: inputs/dipeptides/hie-trp_49.xyz
+final_xyz: results/dipeptides/sella/hie-trp_49_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 52
+converged: True
+status: ok
+initial_energy_kj_mol: -3493083.810690402053
+final_energy_kj_mol: -3493462.815641783644
+delta_energy_kj_mol: -379.004951381590
+initial_energy_hartree: -1330.445359109768
+final_energy_hartree: -1330.589714471956
+delta_energy_hartree: -0.144355362188
+elapsed_seconds: 1464.2
+elapsed_seconds_per_step: 28.2

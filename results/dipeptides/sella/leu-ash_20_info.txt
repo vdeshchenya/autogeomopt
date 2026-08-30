@@ -1,0 +1,23 @@
+molecule: leu-ash_20
+input_xyz: inputs/dipeptides/leu-ash_20.xyz
+final_xyz: results/dipeptides/sella/leu-ash_20_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -2755376.237689228728
+final_energy_kj_mol: -2755474.673380822875
+delta_energy_kj_mol: -98.435691594146
+initial_energy_hartree: -1049.467383752929
+final_energy_hartree: -1049.504875927795
+delta_energy_hartree: -0.037492174866
+elapsed_seconds: 869.0
+elapsed_seconds_per_step: 22.3

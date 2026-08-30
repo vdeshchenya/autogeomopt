@@ -1,0 +1,23 @@
+molecule: met-lys_16_mm
+input_xyz: inputs/dipeptides_mm/met-lys_16_mm.xyz
+final_xyz: results/dipeptides_mm/sella/met-lys_16_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3658452.610970812850
+final_energy_kj_mol: -3658503.760549430735
+delta_energy_kj_mol: -51.149578617886
+initial_energy_hartree: -1393.431008695753
+final_energy_hartree: -1393.450490541360
+delta_energy_hartree: -0.019481845607
+elapsed_seconds: 767.0
+elapsed_seconds_per_step: 24.0

@@ -1,0 +1,23 @@
+molecule: val-ser_19
+input_xyz: inputs/dipeptides/val-ser_19.xyz
+final_xyz: results/dipeptides/autosella_h/val-ser_19_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 19
+converged: True
+status: ok
+initial_energy_kj_mol: -2354623.867971881758
+final_energy_kj_mol: -2354711.429646400269
+delta_energy_kj_mol: -87.561674518511
+initial_energy_hartree: -896.828867376391
+final_energy_hartree: -896.862217856887
+delta_energy_hartree: -0.033350480496
+elapsed_seconds: 348.7
+elapsed_seconds_per_step: 18.4

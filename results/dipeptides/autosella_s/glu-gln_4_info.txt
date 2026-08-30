@@ -1,0 +1,23 @@
+molecule: glu-gln_4
+input_xyz: inputs/dipeptides/glu-gln_4.xyz
+final_xyz: results/dipeptides/autosella_s/glu-gln_4_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -3093491.536931457929
+final_energy_kj_mol: -3093812.590278116055
+delta_energy_kj_mol: -321.053346658126
+initial_energy_hartree: -1178.248699948123
+final_energy_hartree: -1178.370982709785
+delta_energy_hartree: -0.122282761662
+elapsed_seconds: 772.9
+elapsed_seconds_per_step: 21.5

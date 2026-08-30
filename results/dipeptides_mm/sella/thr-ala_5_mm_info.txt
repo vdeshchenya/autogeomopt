@@ -1,0 +1,23 @@
+molecule: thr-ala_5_mm
+input_xyz: inputs/dipeptides_mm/thr-ala_5_mm.xyz
+final_xyz: results/dipeptides_mm/sella/thr-ala_5_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -2251458.624728038441
+final_energy_kj_mol: -2251495.393253778573
+delta_energy_kj_mol: -36.768525740132
+initial_energy_hartree: -857.535301423253
+final_energy_hartree: -857.549305815098
+delta_energy_hartree: -0.014004391845
+elapsed_seconds: 506.4
+elapsed_seconds_per_step: 18.8

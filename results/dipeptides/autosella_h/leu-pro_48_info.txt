@@ -1,0 +1,23 @@
+molecule: leu-pro_48
+input_xyz: inputs/dipeptides/leu-pro_48.xyz
+final_xyz: results/dipeptides/autosella_h/leu-pro_48_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -2463303.038649978116
+final_energy_kj_mol: -2463616.011864055414
+delta_energy_kj_mol: -312.973214077298
+initial_energy_hartree: -938.222577375005
+final_energy_hartree: -938.341782576701
+delta_energy_hartree: -0.119205201696
+elapsed_seconds: 765.0
+elapsed_seconds_per_step: 18.7

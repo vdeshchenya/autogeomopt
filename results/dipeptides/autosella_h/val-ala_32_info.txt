@@ -1,0 +1,23 @@
+molecule: val-ala_32
+input_xyz: inputs/dipeptides/val-ala_32.xyz
+final_xyz: results/dipeptides/autosella_h/val-ala_32_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 19
+converged: True
+status: ok
+initial_energy_kj_mol: -2157159.581403089222
+final_energy_kj_mol: -2157228.415996480267
+delta_energy_kj_mol: -68.834593391046
+initial_energy_hartree: -821.618692673069
+final_energy_hartree: -821.644910385064
+delta_energy_hartree: -0.026217711995
+elapsed_seconds: 325.6
+elapsed_seconds_per_step: 17.1

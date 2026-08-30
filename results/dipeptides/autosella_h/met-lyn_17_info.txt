@@ -1,0 +1,23 @@
+molecule: met-lyn_17
+input_xyz: inputs/dipeptides/met-lyn_17.xyz
+final_xyz: results/dipeptides/autosella_h/met-lyn_17_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -3657104.556948859245
+final_energy_kj_mol: -3657444.270094134845
+delta_energy_kj_mol: -339.713145275600
+initial_energy_hartree: -1392.917562035284
+final_energy_hartree: -1393.046951938892
+delta_energy_hartree: -0.129389903608
+elapsed_seconds: 959.2
+elapsed_seconds_per_step: 24.6

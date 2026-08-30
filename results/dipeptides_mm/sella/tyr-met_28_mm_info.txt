@@ -1,0 +1,23 @@
+molecule: tyr-met_28_mm
+input_xyz: inputs/dipeptides_mm/tyr-met_28_mm.xyz
+final_xyz: results/dipeptides_mm/sella/tyr-met_28_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 64
+converged: True
+status: ok
+initial_energy_kj_mol: -4006518.438272950705
+final_energy_kj_mol: -4006558.134144977201
+delta_energy_kj_mol: -39.695872026496
+initial_energy_hartree: -1526.002280871242
+final_energy_hartree: -1526.017400230403
+delta_energy_hartree: -0.015119359161
+elapsed_seconds: 1844.0
+elapsed_seconds_per_step: 28.8

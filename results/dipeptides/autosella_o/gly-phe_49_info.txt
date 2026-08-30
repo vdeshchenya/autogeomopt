@@ -1,0 +1,23 @@
+molecule: gly-phe_49
+input_xyz: inputs/dipeptides/gly-phe_49.xyz
+final_xyz: results/dipeptides/autosella_o/gly-phe_49_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2453923.598457599059
+final_energy_kj_mol: -2454137.451458303723
+delta_energy_kj_mol: -213.853000704665
+initial_energy_hartree: -934.650137275856
+final_energy_hartree: -934.731589582110
+delta_energy_hartree: -0.081452306254
+elapsed_seconds: 573.7
+elapsed_seconds_per_step: 19.1

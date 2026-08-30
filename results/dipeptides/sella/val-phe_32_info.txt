@@ -1,0 +1,23 @@
+molecule: val-phe_32
+input_xyz: inputs/dipeptides/val-phe_32.xyz
+final_xyz: results/dipeptides/sella/val-phe_32_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -2763642.572870648932
+final_energy_kj_mol: -2763716.788887084927
+delta_energy_kj_mol: -74.216016435996
+initial_energy_hartree: -1052.615864543830
+final_energy_hartree: -1052.644131931614
+delta_energy_hartree: -0.028267387784
+elapsed_seconds: 646.0
+elapsed_seconds_per_step: 20.2

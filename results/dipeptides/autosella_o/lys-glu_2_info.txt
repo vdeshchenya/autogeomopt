@@ -1,0 +1,23 @@
+molecule: lys-glu_2
+input_xyz: inputs/dipeptides/lys-glu_2.xyz
+final_xyz: results/dipeptides/autosella_o/lys-glu_2_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 42
+converged: True
+status: ok
+initial_energy_kj_mol: -3003559.738774123602
+final_energy_kj_mol: -3003982.065015965141
+delta_energy_kj_mol: -422.326241841540
+initial_energy_hartree: -1143.995487033895
+final_energy_hartree: -1144.156342604199
+delta_energy_hartree: -0.160855570304
+elapsed_seconds: 921.9
+elapsed_seconds_per_step: 21.9

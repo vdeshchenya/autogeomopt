@@ -1,0 +1,23 @@
+molecule: phe-glh_38
+input_xyz: inputs/dipeptides/phe-glh_38.xyz
+final_xyz: results/dipeptides/autosella_h/phe-glh_38_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 37
+converged: True
+status: ok
+initial_energy_kj_mol: -3155513.893886522390
+final_energy_kj_mol: -3155604.459425686393
+delta_energy_kj_mol: -90.565539164003
+initial_energy_hartree: -1201.871768114817
+final_energy_hartree: -1201.906262706933
+delta_energy_hartree: -0.034494592116
+elapsed_seconds: 937.7
+elapsed_seconds_per_step: 25.3

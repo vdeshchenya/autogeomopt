@@ -1,0 +1,23 @@
+molecule: hie-gly_25_mm
+input_xyz: inputs/dipeptides_mm/hie-gly_25_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/hie-gly_25_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2438339.646836464293
+final_energy_kj_mol: -2438368.529467646498
+delta_energy_kj_mol: -28.882631182205
+initial_energy_hartree: -928.714523579020
+final_energy_hartree: -928.725524392255
+delta_energy_hartree: -0.011000813235
+elapsed_seconds: 525.2
+elapsed_seconds_per_step: 17.5

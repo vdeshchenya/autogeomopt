@@ -1,0 +1,23 @@
+molecule: leu-hid_11
+input_xyz: inputs/dipeptides/leu-hid_11.xyz
+final_xyz: results/dipeptides/autosella_s/leu-hid_11_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -2850776.316740009468
+final_energy_kj_mol: -2851120.379207208753
+delta_energy_kj_mol: -344.062467199285
+initial_energy_hartree: -1085.803354863433
+final_energy_hartree: -1085.934401336274
+delta_energy_hartree: -0.131046472841
+elapsed_seconds: 916.7
+elapsed_seconds_per_step: 22.4

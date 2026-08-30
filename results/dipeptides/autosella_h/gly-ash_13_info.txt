@@ -1,0 +1,23 @@
+molecule: gly-ash_13
+input_xyz: inputs/dipeptides/gly-ash_13.xyz
+final_xyz: results/dipeptides/autosella_h/gly-ash_13_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -2342467.342551898211
+final_energy_kj_mol: -2342715.260888869409
+delta_energy_kj_mol: -247.918336971197
+initial_energy_hartree: -892.198691375913
+final_energy_hartree: -892.293118483517
+delta_energy_hartree: -0.094427107604
+elapsed_seconds: 440.5
+elapsed_seconds_per_step: 13.8

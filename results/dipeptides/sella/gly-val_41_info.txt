@@ -1,0 +1,23 @@
+molecule: gly-val_41
+input_xyz: inputs/dipeptides/gly-val_41.xyz
+final_xyz: results/dipeptides/sella/gly-val_41_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 40
+converged: True
+status: ok
+initial_energy_kj_mol: -2053952.499306359095
+final_energy_kj_mol: -2054020.074087178567
+delta_energy_kj_mol: -67.574780819472
+initial_energy_hartree: -782.309191142467
+final_energy_hartree: -782.334929017195
+delta_energy_hartree: -0.025737874728
+elapsed_seconds: 579.9
+elapsed_seconds_per_step: 14.5

@@ -1,0 +1,23 @@
+molecule: trp-gly_12
+input_xyz: inputs/dipeptides/trp-gly_12.xyz
+final_xyz: results/dipeptides/autosella_o/trp-gly_12_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2799265.251302766148
+final_energy_kj_mol: -2799538.630354107823
+delta_energy_kj_mol: -273.379051341675
+initial_energy_hartree: -1066.183826198235
+final_energy_hartree: -1066.287950779793
+delta_energy_hartree: -0.104124581558
+elapsed_seconds: 507.8
+elapsed_seconds_per_step: 22.1

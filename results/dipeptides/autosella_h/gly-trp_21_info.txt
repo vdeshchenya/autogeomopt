@@ -1,0 +1,23 @@
+molecule: gly-trp_21
+input_xyz: inputs/dipeptides/gly-trp_21.xyz
+final_xyz: results/dipeptides/autosella_h/gly-trp_21_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 38
+converged: True
+status: ok
+initial_energy_kj_mol: -2799414.263119034003
+final_energy_kj_mol: -2799530.691804285627
+delta_energy_kj_mol: -116.428685251623
+initial_energy_hartree: -1066.240581801636
+final_energy_hartree: -1066.284927145852
+delta_energy_hartree: -0.044345344216
+elapsed_seconds: 686.0
+elapsed_seconds_per_step: 18.1

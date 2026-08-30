@@ -1,0 +1,23 @@
+molecule: val-ash_12_mm
+input_xyz: inputs/dipeptides_mm/val-ash_12_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/val-ash_12_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2652257.119555645157
+final_energy_kj_mol: -2652286.081498742104
+delta_energy_kj_mol: -28.961943096947
+initial_energy_hartree: -1010.191385926469
+final_energy_hartree: -1010.202416948017
+delta_energy_hartree: -0.011031021548
+elapsed_seconds: 432.9
+elapsed_seconds_per_step: 18.0

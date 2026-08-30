@@ -1,0 +1,23 @@
+molecule: gly-lys_33
+input_xyz: inputs/dipeptides/gly-lys_33.xyz
+final_xyz: results/dipeptides/autosella_h/gly-lys_33_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2303488.708174036816
+final_energy_kj_mol: -2303579.250790118705
+delta_energy_kj_mol: -90.542616081890
+initial_energy_hartree: -877.352513607790
+final_energy_hartree: -877.386999468965
+delta_energy_hartree: -0.034485861175
+elapsed_seconds: 514.3
+elapsed_seconds_per_step: 17.1

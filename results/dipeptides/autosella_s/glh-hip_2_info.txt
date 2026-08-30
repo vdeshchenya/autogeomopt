@@ -1,0 +1,23 @@
+molecule: glh-hip_2
+input_xyz: inputs/dipeptides/glh-hip_2.xyz
+final_xyz: results/dipeptides/autosella_s/glh-hip_2_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -3140484.462476741988
+final_energy_kj_mol: -3140858.561251407024
+delta_energy_kj_mol: -374.098774665035
+initial_energy_hartree: -1196.147360012153
+final_energy_hartree: -1196.289846710319
+delta_energy_hartree: -0.142486698166
+elapsed_seconds: 854.1
+elapsed_seconds_per_step: 25.9

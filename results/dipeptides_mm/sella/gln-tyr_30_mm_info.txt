@@ -1,0 +1,23 @@
+molecule: gln-tyr_30_mm
+input_xyz: inputs/dipeptides_mm/gln-tyr_30_mm.xyz
+final_xyz: results/dipeptides_mm/sella/gln-tyr_30_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -3300898.887632411439
+final_energy_kj_mol: -3300943.803222524002
+delta_energy_kj_mol: -44.915590112563
+initial_energy_hartree: -1257.245987771800
+final_energy_hartree: -1257.263095216584
+delta_energy_hartree: -0.017107444784
+elapsed_seconds: 806.4
+elapsed_seconds_per_step: 23.7

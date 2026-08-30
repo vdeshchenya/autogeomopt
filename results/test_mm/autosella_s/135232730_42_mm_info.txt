@@ -1,0 +1,23 @@
+molecule: 135232730_42_mm
+input_xyz: inputs/test_mm/135232730_42_mm.xyz
+final_xyz: results/test_mm/autosella_s/135232730_42_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 11
+converged: True
+status: ok
+initial_energy_kj_mol: -2958260.484233735595
+final_energy_kj_mol: -2958279.738556369673
+delta_energy_kj_mol: -19.254322634079
+initial_energy_hartree: -1126.741912186952
+final_energy_hartree: -1126.749245771137
+delta_energy_hartree: -0.007333584185
+elapsed_seconds: 102.9
+elapsed_seconds_per_step: 9.4

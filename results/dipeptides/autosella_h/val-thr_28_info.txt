@@ -1,0 +1,23 @@
+molecule: val-thr_28
+input_xyz: inputs/dipeptides/val-thr_28.xyz
+final_xyz: results/dipeptides/autosella_h/val-thr_28_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2457809.556741809938
+final_energy_kj_mol: -2457887.547245197464
+delta_energy_kj_mol: -77.990503387526
+initial_energy_hartree: -936.130220619147
+final_energy_hartree: -936.159925633086
+delta_energy_hartree: -0.029705013939
+elapsed_seconds: 457.8
+elapsed_seconds_per_step: 19.9

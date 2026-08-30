@@ -1,0 +1,23 @@
+molecule: ala-asn_36
+input_xyz: inputs/dipeptides/ala-asn_36.xyz
+final_xyz: results/dipeptides/autosella_s/ala-asn_36_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -2393636.654688112903
+final_energy_kj_mol: -2393724.271550505422
+delta_energy_kj_mol: -87.616862392519
+initial_energy_hartree: -911.688053083215
+final_energy_hartree: -911.721424583662
+delta_energy_hartree: -0.033371500447
+elapsed_seconds: 576.9
+elapsed_seconds_per_step: 18.6

@@ -1,0 +1,23 @@
+molecule: leu-tyr_14_mm
+input_xyz: inputs/dipeptides_mm/leu-tyr_14_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/leu-tyr_14_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -3064348.997682210524
+final_energy_kj_mol: -3064388.953351942357
+delta_energy_kj_mol: -39.955669731833
+initial_energy_hartree: -1167.148892958616
+final_energy_hartree: -1167.164111269497
+delta_energy_hartree: -0.015218310881
+elapsed_seconds: 761.0
+elapsed_seconds_per_step: 27.2

@@ -1,0 +1,23 @@
+molecule: ala-ala_45
+input_xyz: inputs/dipeptides/ala-ala_45.xyz
+final_xyz: results/dipeptides/autosella_s/ala-ala_45_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -1950628.096922642551
+final_energy_kj_mol: -1950827.514940753812
+delta_energy_kj_mol: -199.418018111261
+initial_energy_hartree: -742.955004674483
+final_energy_hartree: -743.030958986231
+delta_energy_hartree: -0.075954311748
+elapsed_seconds: 656.1
+elapsed_seconds_per_step: 16.0

@@ -1,0 +1,23 @@
+molecule: asp-gln_28
+input_xyz: inputs/dipeptides/asp-gln_28.xyz
+final_xyz: results/dipeptides/autosella_s/asp-gln_28_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -2990548.161433191504
+final_energy_kj_mol: -2990634.675202577841
+delta_energy_kj_mol: -86.513769386336
+initial_energy_hartree: -1139.039638956342
+final_energy_hartree: -1139.072590310852
+delta_energy_hartree: -0.032951354510
+elapsed_seconds: 711.4
+elapsed_seconds_per_step: 22.9

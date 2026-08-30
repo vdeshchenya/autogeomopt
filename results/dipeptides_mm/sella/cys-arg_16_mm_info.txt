@@ -1,0 +1,23 @@
+molecule: cys-arg_16_mm
+input_xyz: inputs/dipeptides_mm/cys-arg_16_mm.xyz
+final_xyz: results/dipeptides_mm/sella/cys-arg_16_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 44
+converged: True
+status: ok
+initial_energy_kj_mol: -3739635.559584847651
+final_energy_kj_mol: -3739686.364071620628
+delta_energy_kj_mol: -50.804486772977
+initial_energy_hartree: -1424.351960804555
+final_energy_hartree: -1424.371311211620
+delta_energy_hartree: -0.019350407065
+elapsed_seconds: 912.4
+elapsed_seconds_per_step: 20.7

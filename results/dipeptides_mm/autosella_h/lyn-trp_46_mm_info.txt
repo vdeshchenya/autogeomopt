@@ -1,0 +1,23 @@
+molecule: lyn-trp_46_mm
+input_xyz: inputs/dipeptides_mm/lyn-trp_46_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/lyn-trp_46_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 53
+converged: True
+status: ok
+initial_energy_kj_mol: -3357497.755022518337
+final_energy_kj_mol: -3357551.152508852538
+delta_energy_kj_mol: -53.397486334201
+initial_energy_hartree: -1278.803357858249
+final_energy_hartree: -1278.823695886688
+delta_energy_hartree: -0.020338028439
+elapsed_seconds: 1416.3
+elapsed_seconds_per_step: 26.7

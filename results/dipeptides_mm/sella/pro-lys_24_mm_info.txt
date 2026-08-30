@@ -1,0 +1,23 @@
+molecule: pro-lys_24_mm
+input_xyz: inputs/dipeptides_mm/pro-lys_24_mm.xyz
+final_xyz: results/dipeptides_mm/sella/pro-lys_24_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -2609915.899918288924
+final_energy_kj_mol: -2609962.299272705801
+delta_energy_kj_mol: -46.399354416877
+initial_energy_hartree: -994.064467072371
+final_energy_hartree: -994.082139653132
+delta_energy_hartree: -0.017672580761
+elapsed_seconds: 745.1
+elapsed_seconds_per_step: 21.9

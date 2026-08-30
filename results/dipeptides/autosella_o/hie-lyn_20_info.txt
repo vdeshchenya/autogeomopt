@@ -1,0 +1,23 @@
+molecule: hie-lyn_20
+input_xyz: inputs/dipeptides/hie-lyn_20.xyz
+final_xyz: results/dipeptides/autosella_o/hie-lyn_20_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -2996284.585851901211
+final_energy_kj_mol: -2996395.271201645490
+delta_energy_kj_mol: -110.685349744279
+initial_energy_hartree: -1141.224527627607
+final_energy_hartree: -1141.266685450857
+delta_energy_hartree: -0.042157823250
+elapsed_seconds: 681.4
+elapsed_seconds_per_step: 25.2

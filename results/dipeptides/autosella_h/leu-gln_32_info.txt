@@ -1,0 +1,23 @@
+molecule: leu-gln_32
+input_xyz: inputs/dipeptides/leu-gln_32.xyz
+final_xyz: results/dipeptides/autosella_h/leu-gln_32_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 19
+converged: True
+status: ok
+initial_energy_kj_mol: -2806357.233206956647
+final_energy_kj_mol: -2806476.312630234752
+delta_energy_kj_mol: -119.079423278105
+initial_energy_hartree: -1068.885019448292
+final_energy_hartree: -1068.930374405302
+delta_energy_hartree: -0.045354957010
+elapsed_seconds: 473.7
+elapsed_seconds_per_step: 24.9

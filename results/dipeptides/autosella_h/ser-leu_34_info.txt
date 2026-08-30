@@ -1,0 +1,23 @@
+molecule: ser-leu_34
+input_xyz: inputs/dipeptides/ser-leu_34.xyz
+final_xyz: results/dipeptides/autosella_h/ser-leu_34_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -2457632.474903474562
+final_energy_kj_mol: -2457890.001444309950
+delta_energy_kj_mol: -257.526540835388
+initial_energy_hartree: -936.062773708977
+final_energy_hartree: -936.160860388161
+delta_energy_hartree: -0.098086679184
+elapsed_seconds: 611.0
+elapsed_seconds_per_step: 19.7

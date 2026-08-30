@@ -1,0 +1,23 @@
+molecule: gln-asn_44
+input_xyz: inputs/dipeptides/gln-asn_44.xyz
+final_xyz: results/dipeptides/autosella_o/gln-asn_44_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2939744.187026670203
+final_energy_kj_mol: -2939855.230583600700
+delta_energy_kj_mol: -111.043556930497
+initial_energy_hartree: -1119.689427041407
+final_energy_hartree: -1119.731721298569
+delta_energy_hartree: -0.042294257162
+elapsed_seconds: 680.1
+elapsed_seconds_per_step: 22.7

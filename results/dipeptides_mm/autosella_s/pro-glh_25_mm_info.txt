@@ -1,0 +1,23 @@
+molecule: pro-glh_25_mm
+input_xyz: inputs/dipeptides_mm/pro-glh_25_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/pro-glh_25_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -2752280.683118775953
+final_energy_kj_mol: -2752313.625623023603
+delta_energy_kj_mol: -32.942504247651
+initial_energy_hartree: -1048.288349285011
+final_energy_hartree: -1048.300896422231
+delta_energy_hartree: -0.012547137220
+elapsed_seconds: 573.5
+elapsed_seconds_per_step: 18.5

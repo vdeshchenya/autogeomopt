@@ -1,0 +1,23 @@
+molecule: glh-pro_5_mm
+input_xyz: inputs/dipeptides_mm/glh-pro_5_mm.xyz
+final_xyz: results/dipeptides_mm/sella/glh-pro_5_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 37
+converged: True
+status: ok
+initial_energy_kj_mol: -2752284.867132271640
+final_energy_kj_mol: -2752320.170536577702
+delta_energy_kj_mol: -35.303404306062
+initial_energy_hartree: -1048.289942891589
+final_energy_hartree: -1048.303389248151
+delta_energy_hartree: -0.013446356562
+elapsed_seconds: 734.4
+elapsed_seconds_per_step: 19.8

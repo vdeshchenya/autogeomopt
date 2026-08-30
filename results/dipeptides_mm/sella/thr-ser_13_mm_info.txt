@@ -1,0 +1,23 @@
+molecule: thr-ser_13_mm
+input_xyz: inputs/dipeptides_mm/thr-ser_13_mm.xyz
+final_xyz: results/dipeptides_mm/sella/thr-ser_13_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -2448974.430518436711
+final_energy_kj_mol: -2449003.803436243907
+delta_energy_kj_mol: -29.372917807195
+initial_energy_hartree: -932.765098761761
+final_energy_hartree: -932.776286315309
+delta_energy_hartree: -0.011187553548
+elapsed_seconds: 684.5
+elapsed_seconds_per_step: 19.6

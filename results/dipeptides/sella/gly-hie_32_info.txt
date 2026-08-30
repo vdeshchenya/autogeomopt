@@ -1,0 +1,23 @@
+molecule: gly-hie_32
+input_xyz: inputs/dipeptides/gly-hie_32.xyz
+final_xyz: results/dipeptides/sella/gly-hie_32_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 48
+converged: True
+status: ok
+initial_energy_kj_mol: -2438291.786737843417
+final_energy_kj_mol: -2438359.860900952481
+delta_energy_kj_mol: -68.074163109064
+initial_energy_hartree: -928.696294630175
+final_energy_hartree: -928.722222709572
+delta_energy_hartree: -0.025928079397
+elapsed_seconds: 740.6
+elapsed_seconds_per_step: 15.4

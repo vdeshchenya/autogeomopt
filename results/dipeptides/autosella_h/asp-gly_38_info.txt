@@ -1,0 +1,23 @@
+molecule: asp-gly_38
+input_xyz: inputs/dipeptides/asp-gly_38.xyz
+final_xyz: results/dipeptides/autosella_h/asp-gly_38_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -2341307.861538490746
+final_energy_kj_mol: -2341380.276409167331
+delta_energy_kj_mol: -72.414870676585
+initial_energy_hartree: -891.757068381199
+final_energy_hartree: -891.784649748794
+delta_energy_hartree: -0.027581367595
+elapsed_seconds: 367.2
+elapsed_seconds_per_step: 14.1

@@ -1,0 +1,23 @@
+molecule: hid-trp_42
+input_xyz: inputs/dipeptides/hid-trp_42.xyz
+final_xyz: results/dipeptides/autosella_h/hid-trp_42_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -3493308.825449489057
+final_energy_kj_mol: -3493432.202766525559
+delta_energy_kj_mol: -123.377317036502
+initial_energy_hartree: -1330.531062705268
+final_energy_hartree: -1330.578054643557
+delta_energy_hartree: -0.046991938289
+elapsed_seconds: 638.0
+elapsed_seconds_per_step: 27.7

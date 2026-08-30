@@ -1,0 +1,23 @@
+molecule: phe-arg_41
+input_xyz: inputs/dipeptides/phe-arg_41.xyz
+final_xyz: results/dipeptides/autosella_o/phe-arg_41_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3300698.290749195963
+final_energy_kj_mol: -3300806.458152289502
+delta_energy_kj_mol: -108.167403093539
+initial_energy_hartree: -1257.169584454047
+final_energy_hartree: -1257.210783242067
+delta_energy_hartree: -0.041198788020
+elapsed_seconds: 769.3
+elapsed_seconds_per_step: 26.5

@@ -1,0 +1,23 @@
+molecule: hie-arg_9
+input_xyz: inputs/dipeptides/hie-arg_9.xyz
+final_xyz: results/dipeptides/autosella_o/hie-arg_9_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3284652.681497038342
+final_energy_kj_mol: -3285009.822679803707
+delta_energy_kj_mol: -357.141182765365
+initial_energy_hartree: -1251.058134651930
+final_energy_hartree: -1251.194162544448
+delta_energy_hartree: -0.136027892518
+elapsed_seconds: 805.1
+elapsed_seconds_per_step: 27.8

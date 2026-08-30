@@ -1,0 +1,23 @@
+molecule: ser-thr_5_mm
+input_xyz: inputs/dipeptides_mm/ser-thr_5_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ser-thr_5_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -2448983.263945390936
+final_energy_kj_mol: -2449013.566918200348
+delta_energy_kj_mol: -30.302972809412
+initial_energy_hartree: -932.768463236401
+final_energy_hartree: -932.780005029191
+delta_energy_hartree: -0.011541792790
+elapsed_seconds: 487.8
+elapsed_seconds_per_step: 18.1

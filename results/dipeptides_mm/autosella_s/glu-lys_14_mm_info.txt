@@ -1,0 +1,23 @@
+molecule: glu-lys_14_mm
+input_xyz: inputs/dipeptides_mm/glu-lys_14_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/glu-lys_14_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -3003906.956335475668
+final_energy_kj_mol: -3003963.591222782154
+delta_energy_kj_mol: -56.634887306485
+initial_energy_hartree: -1144.127735218633
+final_energy_hartree: -1144.149306307981
+delta_energy_hartree: -0.021571089348
+elapsed_seconds: 899.3
+elapsed_seconds_per_step: 25.0

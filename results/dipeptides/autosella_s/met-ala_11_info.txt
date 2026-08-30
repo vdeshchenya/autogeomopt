@@ -1,0 +1,23 @@
+molecule: met-ala_11
+input_xyz: inputs/dipeptides/met-ala_11.xyz
+final_xyz: results/dipeptides/autosella_s/met-ala_11_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3202392.016758230980
+final_energy_kj_mol: -3202614.146805769764
+delta_energy_kj_mol: -222.130047538783
+initial_energy_hartree: -1219.726702149771
+final_energy_hartree: -1219.811307016669
+delta_energy_hartree: -0.084604866898
+elapsed_seconds: 448.1
+elapsed_seconds_per_step: 17.2

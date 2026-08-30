@@ -1,0 +1,23 @@
+molecule: asn-ash_30
+input_xyz: inputs/dipeptides/asn-ash_30.xyz
+final_xyz: results/dipeptides/autosella_h/asn-ash_30_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -2888757.799591034651
+final_energy_kj_mol: -2888842.612423739862
+delta_energy_kj_mol: -84.812832705211
+initial_energy_hartree: -1100.269737672973
+final_energy_hartree: -1100.302041174916
+delta_energy_hartree: -0.032303501943
+elapsed_seconds: 509.3
+elapsed_seconds_per_step: 20.4

@@ -1,0 +1,23 @@
+molecule: cys-ile_42_mm
+input_xyz: inputs/dipeptides_mm/cys-ile_42_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/cys-ile_42_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -3305760.572941788472
+final_energy_kj_mol: -3305794.265991041437
+delta_energy_kj_mol: -33.693049252965
+initial_energy_hartree: -1259.097705911948
+final_energy_hartree: -1259.110538916663
+delta_energy_hartree: -0.012833004715
+elapsed_seconds: 485.0
+elapsed_seconds_per_step: 20.2

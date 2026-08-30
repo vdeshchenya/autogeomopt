@@ -1,0 +1,23 @@
+molecule: ser-ser_18
+input_xyz: inputs/dipeptides/ser-ser_18.xyz
+final_xyz: results/dipeptides/autosella_s/ser-ser_18_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -2345732.052267686464
+final_energy_kj_mol: -2345804.975256977137
+delta_energy_kj_mol: -72.922989290673
+initial_energy_hartree: -893.442153636085
+final_energy_hartree: -893.469928535839
+delta_energy_hartree: -0.027774899754
+elapsed_seconds: 411.8
+elapsed_seconds_per_step: 14.7

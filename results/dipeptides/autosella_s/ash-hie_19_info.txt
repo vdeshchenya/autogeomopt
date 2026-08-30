@@ -1,0 +1,23 @@
+molecule: ash-hie_19
+input_xyz: inputs/dipeptides/ash-hie_19.xyz
+final_xyz: results/dipeptides/autosella_s/ash-hie_19_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -3036548.224746266380
+final_energy_kj_mol: -3036637.698374905623
+delta_energy_kj_mol: -89.473628639244
+initial_energy_hartree: -1156.560137767832
+final_energy_hartree: -1156.594216473193
+delta_energy_hartree: -0.034078705361
+elapsed_seconds: 674.2
+elapsed_seconds_per_step: 24.1

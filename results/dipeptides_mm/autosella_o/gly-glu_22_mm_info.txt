@@ -1,0 +1,23 @@
+molecule: gly-glu_22_mm
+input_xyz: inputs/dipeptides_mm/gly-glu_22_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/gly-glu_22_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 20
+converged: True
+status: ok
+initial_energy_kj_mol: -2444524.331681057345
+final_energy_kj_mol: -2444560.624110413250
+delta_energy_kj_mol: -36.292429355904
+initial_energy_hartree: -931.070145629617
+final_energy_hartree: -931.083968685926
+delta_energy_hartree: -0.013823056309
+elapsed_seconds: 333.5
+elapsed_seconds_per_step: 16.7

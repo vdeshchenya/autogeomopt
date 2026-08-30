@@ -1,0 +1,23 @@
+molecule: hid-asp_18
+input_xyz: inputs/dipeptides/hid-asp_18.xyz
+final_xyz: results/dipeptides/autosella_s/hid-asp_18_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -3035196.299462103751
+final_energy_kj_mol: -3035279.713037648238
+delta_energy_kj_mol: -83.413575544488
+initial_energy_hartree: -1156.045216621459
+final_energy_hartree: -1156.076987174496
+delta_energy_hartree: -0.031770553037
+elapsed_seconds: 441.5
+elapsed_seconds_per_step: 20.1

@@ -1,0 +1,23 @@
+molecule: cys-phe_47_mm
+input_xyz: inputs/dipeptides_mm/cys-phe_47_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/cys-phe_47_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -3602672.791779092513
+final_energy_kj_mol: -3602739.846716470551
+delta_energy_kj_mol: -67.054937378038
+initial_energy_hartree: -1372.185597592680
+final_energy_hartree: -1372.211137469498
+delta_energy_hartree: -0.025539876818
+elapsed_seconds: 843.1
+elapsed_seconds_per_step: 24.8

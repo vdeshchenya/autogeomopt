@@ -1,0 +1,23 @@
+molecule: lys-ile_3_mm
+input_xyz: inputs/dipeptides_mm/lys-ile_3_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/lys-ile_3_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -2716264.317420228850
+final_energy_kj_mol: -2716302.815146704670
+delta_energy_kj_mol: -38.497726475820
+initial_energy_hartree: -1034.570440069955
+final_energy_hartree: -1034.585103079577
+delta_energy_hartree: -0.014663009622
+elapsed_seconds: 643.4
+elapsed_seconds_per_step: 22.2

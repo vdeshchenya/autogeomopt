@@ -1,0 +1,23 @@
+molecule: hip-thr_16
+input_xyz: inputs/dipeptides/hip-thr_16.xyz
+final_xyz: results/dipeptides/autosella_h/hip-thr_16_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -2842950.637186665554
+final_energy_kj_mol: -2843268.077574432362
+delta_energy_kj_mol: -317.440387766808
+initial_energy_hartree: -1082.822710937352
+final_energy_hartree: -1082.943617595648
+delta_energy_hartree: -0.120906658296
+elapsed_seconds: 579.8
+elapsed_seconds_per_step: 21.5

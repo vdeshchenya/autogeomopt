@@ -1,0 +1,23 @@
+molecule: pro-asn_39
+input_xyz: inputs/dipeptides/pro-asn_39.xyz
+final_xyz: results/dipeptides/autosella_h/pro-asn_39_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -2596869.016071038786
+final_energy_kj_mol: -2596964.242558542173
+delta_energy_kj_mol: -95.226487503387
+initial_energy_hartree: -989.095171456762
+final_energy_hartree: -989.131441310344
+delta_energy_hartree: -0.036269853582
+elapsed_seconds: 434.5
+elapsed_seconds_per_step: 20.7

@@ -1,0 +1,23 @@
+molecule: glu-val_7
+input_xyz: inputs/dipeptides/glu-val_7.xyz
+final_xyz: results/dipeptides/autosella_s/glu-val_7_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2753867.569210137706
+final_energy_kj_mol: -2754129.881413149182
+delta_energy_kj_mol: -262.312203011476
+initial_energy_hartree: -1048.892762276542
+final_energy_hartree: -1048.992671718184
+delta_energy_hartree: -0.099909441642
+elapsed_seconds: 448.5
+elapsed_seconds_per_step: 19.5

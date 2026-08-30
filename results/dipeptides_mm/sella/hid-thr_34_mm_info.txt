@@ -1,0 +1,23 @@
+molecule: hid-thr_34_mm
+input_xyz: inputs/dipeptides_mm/hid-thr_34_mm.xyz
+final_xyz: results/dipeptides_mm/sella/hid-thr_34_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2842131.704686240293
+final_energy_kj_mol: -2842182.208192876074
+delta_energy_kj_mol: -50.503506635781
+initial_energy_hartree: -1082.510796021002
+final_energy_hartree: -1082.530031790787
+delta_energy_hartree: -0.019235769785
+elapsed_seconds: 617.4
+elapsed_seconds_per_step: 20.6

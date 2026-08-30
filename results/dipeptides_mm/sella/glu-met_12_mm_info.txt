@@ -1,0 +1,23 @@
+molecule: glu-met_12_mm
+input_xyz: inputs/dipeptides_mm/glu-met_12_mm.xyz
+final_xyz: results/dipeptides_mm/sella/glu-met_12_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3799440.129664764274
+final_energy_kj_mol: -3799477.111106634140
+delta_energy_kj_mol: -36.981441869866
+initial_energy_hartree: -1447.130318561924
+final_energy_hartree: -1447.144404049240
+delta_energy_hartree: -0.014085487316
+elapsed_seconds: 641.2
+elapsed_seconds_per_step: 21.4

@@ -1,0 +1,23 @@
+molecule: ala-pro_10_mm
+input_xyz: inputs/dipeptides_mm/ala-pro_10_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ala-pro_10_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2153961.161814483814
+final_energy_kj_mol: -2153999.311659548432
+delta_energy_kj_mol: -38.149845064618
+initial_energy_hartree: -820.400478988896
+final_energy_hartree: -820.415009497486
+delta_energy_hartree: -0.014530508590
+elapsed_seconds: 353.3
+elapsed_seconds_per_step: 15.4

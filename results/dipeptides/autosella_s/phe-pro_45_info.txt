@@ -1,0 +1,23 @@
+molecule: phe-pro_45
+input_xyz: inputs/dipeptides/phe-pro_45.xyz
+final_xyz: results/dipeptides/autosella_s/phe-pro_45_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2760235.213715326507
+final_energy_kj_mol: -2760528.107883181889
+delta_energy_kj_mol: -292.894167855382
+initial_energy_hartree: -1051.318069981574
+final_energy_hartree: -1051.429627478460
+delta_energy_hartree: -0.111557496886
+elapsed_seconds: 511.5
+elapsed_seconds_per_step: 22.2

@@ -1,0 +1,23 @@
+molecule: glh-tyr_23
+input_xyz: inputs/dipeptides/glh-tyr_23.xyz
+final_xyz: results/dipeptides/sella/glh-tyr_23_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -3352786.430664209183
+final_energy_kj_mol: -3353128.736326872371
+delta_energy_kj_mol: -342.305662663188
+initial_energy_hartree: -1277.008909179809
+final_energy_hartree: -1277.139286521141
+delta_energy_hartree: -0.130377341332
+elapsed_seconds: 835.9
+elapsed_seconds_per_step: 24.6

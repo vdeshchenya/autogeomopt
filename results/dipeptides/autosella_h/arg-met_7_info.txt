@@ -1,0 +1,23 @@
+molecule: arg-met_7
+input_xyz: inputs/dipeptides/arg-met_7.xyz
+final_xyz: results/dipeptides/autosella_h/arg-met_7_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -3945703.029629208148
+final_energy_kj_mol: -3946031.280421885196
+delta_energy_kj_mol: -328.250792677049
+initial_energy_hartree: -1502.838915038219
+final_energy_hartree: -1502.963939162291
+delta_energy_hartree: -0.125024124072
+elapsed_seconds: 893.2
+elapsed_seconds_per_step: 27.1

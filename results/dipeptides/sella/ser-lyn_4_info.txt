@@ -1,0 +1,23 @@
+molecule: ser-lyn_4
+input_xyz: inputs/dipeptides/ser-lyn_4.xyz
+final_xyz: results/dipeptides/sella/ser-lyn_4_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -2602855.406663865782
+final_energy_kj_mol: -2603179.083627033979
+delta_energy_kj_mol: -323.676963168196
+initial_energy_hartree: -991.375267215607
+final_energy_hartree: -991.498549260023
+delta_energy_hartree: -0.123282044416
+elapsed_seconds: 696.6
+elapsed_seconds_per_step: 20.5

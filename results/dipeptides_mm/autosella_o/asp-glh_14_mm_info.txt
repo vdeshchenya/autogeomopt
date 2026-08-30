@@ -1,0 +1,23 @@
+molecule: asp-glh_14_mm
+input_xyz: inputs/dipeptides_mm/asp-glh_14_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/asp-glh_14_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -3042793.206363828853
+final_energy_kj_mol: -3042837.464430415072
+delta_energy_kj_mol: -44.258066586219
+initial_energy_hartree: -1158.938725646366
+final_energy_hartree: -1158.955582653665
+delta_energy_hartree: -0.016857007299
+elapsed_seconds: 531.9
+elapsed_seconds_per_step: 19.0

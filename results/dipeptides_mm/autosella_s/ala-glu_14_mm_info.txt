@@ -1,0 +1,23 @@
+molecule: ala-glu_14_mm
+input_xyz: inputs/dipeptides_mm/ala-glu_14_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ala-glu_14_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -2547684.386774375569
+final_energy_kj_mol: -2547726.859475907404
+delta_energy_kj_mol: -42.472701531835
+initial_energy_hartree: -970.361735520581
+final_energy_hartree: -970.377912518244
+delta_energy_hartree: -0.016176997663
+elapsed_seconds: 544.8
+elapsed_seconds_per_step: 16.0

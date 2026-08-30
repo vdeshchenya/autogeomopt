@@ -1,0 +1,23 @@
+molecule: lys-trp_19_mm
+input_xyz: inputs/dipeptides_mm/lys-trp_19_mm.xyz
+final_xyz: results/dipeptides_mm/sella/lys-trp_19_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 42
+converged: True
+status: ok
+initial_energy_kj_mol: -3358610.710409230553
+final_energy_kj_mol: -3358657.270208064001
+delta_energy_kj_mol: -46.559798833448
+initial_energy_hartree: -1279.227260177631
+final_energy_hartree: -1279.244993868443
+delta_energy_hartree: -0.017733690812
+elapsed_seconds: 1381.7
+elapsed_seconds_per_step: 32.9

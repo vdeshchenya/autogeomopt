@@ -1,0 +1,23 @@
+molecule: asn-hie_2_mm
+input_xyz: inputs/dipeptides_mm/asn-hie_2_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/asn-hie_2_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -2984380.126232770737
+final_energy_kj_mol: -2984435.933589473367
+delta_energy_kj_mol: -55.807356702629
+initial_energy_hartree: -1136.690358420298
+final_energy_hartree: -1136.711614319885
+delta_energy_hartree: -0.021255899587
+elapsed_seconds: 505.9
+elapsed_seconds_per_step: 20.2

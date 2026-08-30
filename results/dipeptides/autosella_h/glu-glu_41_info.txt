@@ -1,0 +1,23 @@
+molecule: glu-glu_41
+input_xyz: inputs/dipeptides/glu-glu_41.xyz
+final_xyz: results/dipeptides/autosella_h/glu-glu_41_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -2
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 19
+converged: True
+status: ok
+initial_energy_kj_mol: -3144283.068787324242
+final_energy_kj_mol: -3144374.999639783055
+delta_energy_kj_mol: -91.930852458812
+initial_energy_hartree: -1197.594172745799
+final_energy_hartree: -1197.629187358285
+delta_energy_hartree: -0.035014612486
+elapsed_seconds: 388.0
+elapsed_seconds_per_step: 20.4

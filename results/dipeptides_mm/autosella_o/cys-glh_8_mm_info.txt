@@ -1,0 +1,23 @@
+molecule: cys-glh_8_mm
+input_xyz: inputs/dipeptides_mm/cys-glh_8_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/cys-glh_8_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -3594515.814523285720
+final_energy_kj_mol: -3594546.850653187837
+delta_energy_kj_mol: -31.036129902117
+initial_energy_hartree: -1369.078769035879
+final_energy_hartree: -1369.090590073458
+delta_energy_hartree: -0.011821037579
+elapsed_seconds: 529.5
+elapsed_seconds_per_step: 21.2

@@ -1,0 +1,23 @@
+molecule: glu-lyn_8
+input_xyz: inputs/dipeptides/glu-lyn_8.xyz
+final_xyz: results/dipeptides/autosella_h/glu-lyn_8_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -3002200.076205908321
+final_energy_kj_mol: -3002620.299172414932
+delta_energy_kj_mol: -420.222966506612
+initial_energy_hartree: -1143.477618911664
+final_energy_hartree: -1143.637673386701
+delta_energy_hartree: -0.160054475037
+elapsed_seconds: 657.8
+elapsed_seconds_per_step: 23.5

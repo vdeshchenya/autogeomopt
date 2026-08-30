@@ -1,0 +1,23 @@
+molecule: asn-ile_35
+input_xyz: inputs/dipeptides/asn-ile_35.xyz
+final_xyz: results/dipeptides/autosella_h/asn-ile_35_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -2703227.432500605006
+final_energy_kj_mol: -2703311.167430542409
+delta_energy_kj_mol: -83.734929937404
+initial_energy_hartree: -1029.604952844748
+final_energy_hartree: -1029.636845795209
+delta_energy_hartree: -0.031892950461
+elapsed_seconds: 640.5
+elapsed_seconds_per_step: 22.1

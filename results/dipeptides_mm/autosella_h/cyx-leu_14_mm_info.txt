@@ -1,0 +1,23 @@
+molecule: cyx-leu_14_mm
+input_xyz: inputs/dipeptides_mm/cyx-leu_14_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/cyx-leu_14_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3304368.299600816332
+final_energy_kj_mol: -3304408.626217231154
+delta_energy_kj_mol: -40.326616414823
+initial_energy_hartree: -1258.567417002349
+final_energy_hartree: -1258.582776599360
+delta_energy_hartree: -0.015359597011
+elapsed_seconds: 498.4
+elapsed_seconds_per_step: 17.2

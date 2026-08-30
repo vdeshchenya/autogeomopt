@@ -1,0 +1,23 @@
+molecule: asn-lys_15_mm
+input_xyz: inputs/dipeptides_mm/asn-lys_15_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/asn-lys_15_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 20
+converged: True
+status: ok
+initial_energy_kj_mol: -2849597.550912489183
+final_energy_kj_mol: -2849650.319114146754
+delta_energy_kj_mol: -52.768201657571
+initial_energy_hartree: -1085.354386670943
+final_energy_hartree: -1085.374485017507
+delta_energy_hartree: -0.020098346564
+elapsed_seconds: 497.4
+elapsed_seconds_per_step: 24.9

@@ -1,0 +1,23 @@
+molecule: glu-hie_3
+input_xyz: inputs/dipeptides/glu-hie_3.xyz
+final_xyz: results/dipeptides/autosella_o/glu-hie_3_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -3138141.585537809413
+final_energy_kj_mol: -3138428.825115201063
+delta_energy_kj_mol: -287.239577391651
+initial_energy_hartree: -1195.255005313755
+final_energy_hartree: -1195.364409090877
+delta_energy_hartree: -0.109403777122
+elapsed_seconds: 842.8
+elapsed_seconds_per_step: 24.1

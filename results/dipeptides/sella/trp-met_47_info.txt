@@ -1,0 +1,23 @@
+molecule: trp-met_47
+input_xyz: inputs/dipeptides/trp-met_47.xyz
+final_xyz: results/dipeptides/sella/trp-met_47_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -4154193.604433323722
+final_energy_kj_mol: -4154463.446349161211
+delta_energy_kj_mol: -269.841915837489
+initial_energy_hartree: -1582.248781133427
+final_energy_hartree: -1582.351558491222
+delta_energy_hartree: -0.102777357795
+elapsed_seconds: 725.5
+elapsed_seconds_per_step: 25.0

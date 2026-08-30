@@ -1,0 +1,23 @@
+molecule: phe-hid_19_mm
+input_xyz: inputs/dipeptides_mm/phe-hid_19_mm.xyz
+final_xyz: results/dipeptides_mm/sella/phe-hid_19_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 38
+converged: True
+status: ok
+initial_energy_kj_mol: -3147991.829659157433
+final_energy_kj_mol: -3148034.671352669597
+delta_energy_kj_mol: -42.841693512164
+initial_energy_hartree: -1199.006765159092
+final_energy_hartree: -1199.023082698378
+delta_energy_hartree: -0.016317539286
+elapsed_seconds: 1026.3
+elapsed_seconds_per_step: 27.0

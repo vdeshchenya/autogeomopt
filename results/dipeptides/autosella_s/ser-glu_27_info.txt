@@ -1,0 +1,23 @@
+molecule: ser-glu_27
+input_xyz: inputs/dipeptides/ser-glu_27.xyz
+final_xyz: results/dipeptides/autosella_s/ser-glu_27_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -2745151.525342075154
+final_energy_kj_mol: -2745231.433902018704
+delta_energy_kj_mol: -79.908559943549
+initial_energy_hartree: -1045.572996492918
+final_energy_hartree: -1045.603432056017
+delta_energy_hartree: -0.030435563099
+elapsed_seconds: 448.3
+elapsed_seconds_per_step: 17.9

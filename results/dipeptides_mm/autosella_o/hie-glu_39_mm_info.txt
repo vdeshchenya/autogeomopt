@@ -1,0 +1,23 @@
+molecule: hie-glu_39_mm
+input_xyz: inputs/dipeptides_mm/hie-glu_39_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/hie-glu_39_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 43
+converged: True
+status: ok
+initial_energy_kj_mol: -3138377.196545375977
+final_energy_kj_mol: -3138432.703432390932
+delta_energy_kj_mol: -55.506887014955
+initial_energy_hartree: -1195.344744807154
+final_energy_hartree: -1195.365886263881
+delta_energy_hartree: -0.021141456727
+elapsed_seconds: 1038.9
+elapsed_seconds_per_step: 24.2

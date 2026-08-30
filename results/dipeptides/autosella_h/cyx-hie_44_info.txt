@@ -1,0 +1,23 @@
+molecule: cyx-hie_44
+input_xyz: inputs/dipeptides/cyx-hie_44.xyz
+final_xyz: results/dipeptides/autosella_h/cyx-hie_44_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 20
+converged: True
+status: ok
+initial_energy_kj_mol: -3585482.002246775664
+final_energy_kj_mol: -3585584.218329363503
+delta_energy_kj_mol: -102.216082587838
+initial_energy_hartree: -1365.637971657480
+final_energy_hartree: -1365.676903707232
+delta_energy_hartree: -0.038932049752
+elapsed_seconds: 366.7
+elapsed_seconds_per_step: 18.3

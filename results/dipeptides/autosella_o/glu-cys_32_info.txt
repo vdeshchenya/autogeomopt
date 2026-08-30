@@ -1,0 +1,23 @@
+molecule: glu-cys_32
+input_xyz: inputs/dipeptides/glu-cys_32.xyz
+final_xyz: results/dipeptides/autosella_o/glu-cys_32_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -3593066.697894389741
+final_energy_kj_mol: -3593140.407061005943
+delta_energy_kj_mol: -73.709166616201
+initial_energy_hartree: -1368.526829661329
+final_energy_hartree: -1368.554904000212
+delta_energy_hartree: -0.028074338883
+elapsed_seconds: 423.2
+elapsed_seconds_per_step: 20.2

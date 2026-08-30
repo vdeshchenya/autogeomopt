@@ -1,0 +1,23 @@
+molecule: asn-hid_17
+input_xyz: inputs/dipeptides/asn-hid_17.xyz
+final_xyz: results/dipeptides/sella/asn-hid_17_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 60
+converged: True
+status: ok
+initial_energy_kj_mol: -2984144.710959576536
+final_energy_kj_mol: -2984446.726412961725
+delta_energy_kj_mol: -302.015453385189
+initial_energy_hartree: -1136.600693478184
+final_energy_hartree: -1136.715725089251
+delta_energy_hartree: -0.115031611067
+elapsed_seconds: 1221.8
+elapsed_seconds_per_step: 20.4

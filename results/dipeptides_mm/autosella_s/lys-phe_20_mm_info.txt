@@ -1,0 +1,23 @@
+molecule: lys-phe_20_mm
+input_xyz: inputs/dipeptides_mm/lys-phe_20_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/lys-phe_20_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3013224.855167473666
+final_energy_kj_mol: -3013262.936236884911
+delta_energy_kj_mol: -38.081069411244
+initial_energy_hartree: -1147.676735451535
+final_energy_hartree: -1147.691239764862
+delta_energy_hartree: -0.014504313327
+elapsed_seconds: 689.8
+elapsed_seconds_per_step: 23.8

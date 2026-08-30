@@ -1,0 +1,23 @@
+molecule: met-lys_16
+input_xyz: inputs/dipeptides/met-lys_16.xyz
+final_xyz: results/dipeptides/autosella_h/met-lys_16_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3658150.743241332471
+final_energy_kj_mol: -3658503.752601318527
+delta_energy_kj_mol: -353.009359986056
+initial_energy_hartree: -1393.316033349750
+final_energy_hartree: -1393.450487514084
+delta_energy_hartree: -0.134454164334
+elapsed_seconds: 736.6
+elapsed_seconds_per_step: 24.6

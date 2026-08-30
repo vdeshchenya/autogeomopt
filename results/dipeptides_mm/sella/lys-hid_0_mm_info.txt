@@ -1,0 +1,23 @@
+molecule: lys-hid_0_mm
+input_xyz: inputs/dipeptides_mm/lys-hid_0_mm.xyz
+final_xyz: results/dipeptides_mm/sella/lys-hid_0_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 45
+converged: True
+status: ok
+initial_energy_kj_mol: -2997420.595779250376
+final_energy_kj_mol: -2997467.831486680079
+delta_energy_kj_mol: -47.235707429703
+initial_energy_hartree: -1141.657210957769
+final_energy_hartree: -1141.675202088569
+delta_energy_hartree: -0.017991130800
+elapsed_seconds: 1195.6
+elapsed_seconds_per_step: 26.6

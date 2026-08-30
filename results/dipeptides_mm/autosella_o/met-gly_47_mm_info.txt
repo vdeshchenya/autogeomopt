@@ -1,0 +1,23 @@
+molecule: met-gly_47_mm
+input_xyz: inputs/dipeptides_mm/met-gly_47_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/met-gly_47_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -3099357.879705040250
+final_energy_kj_mol: -3099385.901633966714
+delta_energy_kj_mol: -28.021928926464
+initial_energy_hartree: -1180.483071907414
+final_energy_hartree: -1180.493744896473
+delta_energy_hartree: -0.010672989059
+elapsed_seconds: 636.1
+elapsed_seconds_per_step: 17.7

@@ -1,0 +1,23 @@
+molecule: phe-asn_12
+input_xyz: inputs/dipeptides/phe-asn_12.xyz
+final_xyz: results/dipeptides/autosella_h/phe-asn_12_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2999767.841522994451
+final_energy_kj_mol: -3000200.158832050860
+delta_energy_kj_mol: -432.317309056409
+initial_energy_hartree: -1142.551229646040
+final_energy_hartree: -1142.715890612873
+delta_energy_hartree: -0.164660966833
+elapsed_seconds: 584.4
+elapsed_seconds_per_step: 25.4

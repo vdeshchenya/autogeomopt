@@ -1,0 +1,23 @@
+molecule: trp-tyr_5
+input_xyz: inputs/dipeptides/trp-tyr_5.xyz
+final_xyz: results/dipeptides/autosella_o/trp-tyr_5_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 43
+converged: True
+status: ok
+initial_energy_kj_mol: -3706308.961592305452
+final_energy_kj_mol: -3706720.794729805086
+delta_energy_kj_mol: -411.833137499634
+initial_energy_hartree: -1411.658530003268
+final_energy_hartree: -1411.815388961200
+delta_energy_hartree: -0.156858957932
+elapsed_seconds: 1352.8
+elapsed_seconds_per_step: 31.5

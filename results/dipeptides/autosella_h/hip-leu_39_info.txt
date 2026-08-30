@@ -1,0 +1,23 @@
+molecule: hip-leu_39
+input_xyz: inputs/dipeptides/hip-leu_39.xyz
+final_xyz: results/dipeptides/autosella_h/hip-leu_39_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -2852042.953769342043
+final_energy_kj_mol: -2852150.439676708542
+delta_energy_kj_mol: -107.485907366499
+initial_energy_hartree: -1086.285791429139
+final_energy_hartree: -1086.326730649145
+delta_energy_hartree: -0.040939220006
+elapsed_seconds: 551.6
+elapsed_seconds_per_step: 22.1

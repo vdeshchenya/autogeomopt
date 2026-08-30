@@ -1,0 +1,23 @@
+molecule: hid-ala_7
+input_xyz: inputs/dipeptides/hid-ala_7.xyz
+final_xyz: results/dipeptides/autosella_o/hid-ala_7_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 38
+converged: True
+status: ok
+initial_energy_kj_mol: -2541236.495266942773
+final_energy_kj_mol: -2541540.781458888203
+delta_energy_kj_mol: -304.286191945430
+initial_energy_hartree: -967.905863346586
+final_energy_hartree: -968.021759836294
+delta_energy_hartree: -0.115896489708
+elapsed_seconds: 744.2
+elapsed_seconds_per_step: 19.6

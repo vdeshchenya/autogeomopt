@@ -1,0 +1,23 @@
+molecule: hid-met_37
+input_xyz: inputs/dipeptides/hid-met_37.xyz
+final_xyz: results/dipeptides/autosella_h/hid-met_37_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -3793179.687010223512
+final_energy_kj_mol: -3793284.838582381140
+delta_energy_kj_mol: -105.151572157629
+initial_energy_hartree: -1444.745841885408
+final_energy_hartree: -1444.785892004089
+delta_energy_hartree: -0.040050118681
+elapsed_seconds: 663.7
+elapsed_seconds_per_step: 21.4

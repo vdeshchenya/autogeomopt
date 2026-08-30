@@ -1,0 +1,23 @@
+molecule: hie-ser_17
+input_xyz: inputs/dipeptides/hie-ser_17.xyz
+final_xyz: results/dipeptides/sella/hie-ser_17_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 43
+converged: True
+status: ok
+initial_energy_kj_mol: -2738674.232307251543
+final_energy_kj_mol: -2739027.573911926243
+delta_energy_kj_mol: -353.341604674701
+initial_energy_hartree: -1043.105925868560
+final_energy_hartree: -1043.240506578213
+delta_energy_hartree: -0.134580709653
+elapsed_seconds: 790.3
+elapsed_seconds_per_step: 18.4

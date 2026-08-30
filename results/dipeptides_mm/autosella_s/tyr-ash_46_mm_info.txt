@@ -1,0 +1,23 @@
+molecule: tyr-ash_46_mm
+input_xyz: inputs/dipeptides_mm/tyr-ash_46_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/tyr-ash_46_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -3249849.974259054754
+final_energy_kj_mol: -3249890.051781288348
+delta_energy_kj_mol: -40.077522233594
+initial_energy_hartree: -1237.802483531415
+final_energy_hartree: -1237.817748253463
+delta_energy_hartree: -0.015264722048
+elapsed_seconds: 536.4
+elapsed_seconds_per_step: 25.5

@@ -1,0 +1,23 @@
+molecule: lyn-ser_28_mm
+input_xyz: inputs/dipeptides_mm/lyn-ser_28_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/lyn-ser_28_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -2603128.541520407889
+final_energy_kj_mol: -2603160.973032618873
+delta_energy_kj_mol: -32.431512210984
+initial_energy_hartree: -991.479298788278
+final_energy_hartree: -991.491651298910
+delta_energy_hartree: -0.012352510632
+elapsed_seconds: 601.6
+elapsed_seconds_per_step: 21.5

@@ -1,0 +1,23 @@
+molecule: ile-ile_38_mm
+input_xyz: inputs/dipeptides_mm/ile-ile_38_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ile-ile_38_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -2569922.488327850588
+final_energy_kj_mol: -2569954.743685172405
+delta_energy_kj_mol: -32.255357321817
+initial_energy_hartree: -978.831781076512
+final_energy_hartree: -978.844066493290
+delta_energy_hartree: -0.012285416778
+elapsed_seconds: 784.1
+elapsed_seconds_per_step: 23.8

@@ -1,0 +1,23 @@
+molecule: hie-ile_27
+input_xyz: inputs/dipeptides/hie-ile_27.xyz
+final_xyz: results/dipeptides/autosella_h/hie-ile_27_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -2851003.644489509985
+final_energy_kj_mol: -2851095.390504404902
+delta_energy_kj_mol: -91.746014894918
+initial_energy_hartree: -1085.889939430455
+final_energy_hartree: -1085.924883642031
+delta_energy_hartree: -0.034944211576
+elapsed_seconds: 488.2
+elapsed_seconds_per_step: 22.2

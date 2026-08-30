@@ -1,0 +1,23 @@
+molecule: ash-met_46
+input_xyz: inputs/dipeptides/ash-met_46.xyz
+final_xyz: results/dipeptides/autosella_s/ash-met_46_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -3697362.520530020352
+final_energy_kj_mol: -3697671.216534889303
+delta_energy_kj_mol: -308.696004868951
+initial_energy_hartree: -1408.251010562870
+final_energy_hartree: -1408.368586661616
+delta_energy_hartree: -0.117576098746
+elapsed_seconds: 604.4
+elapsed_seconds_per_step: 22.4

@@ -1,0 +1,23 @@
+molecule: hid-arg_35
+input_xyz: inputs/dipeptides/hid-arg_35.xyz
+final_xyz: results/dipeptides/autosella_s/hid-arg_35_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -3284883.767000112683
+final_energy_kj_mol: -3285016.094366492238
+delta_energy_kj_mol: -132.327366379555
+initial_energy_hartree: -1251.146150471700
+final_energy_hartree: -1251.196551303751
+delta_energy_hartree: -0.050400832051
+elapsed_seconds: 1089.0
+elapsed_seconds_per_step: 26.6

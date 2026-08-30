@@ -1,0 +1,23 @@
+molecule: thr-cyx_12
+input_xyz: inputs/dipeptides/thr-cyx_12.xyz
+final_xyz: results/dipeptides/autosella_h/thr-cyx_12_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -3295249.541751467157
+final_energy_kj_mol: -3295522.227081384044
+delta_energy_kj_mol: -272.685329916887
+initial_energy_hartree: -1255.094265563960
+final_energy_hartree: -1255.198125920982
+delta_energy_hartree: -0.103860357022
+elapsed_seconds: 459.3
+elapsed_seconds_per_step: 17.0

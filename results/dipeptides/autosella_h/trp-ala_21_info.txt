@@ -1,0 +1,23 @@
+molecule: trp-ala_21
+input_xyz: inputs/dipeptides/trp-ala_21.xyz
+final_xyz: results/dipeptides/autosella_h/trp-ala_21_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -2902612.745205218904
+final_energy_kj_mol: -2902719.428814671468
+delta_energy_kj_mol: -106.683609452564
+initial_energy_hartree: -1105.546807761213
+final_energy_hartree: -1105.587441402082
+delta_energy_hartree: -0.040633640869
+elapsed_seconds: 516.8
+elapsed_seconds_per_step: 23.5

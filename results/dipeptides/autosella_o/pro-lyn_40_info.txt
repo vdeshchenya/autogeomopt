@@ -1,0 +1,23 @@
+molecule: pro-lyn_40
+input_xyz: inputs/dipeptides/pro-lyn_40.xyz
+final_xyz: results/dipeptides/autosella_o/pro-lyn_40_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -2608780.592372398358
+final_energy_kj_mol: -2608908.492503899615
+delta_energy_kj_mol: -127.900131501257
+initial_energy_hartree: -993.632051265178
+final_energy_hartree: -993.680765852519
+delta_energy_hartree: -0.048714587341
+elapsed_seconds: 504.7
+elapsed_seconds_per_step: 20.2

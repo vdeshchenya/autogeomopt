@@ -1,0 +1,23 @@
+molecule: glh-ser_7_mm
+input_xyz: inputs/dipeptides_mm/glh-ser_7_mm.xyz
+final_xyz: results/dipeptides_mm/sella/glh-ser_7_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -2746541.275834158063
+final_energy_kj_mol: -2746575.825689244084
+delta_energy_kj_mol: -34.549855086021
+initial_energy_hartree: -1046.102324500123
+final_energy_hartree: -1046.115483844945
+delta_energy_hartree: -0.013159344822
+elapsed_seconds: 614.2
+elapsed_seconds_per_step: 18.1

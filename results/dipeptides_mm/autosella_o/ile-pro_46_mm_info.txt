@@ -1,0 +1,23 @@
+molecule: ile-pro_46_mm
+input_xyz: inputs/dipeptides_mm/ile-pro_46_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/ile-pro_46_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2463582.780371569097
+final_energy_kj_mol: -2463611.467233547010
+delta_energy_kj_mol: -28.686861977912
+initial_energy_hartree: -938.329125369674
+final_energy_hartree: -938.340051618357
+delta_energy_hartree: -0.010926248683
+elapsed_seconds: 451.7
+elapsed_seconds_per_step: 19.6

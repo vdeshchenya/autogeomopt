@@ -1,0 +1,23 @@
+molecule: asn-trp_17_mm
+input_xyz: inputs/dipeptides_mm/asn-trp_17_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/asn-trp_17_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -3345580.130657187197
+final_energy_kj_mol: -3345628.142991361674
+delta_energy_kj_mol: -48.012334174477
+initial_energy_hartree: -1274.264174463925
+final_energy_hartree: -1274.282461396230
+delta_energy_hartree: -0.018286932305
+elapsed_seconds: 562.2
+elapsed_seconds_per_step: 24.4

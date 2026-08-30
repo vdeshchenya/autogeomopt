@@ -1,0 +1,23 @@
+molecule: trp-glu_42
+input_xyz: inputs/dipeptides/trp-glu_42.xyz
+final_xyz: results/dipeptides/autosella_o/trp-glu_42_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -3499439.095419276040
+final_energy_kj_mol: -3499579.357920156792
+delta_energy_kj_mol: -140.262500880752
+initial_energy_hartree: -1332.865959224622
+final_energy_hartree: -1332.919382389787
+delta_energy_hartree: -0.053423165165
+elapsed_seconds: 944.5
+elapsed_seconds_per_step: 27.8

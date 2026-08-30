@@ -1,0 +1,23 @@
+molecule: cys-thr_45_mm
+input_xyz: inputs/dipeptides_mm/cys-thr_45_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/cys-thr_45_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3296908.834013794083
+final_energy_kj_mol: -3296936.402590128593
+delta_energy_kj_mol: -27.568576334510
+initial_energy_hartree: -1255.726256609541
+final_energy_hartree: -1255.736756925717
+delta_energy_hartree: -0.010500316176
+elapsed_seconds: 632.4
+elapsed_seconds_per_step: 21.8

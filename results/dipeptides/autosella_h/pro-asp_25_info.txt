@@ -1,0 +1,23 @@
+molecule: pro-asp_25
+input_xyz: inputs/dipeptides/pro-asp_25.xyz
+final_xyz: results/dipeptides/autosella_h/pro-asp_25_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 19
+converged: True
+status: ok
+initial_energy_kj_mol: -2647625.675502870698
+final_energy_kj_mol: -2647719.215887177736
+delta_energy_kj_mol: -93.540384307038
+initial_energy_hartree: -1008.427362049592
+final_energy_hartree: -1008.462989700383
+delta_energy_hartree: -0.035627650791
+elapsed_seconds: 383.2
+elapsed_seconds_per_step: 20.2

@@ -1,0 +1,23 @@
+molecule: arg-ash_7_mm
+input_xyz: inputs/dipeptides_mm/arg-ash_7_mm.xyz
+final_xyz: results/dipeptides_mm/sella/arg-ash_7_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3189302.137930228841
+final_energy_kj_mol: -3189353.736251097638
+delta_energy_kj_mol: -51.598320868798
+initial_energy_hartree: -1214.741030610850
+final_energy_hartree: -1214.760683373354
+delta_energy_hartree: -0.019652762504
+elapsed_seconds: 707.1
+elapsed_seconds_per_step: 22.1

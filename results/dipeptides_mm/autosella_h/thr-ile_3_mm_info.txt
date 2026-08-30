@@ -1,0 +1,23 @@
+molecule: thr-ile_3_mm
+input_xyz: inputs/dipeptides_mm/thr-ile_3_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/thr-ile_3_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2561041.040631194133
+final_energy_kj_mol: -2561089.459412868600
+delta_energy_kj_mol: -48.418781674467
+initial_energy_hartree: -975.449016301722
+final_energy_hartree: -975.467458041704
+delta_energy_hartree: -0.018441739982
+elapsed_seconds: 526.2
+elapsed_seconds_per_step: 17.5

@@ -1,0 +1,23 @@
+molecule: gly-cys_30_mm
+input_xyz: inputs/dipeptides_mm/gly-cys_30_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/gly-cys_30_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -2893024.281036979519
+final_energy_kj_mol: -2893049.407504000235
+delta_energy_kj_mol: -25.126467020717
+initial_energy_hartree: -1101.894754634236
+final_energy_hartree: -1101.904324800098
+delta_energy_hartree: -0.009570165862
+elapsed_seconds: 257.2
+elapsed_seconds_per_step: 12.2

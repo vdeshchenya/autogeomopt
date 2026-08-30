@@ -1,0 +1,23 @@
+molecule: pro-ile_10_mm
+input_xyz: inputs/dipeptides_mm/pro-ile_10_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/pro-ile_10_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2463561.842758208048
+final_energy_kj_mol: -2463592.554636307992
+delta_energy_kj_mol: -30.711878099944
+initial_energy_hartree: -938.321150653911
+final_energy_hartree: -938.332848190501
+delta_energy_hartree: -0.011697536590
+elapsed_seconds: 519.0
+elapsed_seconds_per_step: 21.6

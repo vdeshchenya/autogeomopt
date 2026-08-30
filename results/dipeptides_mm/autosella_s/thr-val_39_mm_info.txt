@@ -1,0 +1,23 @@
+molecule: thr-val_39_mm
+input_xyz: inputs/dipeptides_mm/thr-val_39_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/thr-val_39_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2457867.044021993876
+final_energy_kj_mol: -2457900.143037785776
+delta_energy_kj_mol: -33.099015791900
+initial_energy_hartree: -936.152116367796
+final_energy_hartree: -936.164723117115
+delta_energy_hartree: -0.012606749319
+elapsed_seconds: 519.3
+elapsed_seconds_per_step: 17.3

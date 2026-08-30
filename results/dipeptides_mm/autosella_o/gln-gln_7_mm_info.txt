@@ -1,0 +1,23 @@
+molecule: gln-gln_7_mm
+input_xyz: inputs/dipeptides_mm/gln-gln_7_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/gln-gln_7_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 61
+converged: True
+status: ok
+initial_energy_kj_mol: -3042977.252886298113
+final_energy_kj_mol: -3043033.580789695028
+delta_energy_kj_mol: -56.327903396916
+initial_energy_hartree: -1159.008825264626
+final_energy_hartree: -1159.030279429978
+delta_energy_hartree: -0.021454165352
+elapsed_seconds: 1420.1
+elapsed_seconds_per_step: 23.3

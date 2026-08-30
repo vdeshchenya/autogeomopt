@@ -1,0 +1,23 @@
+molecule: trp-val_47_mm
+input_xyz: inputs/dipeptides_mm/trp-val_47_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/trp-val_47_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -3109067.796707103960
+final_energy_kj_mol: -3109111.662473542616
+delta_energy_kj_mol: -43.865766438656
+initial_energy_hartree: -1184.181383975736
+final_energy_hartree: -1184.198091563800
+delta_energy_hartree: -0.016707588064
+elapsed_seconds: 601.8
+elapsed_seconds_per_step: 25.1

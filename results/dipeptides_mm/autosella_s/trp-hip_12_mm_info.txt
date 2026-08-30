@@ -1,0 +1,23 @@
+molecule: trp-hip_12_mm
+input_xyz: inputs/dipeptides_mm/trp-hip_12_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/trp-hip_12_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -3494451.764215015806
+final_energy_kj_mol: -3494501.376484713517
+delta_energy_kj_mol: -49.612269697711
+initial_energy_hartree: -1330.966385090516
+final_energy_hartree: -1330.985281406079
+delta_energy_hartree: -0.018896315563
+elapsed_seconds: 1156.9
+elapsed_seconds_per_step: 33.1

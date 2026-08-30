@@ -1,0 +1,23 @@
+molecule: phe-gly_6
+input_xyz: inputs/dipeptides/phe-gly_6.xyz
+final_xyz: results/dipeptides/autosella_h/phe-gly_6_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 19
+converged: True
+status: ok
+initial_energy_kj_mol: -2453881.406243780628
+final_energy_kj_mol: -2454133.521755541209
+delta_energy_kj_mol: -252.115511760581
+initial_energy_hartree: -934.634067110321
+final_energy_hartree: -934.730092837375
+delta_energy_hartree: -0.096025727054
+elapsed_seconds: 359.0
+elapsed_seconds_per_step: 18.9

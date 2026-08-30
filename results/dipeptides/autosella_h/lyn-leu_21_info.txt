@@ -1,0 +1,23 @@
+molecule: lyn-leu_21
+input_xyz: inputs/dipeptides/lyn-leu_21.xyz
+final_xyz: results/dipeptides/autosella_h/lyn-leu_21_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -2715154.629941071849
+final_energy_kj_mol: -2715241.157136010937
+delta_energy_kj_mol: -86.527194939088
+initial_energy_hartree: -1034.147782430826
+final_energy_hartree: -1034.180738898859
+delta_energy_hartree: -0.032956468033
+elapsed_seconds: 447.5
+elapsed_seconds_per_step: 21.3

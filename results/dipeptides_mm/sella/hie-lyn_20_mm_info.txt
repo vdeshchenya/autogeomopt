@@ -1,0 +1,23 @@
+molecule: hie-lyn_20_mm
+input_xyz: inputs/dipeptides_mm/hie-lyn_20_mm.xyz
+final_xyz: results/dipeptides_mm/sella/hie-lyn_20_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -2996356.012801144272
+final_energy_kj_mol: -2996395.245852089487
+delta_energy_kj_mol: -39.233050945215
+initial_energy_hartree: -1141.251732715800
+final_energy_hartree: -1141.266675795721
+delta_energy_hartree: -0.014943079921
+elapsed_seconds: 790.9
+elapsed_seconds_per_step: 22.6

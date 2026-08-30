@@ -1,0 +1,23 @@
+molecule: hid-ash_9
+input_xyz: inputs/dipeptides/hid-ash_9.xyz
+final_xyz: results/dipeptides/autosella_o/hid-ash_9_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -3036350.419701122679
+final_energy_kj_mol: -3036621.720622185152
+delta_energy_kj_mol: -271.300921062473
+initial_energy_hartree: -1156.484797805042
+final_energy_hartree: -1156.588130868579
+delta_energy_hartree: -0.103333063537
+elapsed_seconds: 559.3
+elapsed_seconds_per_step: 23.3

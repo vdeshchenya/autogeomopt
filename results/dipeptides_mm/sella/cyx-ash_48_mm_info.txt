@@ -1,0 +1,23 @@
+molecule: cyx-ash_48_mm
+input_xyz: inputs/dipeptides_mm/cyx-ash_48_mm.xyz
+final_xyz: results/dipeptides_mm/sella/cyx-ash_48_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3489902.043687712867
+final_energy_kj_mol: -3489942.183348636143
+delta_energy_kj_mol: -40.139660923276
+initial_energy_hartree: -1329.233488060599
+final_energy_hartree: -1329.248776450024
+delta_energy_hartree: -0.015288389425
+elapsed_seconds: 522.7
+elapsed_seconds_per_step: 16.3

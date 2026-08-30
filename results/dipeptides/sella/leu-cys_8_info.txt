@@ -1,0 +1,23 @@
+molecule: leu-cys_8
+input_xyz: inputs/dipeptides/leu-cys_8.xyz
+final_xyz: results/dipeptides/sella/leu-cys_8_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 53
+converged: True
+status: ok
+initial_energy_kj_mol: -3305535.465708188247
+final_energy_kj_mol: -3305771.475773940329
+delta_energy_kj_mol: -236.010065752082
+initial_energy_hartree: -1259.011967094766
+final_energy_hartree: -1259.101858581401
+delta_energy_hartree: -0.089891486635
+elapsed_seconds: 1049.1
+elapsed_seconds_per_step: 19.8

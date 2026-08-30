@@ -1,0 +1,23 @@
+molecule: tyr-arg_4
+input_xyz: inputs/dipeptides/tyr-arg_4.xyz
+final_xyz: results/dipeptides/sella/tyr-arg_4_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3497821.872999983374
+final_energy_kj_mol: -3498292.259817564860
+delta_energy_kj_mol: -470.386817581486
+initial_energy_hartree: -1332.249991736006
+final_energy_hartree: -1332.429152612857
+delta_energy_hartree: -0.179160876851
+elapsed_seconds: 895.7
+elapsed_seconds_per_step: 28.0

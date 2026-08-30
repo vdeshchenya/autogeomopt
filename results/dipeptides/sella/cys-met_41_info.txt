@@ -1,0 +1,23 @@
+molecule: cys-met_41
+input_xyz: inputs/dipeptides/cys-met_41.xyz
+final_xyz: results/dipeptides/sella/cys-met_41_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -4247883.500755307265
+final_energy_kj_mol: -4247983.786812442355
+delta_energy_kj_mol: -100.286057135090
+initial_energy_hartree: -1617.933378043348
+final_energy_hartree: -1617.971574985228
+delta_energy_hartree: -0.038196941880
+elapsed_seconds: 516.2
+elapsed_seconds_per_step: 17.2

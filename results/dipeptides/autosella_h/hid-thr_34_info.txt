@@ -1,0 +1,23 @@
+molecule: hid-thr_34
+input_xyz: inputs/dipeptides/hid-thr_34.xyz
+final_xyz: results/dipeptides/autosella_h/hid-thr_34_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -2841936.413756665308
+final_energy_kj_mol: -2842175.485124536324
+delta_energy_kj_mol: -239.071367871016
+initial_energy_hartree: -1082.436413634260
+final_energy_hartree: -1082.527471109293
+delta_energy_hartree: -0.091057475033
+elapsed_seconds: 698.6
+elapsed_seconds_per_step: 20.5

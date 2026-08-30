@@ -1,0 +1,23 @@
+molecule: ile-hid_4
+input_xyz: inputs/dipeptides/ile-hid_4.xyz
+final_xyz: results/dipeptides/autosella_s/ile-hid_4_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -2850779.672324825544
+final_energy_kj_mol: -2851094.239863542374
+delta_energy_kj_mol: -314.567538716830
+initial_energy_hartree: -1085.804632938191
+final_energy_hartree: -1085.924445386072
+delta_energy_hartree: -0.119812447881
+elapsed_seconds: 878.4
+elapsed_seconds_per_step: 21.4

@@ -1,0 +1,23 @@
+molecule: asn-ser_15
+input_xyz: inputs/dipeptides/asn-ser_15.xyz
+final_xyz: results/dipeptides/autosella_o/asn-ser_15_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2591019.592276133131
+final_energy_kj_mol: -2591243.049306123052
+delta_energy_kj_mol: -223.457029989921
+initial_energy_hartree: -986.867243596119
+final_energy_hartree: -986.952353883940
+delta_energy_hartree: -0.085110287821
+elapsed_seconds: 561.7
+elapsed_seconds_per_step: 18.7

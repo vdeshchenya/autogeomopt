@@ -1,0 +1,23 @@
+molecule: ala-thr_4
+input_xyz: inputs/dipeptides/ala-thr_4.xyz
+final_xyz: results/dipeptides/autosella_h/ala-thr_4_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -2251295.066753213760
+final_energy_kj_mol: -2251513.358616491314
+delta_energy_kj_mol: -218.291863277555
+initial_energy_hartree: -857.473005480658
+final_energy_hartree: -857.556148460377
+delta_energy_hartree: -0.083142979719
+elapsed_seconds: 522.2
+elapsed_seconds_per_step: 16.8

@@ -1,0 +1,23 @@
+molecule: cys-pro_0
+input_xyz: inputs/dipeptides/cys-pro_0.xyz
+final_xyz: results/dipeptides/sella/cys-pro_0_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -3199170.667729640380
+final_energy_kj_mol: -3199450.023360519204
+delta_energy_kj_mol: -279.355630878825
+initial_energy_hartree: -1218.499755103140
+final_energy_hartree: -1218.606156043623
+delta_energy_hartree: -0.106400940483
+elapsed_seconds: 459.7
+elapsed_seconds_per_step: 16.4

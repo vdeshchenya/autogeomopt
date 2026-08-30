@@ -1,0 +1,23 @@
+molecule: ash-glh_47_mm
+input_xyz: inputs/dipeptides_mm/ash-glh_47_mm.xyz
+final_xyz: results/dipeptides_mm/sella/ash-glh_47_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3044116.414812802803
+final_energy_kj_mol: -3044167.665143312421
+delta_energy_kj_mol: -51.250330509618
+initial_energy_hartree: -1159.442709127863
+final_energy_hartree: -1159.462229347839
+delta_energy_hartree: -0.019520219976
+elapsed_seconds: 601.6
+elapsed_seconds_per_step: 18.8

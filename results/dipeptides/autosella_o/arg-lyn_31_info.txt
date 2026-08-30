@@ -1,0 +1,23 @@
+molecule: arg-lyn_31
+input_xyz: inputs/dipeptides/arg-lyn_31.xyz
+final_xyz: results/dipeptides/autosella_o/arg-lyn_31_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3149008.058263057843
+final_energy_kj_mol: -3149122.020996252540
+delta_energy_kj_mol: -113.962733194698
+initial_energy_hartree: -1199.393826192588
+final_energy_hartree: -1199.437232305269
+delta_energy_hartree: -0.043406112681
+elapsed_seconds: 801.5
+elapsed_seconds_per_step: 25.0

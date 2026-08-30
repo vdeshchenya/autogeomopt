@@ -1,0 +1,23 @@
+molecule: ala-tyr_8
+input_xyz: inputs/dipeptides/ala-tyr_8.xyz
+final_xyz: results/dipeptides/autosella_h/ala-tyr_8_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -2754532.891789558344
+final_energy_kj_mol: -2754823.497534283902
+delta_energy_kj_mol: -290.605744725559
+initial_energy_hartree: -1049.146170263889
+final_energy_hartree: -1049.256856146437
+delta_energy_hartree: -0.110685882548
+elapsed_seconds: 773.5
+elapsed_seconds_per_step: 22.7

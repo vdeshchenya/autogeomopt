@@ -1,0 +1,23 @@
+molecule: trp-lys_25
+input_xyz: inputs/dipeptides/trp-lys_25.xyz
+final_xyz: results/dipeptides/autosella_h/trp-lys_25_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 50
+converged: True
+status: ok
+initial_energy_kj_mol: -3358531.247555187438
+final_energy_kj_mol: -3358658.590426631738
+delta_energy_kj_mol: -127.342871444300
+initial_energy_hartree: -1279.196994374944
+final_energy_hartree: -1279.245496713139
+delta_energy_hartree: -0.048502338195
+elapsed_seconds: 1637.3
+elapsed_seconds_per_step: 32.7

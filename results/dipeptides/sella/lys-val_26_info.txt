@@ -1,0 +1,23 @@
+molecule: lys-val_26
+input_xyz: inputs/dipeptides/lys-val_26.xyz
+final_xyz: results/dipeptides/sella/lys-val_26_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 38
+converged: True
+status: ok
+initial_energy_kj_mol: -2612986.176010296680
+final_energy_kj_mol: -2613084.953251279891
+delta_energy_kj_mol: -98.777240983211
+initial_energy_hartree: -995.233873476333
+final_energy_hartree: -995.271495740491
+delta_energy_hartree: -0.037622264158
+elapsed_seconds: 895.3
+elapsed_seconds_per_step: 23.6

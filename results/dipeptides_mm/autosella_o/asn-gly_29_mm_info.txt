@@ -1,0 +1,23 @@
+molecule: asn-gly_29_mm
+input_xyz: inputs/dipeptides_mm/asn-gly_29_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/asn-gly_29_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -2290526.599803680554
+final_energy_kj_mol: -2290569.460417456925
+delta_energy_kj_mol: -42.860613776371
+initial_energy_hartree: -872.415507266047
+final_energy_hartree: -872.431832011681
+delta_energy_hartree: -0.016324745634
+elapsed_seconds: 416.8
+elapsed_seconds_per_step: 14.4

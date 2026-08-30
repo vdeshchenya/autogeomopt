@@ -1,0 +1,23 @@
+molecule: met-phe_1
+input_xyz: inputs/dipeptides/met-phe_1.xyz
+final_xyz: results/dipeptides/sella/met-phe_1_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3808762.036860825028
+final_energy_kj_mol: -3809078.290384354070
+delta_energy_kj_mol: -316.253523529042
+initial_energy_hartree: -1450.680845500068
+final_energy_hartree: -1450.801300105650
+delta_energy_hartree: -0.120454605582
+elapsed_seconds: 744.4
+elapsed_seconds_per_step: 25.7

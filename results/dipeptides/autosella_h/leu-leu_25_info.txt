@@ -1,0 +1,23 @@
+molecule: leu-leu_25
+input_xyz: inputs/dipeptides/leu-leu_25.xyz
+final_xyz: results/dipeptides/autosella_h/leu-leu_25_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 18
+converged: True
+status: ok
+initial_energy_kj_mol: -2569880.658390305005
+final_energy_kj_mol: -2569959.587166474201
+delta_energy_kj_mol: -78.928776169196
+initial_energy_hartree: -978.815848894722
+final_energy_hartree: -978.845911277890
+delta_energy_hartree: -0.030062383168
+elapsed_seconds: 351.7
+elapsed_seconds_per_step: 19.5

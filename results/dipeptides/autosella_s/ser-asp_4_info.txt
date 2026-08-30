@@ -1,0 +1,23 @@
+molecule: ser-asp_4
+input_xyz: inputs/dipeptides/ser-asp_4.xyz
+final_xyz: results/dipeptides/autosella_s/ser-asp_4_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 43
+converged: True
+status: ok
+initial_energy_kj_mol: -2641748.374944583513
+final_energy_kj_mol: -2642039.156002693810
+delta_energy_kj_mol: -290.781058110297
+initial_energy_hartree: -1006.188816490526
+final_energy_hartree: -1006.299569146416
+delta_energy_hartree: -0.110752655890
+elapsed_seconds: 741.2
+elapsed_seconds_per_step: 17.2

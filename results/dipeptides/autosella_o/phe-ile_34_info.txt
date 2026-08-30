@@ -1,0 +1,23 @@
+molecule: phe-ile_34
+input_xyz: inputs/dipeptides/phe-ile_34.xyz
+final_xyz: results/dipeptides/autosella_o/phe-ile_34_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 42
+converged: True
+status: ok
+initial_energy_kj_mol: -2866551.418132768013
+final_energy_kj_mol: -2866895.381835880224
+delta_energy_kj_mol: -343.963703112211
+initial_energy_hartree: -1091.811773663248
+final_energy_hartree: -1091.942782518835
+delta_energy_hartree: -0.131008855587
+elapsed_seconds: 941.7
+elapsed_seconds_per_step: 22.4

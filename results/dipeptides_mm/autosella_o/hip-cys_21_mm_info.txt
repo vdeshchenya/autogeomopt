@@ -1,0 +1,23 @@
+molecule: hip-cys_21_mm
+input_xyz: inputs/dipeptides_mm/hip-cys_21_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/hip-cys_21_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -3587954.578853444662
+final_energy_kj_mol: -3587995.368158355821
+delta_energy_kj_mol: -40.789304911159
+initial_energy_hartree: -1366.579726350373
+final_energy_hartree: -1366.595262176125
+delta_energy_hartree: -0.015535825752
+elapsed_seconds: 409.7
+elapsed_seconds_per_step: 18.6

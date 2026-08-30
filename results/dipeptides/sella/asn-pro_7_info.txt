@@ -1,0 +1,23 @@
+molecule: asn-pro_7
+input_xyz: inputs/dipeptides/asn-pro_7.xyz
+final_xyz: results/dipeptides/sella/asn-pro_7_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 40
+converged: True
+status: ok
+initial_energy_kj_mol: -2596645.280634124763
+final_energy_kj_mol: -2596938.703344332054
+delta_energy_kj_mol: -293.422710207291
+initial_energy_hartree: -989.009955129344
+final_energy_hartree: -989.121713937380
+delta_energy_hartree: -0.111758808036
+elapsed_seconds: 691.0
+elapsed_seconds_per_step: 17.3

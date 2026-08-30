@@ -1,0 +1,23 @@
+molecule: val-tyr_33_mm
+input_xyz: inputs/dipeptides_mm/val-tyr_33_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/val-tyr_33_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -2961170.793379810173
+final_energy_kj_mol: -2961202.030301182065
+delta_energy_kj_mol: -31.236921371892
+initial_energy_hartree: -1127.850390398989
+final_energy_hartree: -1127.862287914000
+delta_energy_hartree: -0.011897515011
+elapsed_seconds: 485.4
+elapsed_seconds_per_step: 23.1

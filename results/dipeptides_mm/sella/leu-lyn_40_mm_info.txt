@@ -1,0 +1,23 @@
+molecule: leu-lyn_40_mm
+input_xyz: inputs/dipeptides_mm/leu-lyn_40_mm.xyz
+final_xyz: results/dipeptides_mm/sella/leu-lyn_40_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -2715204.756894705351
+final_energy_kj_mol: -2715236.354679059703
+delta_energy_kj_mol: -31.597784354351
+initial_energy_hartree: -1034.166874779147
+final_energy_hartree: -1034.178909739609
+delta_energy_hartree: -0.012034960462
+elapsed_seconds: 866.1
+elapsed_seconds_per_step: 24.1

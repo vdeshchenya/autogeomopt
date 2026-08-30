@@ -1,0 +1,23 @@
+molecule: leu-arg_49_mm
+input_xyz: inputs/dipeptides_mm/leu-arg_49_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/leu-arg_49_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -3003752.688755964860
+final_energy_kj_mol: -3003806.053020090330
+delta_energy_kj_mol: -53.364264125470
+initial_energy_hartree: -1144.068977800734
+final_energy_hartree: -1144.089303175502
+delta_energy_hartree: -0.020325374768
+elapsed_seconds: 676.7
+elapsed_seconds_per_step: 27.1

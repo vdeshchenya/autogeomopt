@@ -1,0 +1,23 @@
+molecule: glu-hip_30_mm
+input_xyz: inputs/dipeptides_mm/glu-hip_30_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/glu-hip_30_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -3139715.392937828321
+final_energy_kj_mol: -3139804.978274345864
+delta_energy_kj_mol: -89.585336517543
+initial_energy_hartree: -1195.854436894835
+final_energy_hartree: -1195.888558147480
+delta_energy_hartree: -0.034121252645
+elapsed_seconds: 865.9
+elapsed_seconds_per_step: 24.7

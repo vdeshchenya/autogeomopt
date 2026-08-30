@@ -1,0 +1,23 @@
+molecule: leu-trp_6
+input_xyz: inputs/dipeptides/leu-trp_6.xyz
+final_xyz: results/dipeptides/autosella_s/leu-trp_6_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3211930.745631982107
+final_energy_kj_mol: -3212288.365297007374
+delta_energy_kj_mol: -357.619665025268
+initial_energy_hartree: -1223.359812103517
+final_energy_hartree: -1223.496022240303
+delta_energy_hartree: -0.136210136786
+elapsed_seconds: 742.3
+elapsed_seconds_per_step: 28.6

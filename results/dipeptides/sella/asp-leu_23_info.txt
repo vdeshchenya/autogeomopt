@@ -1,0 +1,23 @@
+molecule: asp-leu_23
+input_xyz: inputs/dipeptides/asp-leu_23.xyz
+final_xyz: results/dipeptides/sella/asp-leu_23_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -2753798.409438970033
+final_energy_kj_mol: -2754080.373933317140
+delta_energy_kj_mol: -281.964494347107
+initial_energy_hartree: -1048.866420710873
+final_energy_hartree: -1048.973815314973
+delta_energy_hartree: -0.107394604100
+elapsed_seconds: 717.4
+elapsed_seconds_per_step: 19.9

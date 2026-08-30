@@ -1,0 +1,23 @@
+molecule: met-glu_16
+input_xyz: inputs/dipeptides/met-glu_16.xyz
+final_xyz: results/dipeptides/autosella_s/met-glu_16_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3799160.398808549158
+final_energy_kj_mol: -3799467.176158846822
+delta_energy_kj_mol: -306.777350297663
+initial_energy_hartree: -1447.023774705658
+final_energy_hartree: -1447.140620027472
+delta_energy_hartree: -0.116845321814
+elapsed_seconds: 695.4
+elapsed_seconds_per_step: 21.7

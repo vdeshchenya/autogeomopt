@@ -1,0 +1,23 @@
+molecule: lyn-ile_30
+input_xyz: inputs/dipeptides/lyn-ile_30.xyz
+final_xyz: results/dipeptides/autosella_h/lyn-ile_30_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2715120.427992959507
+final_energy_kj_mol: -2715236.230454234406
+delta_energy_kj_mol: -115.802461274900
+initial_energy_hartree: -1034.134755596772
+final_energy_hartree: -1034.178862424872
+delta_energy_hartree: -0.044106828100
+elapsed_seconds: 509.6
+elapsed_seconds_per_step: 22.2

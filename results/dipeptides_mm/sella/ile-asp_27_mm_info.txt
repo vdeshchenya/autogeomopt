@@ -1,0 +1,23 @@
+molecule: ile-asp_27_mm
+input_xyz: inputs/dipeptides_mm/ile-asp_27_mm.xyz
+final_xyz: results/dipeptides_mm/sella/ile-asp_27_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 40
+converged: True
+status: ok
+initial_energy_kj_mol: -2754063.073959680740
+final_energy_kj_mol: -2754101.296413581353
+delta_energy_kj_mol: -38.222453900613
+initial_energy_hartree: -1048.967226103009
+final_energy_hartree: -1048.981784266844
+delta_energy_hartree: -0.014558163835
+elapsed_seconds: 867.9
+elapsed_seconds_per_step: 21.7

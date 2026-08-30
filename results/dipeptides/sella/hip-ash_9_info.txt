@@ -1,0 +1,23 @@
+molecule: hip-ash_9
+input_xyz: inputs/dipeptides/hip-ash_9.xyz
+final_xyz: results/dipeptides/sella/hip-ash_9_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -3037238.481204361655
+final_energy_kj_mol: -3037615.492438974790
+delta_energy_kj_mol: -377.011234613135
+initial_energy_hartree: -1156.823042568014
+final_energy_hartree: -1156.966638563589
+delta_energy_hartree: -0.143595995575
+elapsed_seconds: 985.0
+elapsed_seconds_per_step: 24.0

@@ -1,0 +1,23 @@
+molecule: phe-ash_46_mm
+input_xyz: inputs/dipeptides_mm/phe-ash_46_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/phe-ash_46_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -3052402.409290871117
+final_energy_kj_mol: -3052434.059212523047
+delta_energy_kj_mol: -31.649921651930
+initial_energy_hartree: -1162.598677749405
+final_energy_hartree: -1162.610732567915
+delta_energy_hartree: -0.012054818510
+elapsed_seconds: 533.0
+elapsed_seconds_per_step: 25.4

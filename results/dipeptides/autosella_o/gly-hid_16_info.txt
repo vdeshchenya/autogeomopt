@@ -1,0 +1,23 @@
+molecule: gly-hid_16
+input_xyz: inputs/dipeptides/gly-hid_16.xyz
+final_xyz: results/dipeptides/autosella_o/gly-hid_16_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -2438103.472442802507
+final_energy_kj_mol: -2438351.048197439872
+delta_energy_kj_mol: -247.575754637364
+initial_energy_hartree: -928.624569503190
+final_energy_hartree: -928.718866128074
+delta_energy_hartree: -0.094296624884
+elapsed_seconds: 430.8
+elapsed_seconds_per_step: 19.6

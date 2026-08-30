@@ -1,0 +1,23 @@
+molecule: cyx-asp_1
+input_xyz: inputs/dipeptides/cyx-asp_1.xyz
+final_xyz: results/dipeptides/autosella_h/cyx-asp_1_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -2
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3488067.067743847612
+final_energy_kj_mol: -3488291.672184379771
+delta_energy_kj_mol: -224.604440532159
+initial_energy_hartree: -1328.534582634648
+final_energy_hartree: -1328.620129948064
+delta_energy_hartree: -0.085547313416
+elapsed_seconds: 395.5
+elapsed_seconds_per_step: 15.2

@@ -1,0 +1,23 @@
+molecule: thr-hid_7
+input_xyz: inputs/dipeptides/thr-hid_7.xyz
+final_xyz: results/dipeptides/autosella_o/thr-hid_7_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -2841872.294295793399
+final_energy_kj_mol: -2842221.025105549023
+delta_energy_kj_mol: -348.730809755623
+initial_energy_hartree: -1082.411991821395
+final_energy_hartree: -1082.544816372011
+delta_energy_hartree: -0.132824550616
+elapsed_seconds: 680.6
+elapsed_seconds_per_step: 23.5

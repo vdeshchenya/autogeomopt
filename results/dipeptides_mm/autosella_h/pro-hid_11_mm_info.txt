@@ -1,0 +1,23 @@
+molecule: pro-hid_11_mm
+input_xyz: inputs/dipeptides_mm/pro-hid_11_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/pro-hid_11_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2744692.424715446774
+final_energy_kj_mol: -2744742.669252688065
+delta_energy_kj_mol: -50.244537241291
+initial_energy_hartree: -1045.398134299176
+final_energy_hartree: -1045.417271432728
+delta_energy_hartree: -0.019137133552
+elapsed_seconds: 561.3
+elapsed_seconds_per_step: 23.4

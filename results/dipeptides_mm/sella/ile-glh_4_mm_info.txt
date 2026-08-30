@@ -1,0 +1,23 @@
+molecule: ile-glh_4_mm
+input_xyz: inputs/dipeptides_mm/ile-glh_4_mm.xyz
+final_xyz: results/dipeptides_mm/sella/ile-glh_4_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -2858637.351971075870
+final_energy_kj_mol: -2858668.661062355153
+delta_energy_kj_mol: -31.309091279283
+initial_energy_hartree: -1088.797465055969
+final_energy_hartree: -1088.809390059046
+delta_energy_hartree: -0.011925003077
+elapsed_seconds: 669.1
+elapsed_seconds_per_step: 23.9

@@ -1,0 +1,23 @@
+molecule: gln-pro_39
+input_xyz: inputs/dipeptides/gln-pro_39.xyz
+final_xyz: results/dipeptides/sella/gln-pro_39_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -2700045.535752534401
+final_energy_kj_mol: -2700143.673000948038
+delta_energy_kj_mol: -98.137248413637
+initial_energy_hartree: -1028.393032378173
+final_energy_hartree: -1028.430410882035
+delta_energy_hartree: -0.037378503862
+elapsed_seconds: 629.4
+elapsed_seconds_per_step: 19.7

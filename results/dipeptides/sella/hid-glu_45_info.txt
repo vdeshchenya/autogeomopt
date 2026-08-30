@@ -1,0 +1,23 @@
+molecule: hid-glu_45
+input_xyz: inputs/dipeptides/hid-glu_45.xyz
+final_xyz: results/dipeptides/sella/hid-glu_45_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 50
+converged: True
+status: ok
+initial_energy_kj_mol: -3138109.773129687645
+final_energy_kj_mol: -3138461.648067427799
+delta_energy_kj_mol: -351.874937740155
+initial_energy_hartree: -1195.242888607417
+final_energy_hartree: -1195.376910693137
+delta_energy_hartree: -0.134022085720
+elapsed_seconds: 1030.7
+elapsed_seconds_per_step: 20.6

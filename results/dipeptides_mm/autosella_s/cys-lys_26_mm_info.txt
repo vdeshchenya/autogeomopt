@@ -1,0 +1,23 @@
+molecule: cys-lys_26_mm
+input_xyz: inputs/dipeptides_mm/cys-lys_26_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/cys-lys_26_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -3452100.269497767091
+final_energy_kj_mol: -3452161.861442530993
+delta_energy_kj_mol: -61.591944763903
+initial_energy_hartree: -1314.835552665173
+final_energy_hartree: -1314.859011797994
+delta_energy_hartree: -0.023459132821
+elapsed_seconds: 815.7
+elapsed_seconds_per_step: 22.7

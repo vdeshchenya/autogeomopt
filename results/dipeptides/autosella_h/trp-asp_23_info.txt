@@ -1,0 +1,23 @@
+molecule: trp-asp_23
+input_xyz: inputs/dipeptides/trp-asp_23.xyz
+final_xyz: results/dipeptides/autosella_h/trp-asp_23_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -3396071.639339785557
+final_energy_kj_mol: -3396442.413654218428
+delta_energy_kj_mol: -370.774314432871
+initial_energy_hartree: -1293.495374469955
+final_energy_hartree: -1293.636594948091
+delta_energy_hartree: -0.141220478136
+elapsed_seconds: 951.5
+elapsed_seconds_per_step: 28.0

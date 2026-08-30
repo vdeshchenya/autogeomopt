@@ -1,0 +1,23 @@
+molecule: gly-thr_47_mm
+input_xyz: inputs/dipeptides_mm/gly-thr_47_mm.xyz
+final_xyz: results/dipeptides_mm/sella/gly-thr_47_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -2148292.046077415813
+final_energy_kj_mol: -2148326.255298597738
+delta_energy_kj_mol: -34.209221181925
+initial_energy_hartree: -818.241226840535
+final_energy_hartree: -818.254256444755
+delta_energy_hartree: -0.013029604220
+elapsed_seconds: 454.4
+elapsed_seconds_per_step: 13.4

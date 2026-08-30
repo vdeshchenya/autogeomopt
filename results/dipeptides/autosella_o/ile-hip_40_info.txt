@@ -1,0 +1,23 @@
+molecule: ile-hip_40
+input_xyz: inputs/dipeptides/ile-hip_40.xyz
+final_xyz: results/dipeptides/autosella_o/ile-hip_40_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2852028.800214622635
+final_energy_kj_mol: -2852165.000997058116
+delta_energy_kj_mol: -136.200782435481
+initial_energy_hartree: -1086.280400624849
+final_energy_hartree: -1086.332276763161
+delta_energy_hartree: -0.051876138312
+elapsed_seconds: 529.8
+elapsed_seconds_per_step: 22.1

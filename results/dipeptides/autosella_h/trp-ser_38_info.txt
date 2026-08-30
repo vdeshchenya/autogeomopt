@@ -1,0 +1,23 @@
+molecule: trp-ser_38
+input_xyz: inputs/dipeptides/trp-ser_38.xyz
+final_xyz: results/dipeptides/autosella_h/trp-ser_38_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3100092.243658228777
+final_energy_kj_mol: -3100228.111635932233
+delta_energy_kj_mol: -135.867977703456
+initial_energy_hartree: -1180.762776365242
+final_energy_hartree: -1180.814525744926
+delta_energy_hartree: -0.051749379684
+elapsed_seconds: 862.1
+elapsed_seconds_per_step: 26.9

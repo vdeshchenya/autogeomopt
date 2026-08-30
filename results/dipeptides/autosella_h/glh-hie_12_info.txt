@@ -1,0 +1,23 @@
+molecule: glh-hie_12
+input_xyz: inputs/dipeptides/glh-hie_12.xyz
+final_xyz: results/dipeptides/autosella_h/glh-hie_12_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3139591.116614003200
+final_energy_kj_mol: -3139862.986264467705
+delta_energy_kj_mol: -271.869650464505
+initial_energy_hartree: -1195.807102542944
+final_energy_hartree: -1195.910652224070
+delta_energy_hartree: -0.103549681126
+elapsed_seconds: 667.9
+elapsed_seconds_per_step: 22.3

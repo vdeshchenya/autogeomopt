@@ -1,0 +1,23 @@
+molecule: glh-hid_19_mm
+input_xyz: inputs/dipeptides_mm/glh-hid_19_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/glh-hid_19_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -3139780.009564901236
+final_energy_kj_mol: -3139825.863530885894
+delta_energy_kj_mol: -45.853965984657
+initial_energy_hartree: -1195.879048068305
+final_energy_hartree: -1195.896512921583
+delta_energy_hartree: -0.017464853278
+elapsed_seconds: 907.8
+elapsed_seconds_per_step: 33.6

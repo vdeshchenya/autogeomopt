@@ -1,0 +1,23 @@
+molecule: val-glh_20_mm
+input_xyz: inputs/dipeptides_mm/val-glh_20_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/val-glh_20_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 18
+converged: True
+status: ok
+initial_energy_kj_mol: -2755433.634133631364
+final_energy_kj_mol: -2755463.079568027519
+delta_energy_kj_mol: -29.445434396155
+initial_energy_hartree: -1049.489244904056
+final_energy_hartree: -1049.500460077714
+delta_energy_hartree: -0.011215173658
+elapsed_seconds: 337.6
+elapsed_seconds_per_step: 18.8

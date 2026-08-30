@@ -1,0 +1,23 @@
+molecule: trp-phe_34
+input_xyz: inputs/dipeptides/trp-phe_34.xyz
+final_xyz: results/dipeptides/autosella_o/trp-phe_34_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -3508788.541404230986
+final_energy_kj_mol: -3509225.726218845695
+delta_energy_kj_mol: -437.184814614709
+initial_energy_hartree: -1336.426975133505
+final_energy_hartree: -1336.593490035294
+delta_energy_hartree: -0.166514901789
+elapsed_seconds: 981.8
+elapsed_seconds_per_step: 29.8

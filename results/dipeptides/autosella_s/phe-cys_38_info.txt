@@ -1,0 +1,23 @@
+molecule: phe-cys_38
+input_xyz: inputs/dipeptides/phe-cys_38.xyz
+final_xyz: results/dipeptides/autosella_s/phe-cys_38_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -3602618.961591471918
+final_energy_kj_mol: -3602714.436177929863
+delta_energy_kj_mol: -95.474586457945
+initial_energy_hartree: -1372.165094757025
+final_energy_hartree: -1372.201459106508
+delta_energy_hartree: -0.036364349483
+elapsed_seconds: 835.5
+elapsed_seconds_per_step: 20.4

@@ -1,0 +1,23 @@
+molecule: lys-lyn_24
+input_xyz: inputs/dipeptides/lys-lyn_24.xyz
+final_xyz: results/dipeptides/sella/lys-lyn_24_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -2861482.035748708993
+final_energy_kj_mol: -2861580.299150635023
+delta_energy_kj_mol: -98.263401926029
+initial_energy_hartree: -1089.880947885240
+final_energy_hartree: -1089.918374438437
+delta_energy_hartree: -0.037426553197
+elapsed_seconds: 1031.6
+elapsed_seconds_per_step: 25.2

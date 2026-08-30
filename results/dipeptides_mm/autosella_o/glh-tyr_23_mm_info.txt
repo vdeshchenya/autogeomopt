@@ -1,0 +1,23 @@
+molecule: glh-tyr_23_mm
+input_xyz: inputs/dipeptides_mm/glh-tyr_23_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/glh-tyr_23_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3353076.348542431835
+final_energy_kj_mol: -3353128.752041294239
+delta_energy_kj_mol: -52.403498862404
+initial_energy_hartree: -1277.119333067843
+final_energy_hartree: -1277.139292506448
+delta_energy_hartree: -0.019959438605
+elapsed_seconds: 751.6
+elapsed_seconds_per_step: 28.9

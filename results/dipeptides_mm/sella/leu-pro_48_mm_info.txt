@@ -1,0 +1,23 @@
+molecule: leu-pro_48_mm
+input_xyz: inputs/dipeptides_mm/leu-pro_48_mm.xyz
+final_xyz: results/dipeptides_mm/sella/leu-pro_48_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -2463583.875200843904
+final_energy_kj_mol: -2463616.009400157724
+delta_energy_kj_mol: -32.134199313819
+initial_energy_hartree: -938.329542368122
+final_energy_hartree: -938.341781638252
+delta_energy_hartree: -0.012239270130
+elapsed_seconds: 739.4
+elapsed_seconds_per_step: 21.7

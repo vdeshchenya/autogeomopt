@@ -1,0 +1,23 @@
+molecule: tyr-cyx_49_mm
+input_xyz: inputs/dipeptides_mm/tyr-cyx_49_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/tyr-cyx_49_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -3798820.055755537935
+final_energy_kj_mol: -3798861.328307016287
+delta_energy_kj_mol: -41.272551478352
+initial_energy_hartree: -1446.894144882864
+final_energy_hartree: -1446.909864767513
+delta_energy_hartree: -0.015719884649
+elapsed_seconds: 571.3
+elapsed_seconds_per_step: 21.2

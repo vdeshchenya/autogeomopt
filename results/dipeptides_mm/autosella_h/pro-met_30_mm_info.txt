@@ -1,0 +1,23 @@
+molecule: pro-met_30_mm
+input_xyz: inputs/dipeptides_mm/pro-met_30_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/pro-met_30_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -3405765.859852989670
+final_energy_kj_mol: -3405802.088305036537
+delta_energy_kj_mol: -36.228452046867
+initial_energy_hartree: -1297.187708061410
+final_energy_hartree: -1297.201506750049
+delta_energy_hartree: -0.013798688639
+elapsed_seconds: 649.2
+elapsed_seconds_per_step: 20.9

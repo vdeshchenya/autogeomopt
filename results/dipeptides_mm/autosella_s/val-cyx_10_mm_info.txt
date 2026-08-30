@@ -1,0 +1,23 @@
+molecule: val-cyx_10_mm
+input_xyz: inputs/dipeptides_mm/val-cyx_10_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/val-cyx_10_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -3201141.036004869733
+final_energy_kj_mol: -3201177.368499246892
+delta_energy_kj_mol: -36.332494377159
+initial_energy_hartree: -1219.250228744652
+final_energy_hartree: -1219.264067060922
+delta_energy_hartree: -0.013838316270
+elapsed_seconds: 500.9
+elapsed_seconds_per_step: 16.2

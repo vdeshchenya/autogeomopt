@@ -1,0 +1,23 @@
+molecule: ala-phe_37_mm
+input_xyz: inputs/dipeptides_mm/ala-phe_37_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/ala-phe_37_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 20
+converged: True
+status: ok
+initial_energy_kj_mol: -2557331.704552027397
+final_energy_kj_mol: -2557355.783310014289
+delta_energy_kj_mol: -24.078757986892
+initial_energy_hartree: -974.036204803526
+final_energy_hartree: -974.045375918092
+delta_energy_hartree: -0.009171114566
+elapsed_seconds: 432.3
+elapsed_seconds_per_step: 21.6

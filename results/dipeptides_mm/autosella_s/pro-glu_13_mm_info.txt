@@ -1,0 +1,23 @@
+molecule: pro-glu_13_mm
+input_xyz: inputs/dipeptides_mm/pro-glu_13_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/pro-glu_13_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -2750867.819282779470
+final_energy_kj_mol: -2750900.849662542343
+delta_energy_kj_mol: -33.030379762873
+initial_energy_hartree: -1047.750217870041
+final_energy_hartree: -1047.762798477277
+delta_energy_hartree: -0.012580607236
+elapsed_seconds: 428.0
+elapsed_seconds_per_step: 19.5

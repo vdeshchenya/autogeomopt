@@ -1,0 +1,23 @@
+molecule: ala-ash_2
+input_xyz: inputs/dipeptides/ala-ash_2.xyz
+final_xyz: results/dipeptides/autosella_h/ala-ash_2_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -2445747.371438530274
+final_energy_kj_mol: -2445932.546491176821
+delta_energy_kj_mol: -185.175052646548
+initial_energy_hartree: -931.535976871443
+final_energy_hartree: -931.606506324147
+delta_energy_hartree: -0.070529452704
+elapsed_seconds: 445.1
+elapsed_seconds_per_step: 17.1

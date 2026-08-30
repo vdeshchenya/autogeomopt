@@ -1,0 +1,23 @@
+molecule: val-trp_6
+input_xyz: inputs/dipeptides/val-trp_6.xyz
+final_xyz: results/dipeptides/autosella_s/val-trp_6_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3108721.224385188427
+final_energy_kj_mol: -3109102.424140881281
+delta_energy_kj_mol: -381.199755692855
+initial_energy_hartree: -1184.049381549720
+final_energy_hartree: -1184.194572868721
+delta_energy_hartree: -0.145191319001
+elapsed_seconds: 797.9
+elapsed_seconds_per_step: 27.5

@@ -1,0 +1,23 @@
+molecule: asn-leu_8
+input_xyz: inputs/dipeptides/asn-leu_8.xyz
+final_xyz: results/dipeptides/sella/asn-leu_8_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -2702954.773972827941
+final_energy_kj_mol: -2703284.016802596394
+delta_energy_kj_mol: -329.242829768453
+initial_energy_hartree: -1029.501102696122
+final_energy_hartree: -1029.626504667167
+delta_energy_hartree: -0.125401971045
+elapsed_seconds: 601.6
+elapsed_seconds_per_step: 18.8

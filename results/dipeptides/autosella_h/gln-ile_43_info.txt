@@ -1,0 +1,23 @@
+molecule: gln-ile_43
+input_xyz: inputs/dipeptides/gln-ile_43.xyz
+final_xyz: results/dipeptides/autosella_h/gln-ile_43_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2806415.299428796396
+final_energy_kj_mol: -2806491.066335540731
+delta_energy_kj_mol: -75.766906744335
+initial_energy_hartree: -1068.907135704172
+final_energy_hartree: -1068.935993794878
+delta_energy_hartree: -0.028858090706
+elapsed_seconds: 599.7
+elapsed_seconds_per_step: 20.0

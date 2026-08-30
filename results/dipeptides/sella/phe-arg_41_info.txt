@@ -1,0 +1,23 @@
+molecule: phe-arg_41
+input_xyz: inputs/dipeptides/phe-arg_41.xyz
+final_xyz: results/dipeptides/sella/phe-arg_41_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 38
+converged: True
+status: ok
+initial_energy_kj_mol: -3300698.290747004095
+final_energy_kj_mol: -3300806.466023871209
+delta_energy_kj_mol: -108.175276867114
+initial_energy_hartree: -1257.169584453212
+final_energy_hartree: -1257.210786240194
+delta_energy_hartree: -0.041201786982
+elapsed_seconds: 1166.2
+elapsed_seconds_per_step: 30.7

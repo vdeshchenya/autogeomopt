@@ -1,0 +1,23 @@
+molecule: ash-val_5_mm
+input_xyz: inputs/dipeptides_mm/ash-val_5_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ash-val_5_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -2652257.568350125570
+final_energy_kj_mol: -2652289.930760742631
+delta_energy_kj_mol: -32.362410617061
+initial_energy_hartree: -1010.191556863259
+final_energy_hartree: -1010.203883054484
+delta_energy_hartree: -0.012326191225
+elapsed_seconds: 538.2
+elapsed_seconds_per_step: 18.6

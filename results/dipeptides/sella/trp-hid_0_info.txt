@@ -1,0 +1,23 @@
+molecule: trp-hid_0
+input_xyz: inputs/dipeptides/trp-hid_0.xyz
+final_xyz: results/dipeptides/sella/trp-hid_0_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 44
+converged: True
+status: ok
+initial_energy_kj_mol: -3493071.325693399645
+final_energy_kj_mol: -3493433.558206362650
+delta_energy_kj_mol: -362.232512963004
+initial_energy_hartree: -1330.440603825549
+final_energy_hartree: -1330.578570903326
+delta_energy_hartree: -0.137967077777
+elapsed_seconds: 1181.1
+elapsed_seconds_per_step: 26.8

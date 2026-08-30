@@ -1,0 +1,23 @@
+molecule: asn-val_48_mm
+input_xyz: inputs/dipeptides_mm/asn-val_48_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/asn-val_48_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -2600080.179013349116
+final_energy_kj_mol: -2600123.268470652401
+delta_energy_kj_mol: -43.089457303286
+initial_energy_hartree: -990.318238828025
+final_energy_hartree: -990.334650735555
+delta_energy_hartree: -0.016411907530
+elapsed_seconds: 375.4
+elapsed_seconds_per_step: 17.9

@@ -1,0 +1,23 @@
+molecule: ile-gly_32
+input_xyz: inputs/dipeptides/ile-gly_32.xyz
+final_xyz: results/dipeptides/sella/ile-gly_32_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2157138.532001582906
+final_energy_kj_mol: -2157216.104876229074
+delta_energy_kj_mol: -77.572874646168
+initial_energy_hartree: -821.610675379450
+final_energy_hartree: -821.640221327002
+delta_energy_hartree: -0.029545947552
+elapsed_seconds: 525.8
+elapsed_seconds_per_step: 17.5

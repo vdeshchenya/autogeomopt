@@ -1,0 +1,23 @@
+molecule: cyx-tyr_28_mm
+input_xyz: inputs/dipeptides_mm/cyx-tyr_28_mm.xyz
+final_xyz: results/dipeptides_mm/sella/cyx-tyr_28_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -3798781.528040725272
+final_energy_kj_mol: -3798838.268355552573
+delta_energy_kj_mol: -56.740314827301
+initial_energy_hartree: -1446.879470451288
+final_energy_hartree: -1446.901081695858
+delta_energy_hartree: -0.021611244570
+elapsed_seconds: 700.0
+elapsed_seconds_per_step: 20.6

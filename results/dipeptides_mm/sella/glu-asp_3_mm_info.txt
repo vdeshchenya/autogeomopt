@@ -1,0 +1,23 @@
+molecule: glu-asp_3_mm
+input_xyz: inputs/dipeptides_mm/glu-asp_3_mm.xyz
+final_xyz: results/dipeptides_mm/sella/glu-asp_3_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -2
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -3041178.527890785132
+final_energy_kj_mol: -3041214.127731118351
+delta_energy_kj_mol: -35.599840333220
+initial_energy_hartree: -1158.323727095704
+final_energy_hartree: -1158.337286358786
+delta_energy_hartree: -0.013559263082
+elapsed_seconds: 647.8
+elapsed_seconds_per_step: 19.6

@@ -1,0 +1,23 @@
+molecule: met-hid_17
+input_xyz: inputs/dipeptides/met-hid_17.xyz
+final_xyz: results/dipeptides/autosella_o/met-hid_17_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -3793009.158821786754
+final_energy_kj_mol: -3793304.249547461979
+delta_energy_kj_mol: -295.090725675225
+initial_energy_hartree: -1444.680891128656
+final_energy_hartree: -1444.793285250231
+delta_energy_hartree: -0.112394121575
+elapsed_seconds: 564.7
+elapsed_seconds_per_step: 20.9

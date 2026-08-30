@@ -1,0 +1,23 @@
+molecule: lys-ala_4_mm
+input_xyz: inputs/dipeptides_mm/lys-ala_4_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/lys-ala_4_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -2406696.171950904652
+final_energy_kj_mol: -2406746.529555319808
+delta_energy_kj_mol: -50.357604415156
+initial_energy_hartree: -916.662160512679
+final_energy_hartree: -916.681340711243
+delta_energy_hartree: -0.019180198564
+elapsed_seconds: 569.0
+elapsed_seconds_per_step: 21.9

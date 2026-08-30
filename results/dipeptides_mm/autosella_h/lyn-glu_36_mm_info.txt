@@ -1,0 +1,23 @@
+molecule: lyn-glu_36_mm
+input_xyz: inputs/dipeptides_mm/lyn-glu_36_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/lyn-glu_36_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 37
+converged: True
+status: ok
+initial_energy_kj_mol: -3002517.305913946126
+final_energy_kj_mol: -3002564.030977495946
+delta_energy_kj_mol: -46.725063549820
+initial_energy_hartree: -1143.598445326289
+final_energy_hartree: -1143.616241963107
+delta_energy_hartree: -0.017796636818
+elapsed_seconds: 800.4
+elapsed_seconds_per_step: 21.6

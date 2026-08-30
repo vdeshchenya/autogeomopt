@@ -1,0 +1,23 @@
+molecule: gly-cyx_26
+input_xyz: inputs/dipeptides/gly-cyx_26.xyz
+final_xyz: results/dipeptides/autosella_o/gly-cyx_26_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2891566.648579030763
+final_energy_kj_mol: -2891644.261809758376
+delta_energy_kj_mol: -77.613230727613
+initial_energy_hartree: -1101.339571751698
+final_energy_hartree: -1101.369133070070
+delta_energy_hartree: -0.029561318372
+elapsed_seconds: 423.7
+elapsed_seconds_per_step: 14.1

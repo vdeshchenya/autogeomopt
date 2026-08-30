@@ -1,0 +1,23 @@
+molecule: glu-thr_47_mm
+input_xyz: inputs/dipeptides_mm/glu-thr_47_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/glu-thr_47_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -2848397.046565772966
+final_energy_kj_mol: -2848443.195989059750
+delta_energy_kj_mol: -46.149423286784
+initial_energy_hartree: -1084.897138713768
+final_energy_hartree: -1084.914716100789
+delta_energy_hartree: -0.017577387021
+elapsed_seconds: 670.0
+elapsed_seconds_per_step: 21.6

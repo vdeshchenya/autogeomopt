@@ -1,0 +1,23 @@
+molecule: asp-val_38_mm
+input_xyz: inputs/dipeptides_mm/asp-val_38_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/asp-val_38_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -2650862.395989655517
+final_energy_kj_mol: -2650899.965160531458
+delta_energy_kj_mol: -37.569170875940
+initial_energy_hartree: -1009.660163775448
+final_energy_hartree: -1009.674473116920
+delta_energy_hartree: -0.014309341472
+elapsed_seconds: 470.4
+elapsed_seconds_per_step: 17.4

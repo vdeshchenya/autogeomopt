@@ -1,0 +1,23 @@
+molecule: gln-hid_40_mm
+input_xyz: inputs/dipeptides_mm/gln-hid_40_mm.xyz
+final_xyz: results/dipeptides_mm/sella/gln-hid_40_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -3087619.512088443618
+final_energy_kj_mol: -3087666.732452862896
+delta_energy_kj_mol: -47.220364419278
+initial_energy_hartree: -1176.012163802882
+final_energy_hartree: -1176.030149089838
+delta_energy_hartree: -0.017985286956
+elapsed_seconds: 777.0
+elapsed_seconds_per_step: 23.5

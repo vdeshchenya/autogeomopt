@@ -1,0 +1,23 @@
+molecule: ser-ile_24_mm
+input_xyz: inputs/dipeptides_mm/ser-ile_24_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/ser-ile_24_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -2457820.841523914132
+final_energy_kj_mol: -2457851.422609661706
+delta_energy_kj_mol: -30.581085747574
+initial_energy_hartree: -936.134518765654
+final_energy_hartree: -936.146166486068
+delta_energy_hartree: -0.011647720414
+elapsed_seconds: 438.2
+elapsed_seconds_per_step: 19.9

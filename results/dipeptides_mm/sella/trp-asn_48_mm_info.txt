@@ -1,0 +1,23 @@
+molecule: trp-asn_48_mm
+input_xyz: inputs/dipeptides_mm/trp-asn_48_mm.xyz
+final_xyz: results/dipeptides_mm/sella/trp-asn_48_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3345578.457492521498
+final_energy_kj_mol: -3345628.423846405931
+delta_energy_kj_mol: -49.966353884432
+initial_energy_hartree: -1274.263537189160
+final_energy_hartree: -1274.282568368267
+delta_energy_hartree: -0.019031179107
+elapsed_seconds: 883.0
+elapsed_seconds_per_step: 30.4

@@ -1,0 +1,23 @@
+molecule: asn-thr_26
+input_xyz: inputs/dipeptides/asn-thr_26.xyz
+final_xyz: results/dipeptides/autosella_h/asn-thr_26_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -2694323.587060209829
+final_energy_kj_mol: -2694427.854254792444
+delta_energy_kj_mol: -104.267194582615
+initial_energy_hartree: -1026.213657219905
+final_energy_hartree: -1026.253370496957
+delta_energy_hartree: -0.039713277052
+elapsed_seconds: 565.7
+elapsed_seconds_per_step: 20.2

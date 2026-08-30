@@ -1,0 +1,23 @@
+molecule: cys-arg_16
+input_xyz: inputs/dipeptides/cys-arg_16.xyz
+final_xyz: results/dipeptides/autosella_h/cys-arg_16_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -3739390.000831716694
+final_energy_kj_mol: -3739686.369048982859
+delta_energy_kj_mol: -296.368217266165
+initial_energy_hartree: -1424.258432414972
+final_energy_hartree: -1424.371313107397
+delta_energy_hartree: -0.112880692425
+elapsed_seconds: 685.3
+elapsed_seconds_per_step: 19.6

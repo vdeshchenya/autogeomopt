@@ -1,0 +1,23 @@
+molecule: met-ash_47
+input_xyz: inputs/dipeptides/met-ash_47.xyz
+final_xyz: results/dipeptides/autosella_h/met-ash_47_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3697397.654439307749
+final_energy_kj_mol: -3697673.947115003131
+delta_energy_kj_mol: -276.292675695382
+initial_energy_hartree: -1408.264392362189
+final_energy_hartree: -1408.369626684655
+delta_energy_hartree: -0.105234322466
+elapsed_seconds: 540.4
+elapsed_seconds_per_step: 20.8

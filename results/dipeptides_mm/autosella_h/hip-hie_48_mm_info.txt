@@ -1,0 +1,23 @@
+molecule: hip-hie_48_mm
+input_xyz: inputs/dipeptides_mm/hip-hie_48_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/hip-hie_48_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 18
+converged: True
+status: ok
+initial_energy_kj_mol: -3133274.810961131472
+final_energy_kj_mol: -3133319.765872188844
+delta_energy_kj_mol: -44.954911057372
+initial_energy_hartree: -1193.401348774064
+final_energy_hartree: -1193.418471195405
+delta_energy_hartree: -0.017122421341
+elapsed_seconds: 424.0
+elapsed_seconds_per_step: 23.6

@@ -1,0 +1,23 @@
+molecule: asp-hid_36
+input_xyz: inputs/dipeptides/asp-hid_36.xyz
+final_xyz: results/dipeptides/autosella_s/asp-hid_36_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3035192.940988542046
+final_energy_kj_mol: -3035295.368209016509
+delta_energy_kj_mol: -102.427220474463
+initial_energy_hartree: -1156.043937446436
+final_energy_hartree: -1156.082949914362
+delta_energy_hartree: -0.039012467926
+elapsed_seconds: 677.8
+elapsed_seconds_per_step: 23.4

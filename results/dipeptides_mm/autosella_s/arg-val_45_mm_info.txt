@@ -1,0 +1,23 @@
+molecule: arg-val_45_mm
+input_xyz: inputs/dipeptides_mm/arg-val_45_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/arg-val_45_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -2900612.529526230413
+final_energy_kj_mol: -2900665.335349121131
+delta_energy_kj_mol: -52.805822890718
+initial_energy_hartree: -1104.784965843998
+final_energy_hartree: -1104.805078519733
+delta_energy_hartree: -0.020112675735
+elapsed_seconds: 773.1
+elapsed_seconds_per_step: 23.4

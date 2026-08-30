@@ -1,0 +1,23 @@
+molecule: met-leu_43_mm
+input_xyz: inputs/dipeptides_mm/met-leu_43_mm.xyz
+final_xyz: results/dipeptides_mm/sella/met-leu_43_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -3512122.355898395181
+final_energy_kj_mol: -3512151.860074845143
+delta_energy_kj_mol: -29.504176449962
+initial_energy_hartree: -1337.696758013698
+final_energy_hartree: -1337.707995561023
+delta_energy_hartree: -0.011237547325
+elapsed_seconds: 707.6
+elapsed_seconds_per_step: 22.8

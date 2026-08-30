@@ -1,0 +1,23 @@
+molecule: tyr-asn_31_mm
+input_xyz: inputs/dipeptides_mm/tyr-asn_31_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/tyr-asn_31_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -3197726.023935731500
+final_energy_kj_mol: -3197761.645877124276
+delta_energy_kj_mol: -35.621941392776
+initial_energy_hartree: -1217.949519341464
+final_energy_hartree: -1217.963087022395
+delta_energy_hartree: -0.013567680931
+elapsed_seconds: 662.9
+elapsed_seconds_per_step: 27.6

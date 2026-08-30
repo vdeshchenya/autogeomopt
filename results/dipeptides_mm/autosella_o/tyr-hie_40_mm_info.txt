@@ -1,0 +1,23 @@
+molecule: tyr-hie_40_mm
+input_xyz: inputs/dipeptides_mm/tyr-hie_40_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/tyr-hie_40_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -3345520.011282807216
+final_energy_kj_mol: -3345556.338691534474
+delta_energy_kj_mol: -36.327408727258
+initial_energy_hartree: -1274.241276203542
+final_energy_hartree: -1274.255112582790
+delta_energy_hartree: -0.013836379248
+elapsed_seconds: 542.0
+elapsed_seconds_per_step: 24.6

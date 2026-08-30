@@ -1,0 +1,23 @@
+molecule: phe-met_25_mm
+input_xyz: inputs/dipeptides_mm/phe-met_25_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/phe-met_25_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3809074.971955186222
+final_energy_kj_mol: -3809107.615037462208
+delta_energy_kj_mol: -32.643082275987
+initial_energy_hartree: -1450.800036182731
+final_energy_hartree: -1450.812469276145
+delta_energy_hartree: -0.012433093414
+elapsed_seconds: 656.0
+elapsed_seconds_per_step: 25.2

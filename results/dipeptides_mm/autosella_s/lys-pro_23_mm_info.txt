@@ -1,0 +1,23 @@
+molecule: lys-pro_23_mm
+input_xyz: inputs/dipeptides_mm/lys-pro_23_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/lys-pro_23_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 46
+converged: True
+status: ok
+initial_energy_kj_mol: -2609901.187675548252
+final_energy_kj_mol: -2609949.999816937372
+delta_energy_kj_mol: -48.812141389120
+initial_energy_hartree: -994.058863475052
+final_energy_hartree: -994.077455037837
+delta_energy_hartree: -0.018591562785
+elapsed_seconds: 929.6
+elapsed_seconds_per_step: 20.2

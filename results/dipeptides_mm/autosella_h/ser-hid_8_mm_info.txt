@@ -1,0 +1,23 @@
+molecule: ser-hid_8_mm
+input_xyz: inputs/dipeptides_mm/ser-hid_8_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/ser-hid_8_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2738985.503450374119
+final_energy_kj_mol: -2739021.964482747484
+delta_energy_kj_mol: -36.461032373365
+initial_energy_hartree: -1043.224482785667
+final_energy_hartree: -1043.238370059474
+delta_energy_hartree: -0.013887273807
+elapsed_seconds: 499.0
+elapsed_seconds_per_step: 20.8

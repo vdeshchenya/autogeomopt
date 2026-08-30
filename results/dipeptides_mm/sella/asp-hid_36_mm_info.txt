@@ -1,0 +1,23 @@
+molecule: asp-hid_36_mm
+input_xyz: inputs/dipeptides_mm/asp-hid_36_mm.xyz
+final_xyz: results/dipeptides_mm/sella/asp-hid_36_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -3035258.256657109130
+final_energy_kj_mol: -3035295.411870141048
+delta_energy_kj_mol: -37.155213031918
+initial_energy_hartree: -1156.068814870750
+final_energy_hartree: -1156.082966544006
+delta_energy_hartree: -0.014151673256
+elapsed_seconds: 501.9
+elapsed_seconds_per_step: 20.9

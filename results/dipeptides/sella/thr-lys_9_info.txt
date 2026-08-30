@@ -1,0 +1,23 @@
+molecule: thr-lys_9
+input_xyz: inputs/dipeptides/thr-lys_9.xyz
+final_xyz: results/dipeptides/sella/thr-lys_9_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 37
+converged: True
+status: ok
+initial_energy_kj_mol: -2707124.252596361097
+final_energy_kj_mol: -2707448.755443031434
+delta_energy_kj_mol: -324.502846670337
+initial_energy_hartree: -1031.089173233568
+final_energy_hartree: -1031.212769840397
+delta_energy_hartree: -0.123596606829
+elapsed_seconds: 729.7
+elapsed_seconds_per_step: 19.7

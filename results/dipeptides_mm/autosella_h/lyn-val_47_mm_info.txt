@@ -1,0 +1,23 @@
+molecule: lyn-val_47_mm
+input_xyz: inputs/dipeptides_mm/lyn-val_47_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/lyn-val_47_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -2612033.846758188680
+final_energy_kj_mol: -2612068.224193177186
+delta_energy_kj_mol: -34.377434988506
+initial_energy_hartree: -994.871150420581
+final_energy_hartree: -994.884244094056
+delta_energy_hartree: -0.013093673475
+elapsed_seconds: 507.4
+elapsed_seconds_per_step: 20.3

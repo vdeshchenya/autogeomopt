@@ -1,0 +1,23 @@
+molecule: glh-cyx_40
+input_xyz: inputs/dipeptides/glh-cyx_40.xyz
+final_xyz: results/dipeptides/autosella_o/glh-cyx_40_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -3593003.304103246890
+final_energy_kj_mol: -3593142.883770999964
+delta_energy_kj_mol: -139.579667753074
+initial_energy_hartree: -1368.502684241467
+final_energy_hartree: -1368.555847329229
+delta_energy_hartree: -0.053163087762
+elapsed_seconds: 714.4
+elapsed_seconds_per_step: 20.4

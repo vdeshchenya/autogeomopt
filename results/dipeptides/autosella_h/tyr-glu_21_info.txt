@@ -1,0 +1,23 @@
+molecule: tyr-glu_21
+input_xyz: inputs/dipeptides/tyr-glu_21.xyz
+final_xyz: results/dipeptides/autosella_h/tyr-glu_21_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -3351599.948314541019
+final_energy_kj_mol: -3351716.987560518552
+delta_energy_kj_mol: -117.039245977532
+initial_energy_hartree: -1276.557001919253
+final_energy_hartree: -1276.601579813768
+delta_energy_hartree: -0.044577894515
+elapsed_seconds: 634.5
+elapsed_seconds_per_step: 27.6

@@ -1,0 +1,23 @@
+molecule: glu-tyr_30
+input_xyz: inputs/dipeptides/glu-tyr_30.xyz
+final_xyz: results/dipeptides/autosella_o/glu-tyr_30_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -3351640.902259083465
+final_energy_kj_mol: -3351742.126302056946
+delta_energy_kj_mol: -101.224042973481
+initial_energy_hartree: -1276.572600452929
+final_energy_hartree: -1276.611154654747
+delta_energy_hartree: -0.038554201818
+elapsed_seconds: 761.7
+elapsed_seconds_per_step: 28.2

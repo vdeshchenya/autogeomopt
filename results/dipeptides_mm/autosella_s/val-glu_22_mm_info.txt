@@ -1,0 +1,23 @@
+molecule: val-glu_22_mm
+input_xyz: inputs/dipeptides_mm/val-glu_22_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/val-glu_22_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -2754077.749870518688
+final_energy_kj_mol: -2754112.942771118134
+delta_energy_kj_mol: -35.192900599446
+initial_energy_hartree: -1048.972815862237
+final_energy_hartree: -1048.986220130160
+delta_energy_hartree: -0.013404267923
+elapsed_seconds: 568.1
+elapsed_seconds_per_step: 19.6

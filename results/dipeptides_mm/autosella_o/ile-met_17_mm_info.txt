@@ -1,0 +1,23 @@
+molecule: ile-met_17_mm
+input_xyz: inputs/dipeptides_mm/ile-met_17_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/ile-met_17_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 42
+converged: True
+status: ok
+initial_energy_kj_mol: -3512116.128203798551
+final_energy_kj_mol: -3512158.114754978567
+delta_energy_kj_mol: -41.986551180016
+initial_energy_hartree: -1337.694386010098
+final_energy_hartree: -1337.710377842871
+delta_energy_hartree: -0.015991832773
+elapsed_seconds: 832.4
+elapsed_seconds_per_step: 19.8

@@ -1,0 +1,23 @@
+molecule: hid-hip_11_mm
+input_xyz: inputs/dipeptides_mm/hid-hip_11_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/hid-hip_11_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 19
+converged: True
+status: ok
+initial_energy_kj_mol: -3133223.256492105778
+final_energy_kj_mol: -3133270.588988741860
+delta_energy_kj_mol: -47.332496636081
+initial_energy_hartree: -1193.381712713845
+final_energy_hartree: -1193.399740709707
+delta_energy_hartree: -0.018027995862
+elapsed_seconds: 467.0
+elapsed_seconds_per_step: 24.6

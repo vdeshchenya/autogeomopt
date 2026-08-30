@@ -1,0 +1,23 @@
+molecule: asp-asn_29_mm
+input_xyz: inputs/dipeptides_mm/asp-asn_29_mm.xyz
+final_xyz: results/dipeptides_mm/sella/asp-asn_29_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 40
+converged: True
+status: ok
+initial_energy_kj_mol: -2887436.419340484776
+final_energy_kj_mol: -2887480.154190613423
+delta_energy_kj_mol: -43.734850128647
+initial_energy_hartree: -1099.766450515481
+final_energy_hartree: -1099.783108240156
+delta_energy_hartree: -0.016657724675
+elapsed_seconds: 699.9
+elapsed_seconds_per_step: 17.5

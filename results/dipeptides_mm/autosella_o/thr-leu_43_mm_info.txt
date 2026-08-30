@@ -1,0 +1,23 @@
+molecule: thr-leu_43_mm
+input_xyz: inputs/dipeptides_mm/thr-leu_43_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/thr-leu_43_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 38
+converged: True
+status: ok
+initial_energy_kj_mol: -2561045.348084241152
+final_energy_kj_mol: -2561083.788018358406
+delta_energy_kj_mol: -38.439934117254
+initial_energy_hartree: -975.450656923942
+final_energy_hartree: -975.465297921617
+delta_energy_hartree: -0.014640997675
+elapsed_seconds: 740.7
+elapsed_seconds_per_step: 19.5

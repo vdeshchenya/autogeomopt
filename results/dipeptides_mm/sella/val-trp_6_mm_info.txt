@@ -1,0 +1,23 @@
+molecule: val-trp_6_mm
+input_xyz: inputs/dipeptides_mm/val-trp_6_mm.xyz
+final_xyz: results/dipeptides_mm/sella/val-trp_6_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 37
+converged: True
+status: ok
+initial_energy_kj_mol: -3109061.441431059968
+final_energy_kj_mol: -3109102.403686469421
+delta_energy_kj_mol: -40.962255409453
+initial_energy_hartree: -1184.178963378929
+final_energy_hartree: -1184.194565078047
+delta_energy_hartree: -0.015601699118
+elapsed_seconds: 1115.2
+elapsed_seconds_per_step: 30.1

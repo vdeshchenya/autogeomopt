@@ -1,0 +1,23 @@
+molecule: trp-glh_28
+input_xyz: inputs/dipeptides/trp-glh_28.xyz
+final_xyz: results/dipeptides/autosella_h/trp-glh_28_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 18
+converged: True
+status: ok
+initial_energy_kj_mol: -3500854.486979848240
+final_energy_kj_mol: -3500979.630844098050
+delta_energy_kj_mol: -125.143864249811
+initial_energy_hartree: -1333.405053399037
+final_energy_hartree: -1333.452718179625
+delta_energy_hartree: -0.047664780588
+elapsed_seconds: 529.9
+elapsed_seconds_per_step: 29.4

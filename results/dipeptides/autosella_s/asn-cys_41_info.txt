@@ -1,0 +1,23 @@
+molecule: asn-cys_41
+input_xyz: inputs/dipeptides/asn-cys_41.xyz
+final_xyz: results/dipeptides/autosella_s/asn-cys_41_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -3439057.640547700226
+final_energy_kj_mol: -3439141.131387937348
+delta_energy_kj_mol: -83.490840237122
+initial_energy_hartree: -1309.867877654313
+final_energy_hartree: -1309.899677635917
+delta_energy_hartree: -0.031799981604
+elapsed_seconds: 668.7
+elapsed_seconds_per_step: 20.3

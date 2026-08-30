@@ -1,0 +1,23 @@
+molecule: hip-pro_5
+input_xyz: inputs/dipeptides/hip-pro_5.xyz
+final_xyz: results/dipeptides/sella/hip-pro_5_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -2745544.693684495054
+final_energy_kj_mol: -2745802.570340433624
+delta_energy_kj_mol: -257.876655938569
+initial_energy_hartree: -1045.722746405852
+final_energy_hartree: -1045.820966436836
+delta_energy_hartree: -0.098220030984
+elapsed_seconds: 829.9
+elapsed_seconds_per_step: 23.1

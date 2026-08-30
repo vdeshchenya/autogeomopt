@@ -1,0 +1,23 @@
+molecule: val-leu_22
+input_xyz: inputs/dipeptides/val-leu_22.xyz
+final_xyz: results/dipeptides/autosella_s/val-leu_22_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -2466691.366216602735
+final_energy_kj_mol: -2466782.952119941358
+delta_energy_kj_mol: -91.585903338622
+initial_energy_hartree: -939.513123187952
+final_energy_hartree: -939.548006416257
+delta_energy_hartree: -0.034883228305
+elapsed_seconds: 604.6
+elapsed_seconds_per_step: 21.6

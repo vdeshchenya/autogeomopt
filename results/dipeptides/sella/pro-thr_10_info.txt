@@ -1,0 +1,23 @@
+molecule: pro-thr_10
+input_xyz: inputs/dipeptides/pro-thr_10.xyz
+final_xyz: results/dipeptides/sella/pro-thr_10_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 40
+converged: True
+status: ok
+initial_energy_kj_mol: -2454460.723527779803
+final_energy_kj_mol: -2454736.252523541451
+delta_energy_kj_mol: -275.528995761648
+initial_energy_hartree: -934.854717410663
+final_energy_hartree: -934.959660862804
+delta_energy_hartree: -0.104943452141
+elapsed_seconds: 792.3
+elapsed_seconds_per_step: 19.8

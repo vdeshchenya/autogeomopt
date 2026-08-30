@@ -1,0 +1,23 @@
+molecule: hip-ala_28
+input_xyz: inputs/dipeptides/hip-ala_28.xyz
+final_xyz: results/dipeptides/sella/hip-ala_28_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -2542497.584296179470
+final_energy_kj_mol: -2542597.423880763352
+delta_energy_kj_mol: -99.839584583882
+initial_energy_hartree: -968.386186790655
+final_energy_hartree: -968.424213680121
+delta_energy_hartree: -0.038026889466
+elapsed_seconds: 716.2
+elapsed_seconds_per_step: 18.4

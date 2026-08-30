@@ -1,0 +1,23 @@
+molecule: tyr-leu_45_mm
+input_xyz: inputs/dipeptides_mm/tyr-leu_45_mm.xyz
+final_xyz: results/dipeptides_mm/sella/tyr-leu_45_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -3064353.132838091347
+final_energy_kj_mol: -3064390.767923379783
+delta_energy_kj_mol: -37.635085288435
+initial_energy_hartree: -1167.150467956311
+final_energy_hartree: -1167.164802403257
+delta_energy_hartree: -0.014334446946
+elapsed_seconds: 1006.4
+elapsed_seconds_per_step: 29.6

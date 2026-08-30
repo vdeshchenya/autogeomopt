@@ -1,0 +1,23 @@
+molecule: lyn-hip_13_mm
+input_xyz: inputs/dipeptides_mm/lyn-hip_13_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/lyn-hip_13_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -2997403.468988299370
+final_energy_kj_mol: -2997448.038803136908
+delta_energy_kj_mol: -44.569814837538
+initial_energy_hartree: -1141.650687707606
+final_energy_hartree: -1141.667663453543
+delta_energy_hartree: -0.016975745937
+elapsed_seconds: 711.7
+elapsed_seconds_per_step: 27.4

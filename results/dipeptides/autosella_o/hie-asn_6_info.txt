@@ -1,0 +1,23 @@
+molecule: hie-asn_6
+input_xyz: inputs/dipeptides/hie-asn_6.xyz
+final_xyz: results/dipeptides/autosella_o/hie-asn_6_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -2984085.568790937308
+final_energy_kj_mol: -2984440.723194144201
+delta_energy_kj_mol: -355.154403206892
+initial_energy_hartree: -1136.578167415811
+final_energy_hartree: -1136.713438583960
+delta_energy_hartree: -0.135271168149
+elapsed_seconds: 937.6
+elapsed_seconds_per_step: 24.0

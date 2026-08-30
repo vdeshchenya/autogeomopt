@@ -1,0 +1,23 @@
+molecule: cyx-gln_10
+input_xyz: inputs/dipeptides/cyx-gln_10.xyz
+final_xyz: results/dipeptides/sella/cyx-gln_10_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -3540690.775206612423
+final_energy_kj_mol: -3540968.661609376315
+delta_energy_kj_mol: -277.886402763892
+initial_energy_hartree: -1348.577894266254
+final_energy_hartree: -1348.683735607302
+delta_energy_hartree: -0.105841341048
+elapsed_seconds: 687.3
+elapsed_seconds_per_step: 17.6

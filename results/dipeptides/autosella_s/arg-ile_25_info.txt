@@ -1,0 +1,23 @@
+molecule: arg-ile_25
+input_xyz: inputs/dipeptides/arg-ile_25.xyz
+final_xyz: results/dipeptides/autosella_s/arg-ile_25_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 45
+converged: True
+status: ok
+initial_energy_kj_mol: -3003765.431588975713
+final_energy_kj_mol: -3003871.793303195387
+delta_energy_kj_mol: -106.361714219674
+initial_energy_hartree: -1144.073831289502
+final_energy_hartree: -1144.114342326952
+delta_energy_hartree: -0.040511037450
+elapsed_seconds: 1296.1
+elapsed_seconds_per_step: 28.8

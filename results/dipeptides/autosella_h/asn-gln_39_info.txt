@@ -1,0 +1,23 @@
+molecule: asn-gln_39
+input_xyz: inputs/dipeptides/asn-gln_39.xyz
+final_xyz: results/dipeptides/autosella_h/asn-gln_39_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2939732.429816728458
+final_energy_kj_mol: -2939828.980037695728
+delta_energy_kj_mol: -96.550220967270
+initial_energy_hartree: -1119.684948956640
+final_energy_hartree: -1119.721722993671
+delta_energy_hartree: -0.036774037031
+elapsed_seconds: 535.8
+elapsed_seconds_per_step: 22.3

@@ -1,0 +1,23 @@
+molecule: gln-ser_25
+input_xyz: inputs/dipeptides/gln-ser_25.xyz
+final_xyz: results/dipeptides/autosella_o/gln-ser_25_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 19
+converged: True
+status: ok
+initial_energy_kj_mol: -2694304.027821098454
+final_energy_kj_mol: -2694384.221043706872
+delta_energy_kj_mol: -80.193222608417
+initial_energy_hartree: -1026.206207499167
+final_energy_hartree: -1026.236751484549
+delta_energy_hartree: -0.030543985382
+elapsed_seconds: 386.7
+elapsed_seconds_per_step: 20.4

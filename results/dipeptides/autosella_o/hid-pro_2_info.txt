@@ -1,0 +1,23 @@
+molecule: hid-pro_2
+input_xyz: inputs/dipeptides/hid-pro_2.xyz
+final_xyz: results/dipeptides/autosella_o/hid-pro_2_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2744376.211210357957
+final_energy_kj_mol: -2744728.575482422486
+delta_energy_kj_mol: -352.364272064529
+initial_energy_hartree: -1045.277694935813
+final_energy_hartree: -1045.411903399134
+delta_energy_hartree: -0.134208463321
+elapsed_seconds: 573.1
+elapsed_seconds_per_step: 23.9

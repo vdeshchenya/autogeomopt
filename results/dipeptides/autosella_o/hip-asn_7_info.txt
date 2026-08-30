@@ -1,0 +1,23 @@
+molecule: hip-asn_7
+input_xyz: inputs/dipeptides/hip-asn_7.xyz
+final_xyz: results/dipeptides/autosella_o/hip-asn_7_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 48
+converged: True
+status: ok
+initial_energy_kj_mol: -2985217.591715490911
+final_energy_kj_mol: -2985518.205947860610
+delta_energy_kj_mol: -300.614232369699
+initial_energy_hartree: -1137.009332176808
+final_energy_hartree: -1137.123830090976
+delta_energy_hartree: -0.114497914168
+elapsed_seconds: 1034.4
+elapsed_seconds_per_step: 21.5

@@ -1,0 +1,23 @@
+molecule: gly-phe_49
+input_xyz: inputs/dipeptides/gly-phe_49.xyz
+final_xyz: results/dipeptides/sella/gly-phe_49_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -2453923.598457404412
+final_energy_kj_mol: -2454136.724906511139
+delta_energy_kj_mol: -213.126449106727
+initial_energy_hartree: -934.650137275782
+final_energy_hartree: -934.731312853147
+delta_energy_hartree: -0.081175577365
+elapsed_seconds: 531.9
+elapsed_seconds_per_step: 17.2

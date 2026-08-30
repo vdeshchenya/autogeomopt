@@ -1,0 +1,23 @@
+molecule: met-trp_17
+input_xyz: inputs/dipeptides/met-trp_17.xyz
+final_xyz: results/dipeptides/sella/met-trp_17_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 42
+converged: True
+status: ok
+initial_energy_kj_mol: -4154118.564783819485
+final_energy_kj_mol: -4154485.151262856554
+delta_energy_kj_mol: -366.586479037069
+initial_energy_hartree: -1582.220200040375
+final_energy_hartree: -1582.359825456248
+delta_energy_hartree: -0.139625415873
+elapsed_seconds: 1276.3
+elapsed_seconds_per_step: 30.4

@@ -1,0 +1,23 @@
+molecule: ala-hid_33
+input_xyz: inputs/dipeptides/ala-hid_33.xyz
+final_xyz: results/dipeptides/autosella_o/ala-hid_33_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -2541491.899791495875
+final_energy_kj_mol: -2541574.842948960606
+delta_energy_kj_mol: -82.943157464731
+initial_energy_hartree: -968.003141792453
+final_energy_hartree: -968.034733172706
+delta_energy_hartree: -0.031591380253
+elapsed_seconds: 540.0
+elapsed_seconds_per_step: 20.8

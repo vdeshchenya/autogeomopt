@@ -1,0 +1,23 @@
+molecule: tyr-pro_38
+input_xyz: inputs/dipeptides/tyr-pro_38.xyz
+final_xyz: results/dipeptides/autosella_h/tyr-pro_38_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2957916.792496812996
+final_energy_kj_mol: -2958009.118816532660
+delta_energy_kj_mol: -92.326319719665
+initial_energy_hartree: -1126.611006917816
+final_energy_hartree: -1126.646172155827
+delta_energy_hartree: -0.035165238011
+elapsed_seconds: 583.5
+elapsed_seconds_per_step: 24.3

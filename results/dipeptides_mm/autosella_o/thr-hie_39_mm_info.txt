@@ -1,0 +1,23 @@
+molecule: thr-hie_39_mm
+input_xyz: inputs/dipeptides_mm/thr-hie_39_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/thr-hie_39_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -2842216.897441282868
+final_energy_kj_mol: -2842242.127544044051
+delta_energy_kj_mol: -25.230102761183
+initial_energy_hartree: -1082.543244227721
+final_energy_hartree: -1082.552853866352
+delta_energy_hartree: -0.009609638631
+elapsed_seconds: 454.6
+elapsed_seconds_per_step: 20.7

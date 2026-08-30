@@ -1,0 +1,23 @@
+molecule: met-asn_5_mm
+input_xyz: inputs/dipeptides_mm/met-asn_5_mm.xyz
+final_xyz: results/dipeptides_mm/sella/met-asn_5_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -3645457.821979702916
+final_energy_kj_mol: -3645521.686677581165
+delta_energy_kj_mol: -63.864697878249
+initial_energy_hartree: -1388.481554962945
+final_energy_hartree: -1388.505879741710
+delta_energy_hartree: -0.024324778765
+elapsed_seconds: 765.2
+elapsed_seconds_per_step: 21.3

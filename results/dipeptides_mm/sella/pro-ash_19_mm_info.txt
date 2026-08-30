@@ -1,0 +1,23 @@
+molecule: pro-ash_19_mm
+input_xyz: inputs/dipeptides_mm/pro-ash_19_mm.xyz
+final_xyz: results/dipeptides_mm/sella/pro-ash_19_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -2649098.709661330562
+final_energy_kj_mol: -2649127.352123854216
+delta_energy_kj_mol: -28.642462523654
+initial_energy_hartree: -1008.988411130045
+final_energy_hartree: -1008.999320467869
+delta_energy_hartree: -0.010909337824
+elapsed_seconds: 603.7
+elapsed_seconds_per_step: 19.5

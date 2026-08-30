@@ -1,0 +1,23 @@
+molecule: lys-asn_29_mm
+input_xyz: inputs/dipeptides_mm/lys-asn_29_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/lys-asn_29_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2849616.673517344519
+final_energy_kj_mol: -2849661.241675526369
+delta_energy_kj_mol: -44.568158181850
+initial_energy_hartree: -1085.361670086476
+final_energy_hartree: -1085.378645201426
+delta_energy_hartree: -0.016975114950
+elapsed_seconds: 493.1
+elapsed_seconds_per_step: 21.4

@@ -1,0 +1,23 @@
+molecule: gly-leu_5_mm
+input_xyz: inputs/dipeptides_mm/gly-leu_5_mm.xyz
+final_xyz: results/dipeptides_mm/sella/gly-leu_5_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 38
+converged: True
+status: ok
+initial_energy_kj_mol: -2157187.991114812903
+final_energy_kj_mol: -2157211.775770421140
+delta_energy_kj_mol: -23.784655608237
+initial_energy_hartree: -821.629513360795
+final_energy_hartree: -821.638572457681
+delta_energy_hartree: -0.009059096886
+elapsed_seconds: 588.0
+elapsed_seconds_per_step: 15.5

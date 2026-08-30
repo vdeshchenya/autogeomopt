@@ -1,0 +1,23 @@
+molecule: tyr-gly_25_mm
+input_xyz: inputs/dipeptides_mm/tyr-gly_25_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/tyr-gly_25_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -2651618.103975113016
+final_energy_kj_mol: -2651646.452639540657
+delta_energy_kj_mol: -28.348664427642
+initial_energy_hartree: -1009.947997745826
+final_energy_hartree: -1009.958795181865
+delta_energy_hartree: -0.010797436039
+elapsed_seconds: 404.5
+elapsed_seconds_per_step: 19.3

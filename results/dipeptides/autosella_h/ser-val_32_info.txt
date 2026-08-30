@@ -1,0 +1,23 @@
+molecule: ser-val_32
+input_xyz: inputs/dipeptides/ser-val_32.xyz
+final_xyz: results/dipeptides/autosella_h/ser-val_32_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2354621.620168756694
+final_energy_kj_mol: -2354711.042878941633
+delta_energy_kj_mol: -89.422710184939
+initial_energy_hartree: -896.828011233396
+final_energy_hartree: -896.862070544942
+delta_energy_hartree: -0.034059311546
+elapsed_seconds: 428.7
+elapsed_seconds_per_step: 17.9

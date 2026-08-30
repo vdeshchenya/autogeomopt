@@ -1,0 +1,23 @@
+molecule: leu-met_1
+input_xyz: inputs/dipeptides/leu-met_1.xyz
+final_xyz: results/dipeptides/sella/leu-met_1_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -3511728.953711561859
+final_energy_kj_mol: -3512138.560404185206
+delta_energy_kj_mol: -409.606692623347
+initial_energy_hartree: -1337.546919034131
+final_energy_hartree: -1337.702929983995
+delta_energy_hartree: -0.156010949864
+elapsed_seconds: 925.1
+elapsed_seconds_per_step: 22.6

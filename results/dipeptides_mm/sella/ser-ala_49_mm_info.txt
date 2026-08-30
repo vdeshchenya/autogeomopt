@@ -1,0 +1,23 @@
+molecule: ser-ala_49_mm
+input_xyz: inputs/dipeptides_mm/ser-ala_49_mm.xyz
+final_xyz: results/dipeptides_mm/sella/ser-ala_49_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -2148296.658980468754
+final_energy_kj_mol: -2148322.338773564901
+delta_energy_kj_mol: -25.679793096147
+initial_energy_hartree: -818.242983802518
+final_energy_hartree: -818.252764719152
+delta_energy_hartree: -0.009780916634
+elapsed_seconds: 610.6
+elapsed_seconds_per_step: 14.9

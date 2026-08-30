@@ -1,0 +1,23 @@
+molecule: lys-arg_44
+input_xyz: inputs/dipeptides/lys-arg_44.xyz
+final_xyz: results/dipeptides/autosella_o/lys-arg_44_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 2
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -3149862.951768006198
+final_energy_kj_mol: -3149989.029496973380
+delta_energy_kj_mol: -126.077728967182
+initial_energy_hartree: -1199.719437932195
+final_energy_hartree: -1199.767458403069
+delta_energy_hartree: -0.048020470874
+elapsed_seconds: 646.7
+elapsed_seconds_per_step: 24.0

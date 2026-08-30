@@ -1,0 +1,23 @@
+molecule: val-pro_45_mm
+input_xyz: inputs/dipeptides_mm/val-pro_45_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/val-pro_45_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2360395.825792609248
+final_energy_kj_mol: -2360430.721276197117
+delta_energy_kj_mol: -34.895483587869
+initial_energy_hartree: -899.027290005720
+final_energy_hartree: -899.040580993486
+delta_energy_hartree: -0.013290987766
+elapsed_seconds: 566.1
+elapsed_seconds_per_step: 18.9

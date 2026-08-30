@@ -1,0 +1,23 @@
+molecule: lys-cys_5
+input_xyz: inputs/dipeptides/lys-cys_5.xyz
+final_xyz: results/dipeptides/autosella_h/lys-cys_5_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -3451785.657852383330
+final_energy_kj_mol: -3452131.833342056256
+delta_energy_kj_mol: -346.175489672925
+initial_energy_hartree: -1314.715723417950
+final_energy_hartree: -1314.847574698547
+delta_energy_hartree: -0.131851280597
+elapsed_seconds: 620.6
+elapsed_seconds_per_step: 18.3

@@ -1,0 +1,23 @@
+molecule: ile-leu_12_mm
+input_xyz: inputs/dipeptides_mm/ile-leu_12_mm.xyz
+final_xyz: results/dipeptides_mm/sella/ile-leu_12_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 38
+converged: True
+status: ok
+initial_energy_kj_mol: -2569916.868525078520
+final_energy_kj_mol: -2569946.290736898314
+delta_energy_kj_mol: -29.422211819794
+initial_energy_hartree: -978.829640606680
+final_energy_hartree: -978.840846935326
+delta_energy_hartree: -0.011206328646
+elapsed_seconds: 882.2
+elapsed_seconds_per_step: 23.2

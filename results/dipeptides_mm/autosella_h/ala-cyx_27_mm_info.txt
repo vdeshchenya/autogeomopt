@@ -1,0 +1,23 @@
+molecule: ala-cyx_27_mm
+input_xyz: inputs/dipeptides_mm/ala-cyx_27_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/ala-cyx_27_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -2994803.114513007458
+final_energy_kj_mol: -2994838.671110535040
+delta_energy_kj_mol: -35.556597527582
+initial_energy_hartree: -1140.660264994843
+final_energy_hartree: -1140.673807787610
+delta_energy_hartree: -0.013542792767
+elapsed_seconds: 371.0
+elapsed_seconds_per_step: 14.8

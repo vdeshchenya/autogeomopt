@@ -1,0 +1,23 @@
+molecule: trp-hie_1_mm
+input_xyz: inputs/dipeptides_mm/trp-hie_1_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/trp-hie_1_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 20
+converged: True
+status: ok
+initial_energy_kj_mol: -3493413.183578976430
+final_energy_kj_mol: -3493450.961390844546
+delta_energy_kj_mol: -37.777811868116
+initial_energy_hartree: -1330.570810617596
+final_energy_hartree: -1330.585199426225
+delta_energy_hartree: -0.014388808629
+elapsed_seconds: 503.1
+elapsed_seconds_per_step: 25.2

@@ -1,0 +1,23 @@
+molecule: met-thr_25_mm
+input_xyz: inputs/dipeptides_mm/met-thr_25_mm.xyz
+final_xyz: results/dipeptides_mm/sella/met-thr_25_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -3503238.783008714207
+final_energy_kj_mol: -3503274.202531806659
+delta_energy_kj_mol: -35.419523092452
+initial_energy_hartree: -1334.313183795634
+final_energy_hartree: -1334.326674379506
+delta_energy_hartree: -0.013490583872
+elapsed_seconds: 742.8
+elapsed_seconds_per_step: 20.6

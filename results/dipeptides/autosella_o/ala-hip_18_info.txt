@@ -1,0 +1,23 @@
+molecule: ala-hip_18
+input_xyz: inputs/dipeptides/ala-hip_18.xyz
+final_xyz: results/dipeptides/autosella_o/ala-hip_18_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2542529.395568045788
+final_energy_kj_mol: -2542606.982445479371
+delta_energy_kj_mol: -77.586877433583
+initial_energy_hartree: -968.398303064216
+final_energy_hartree: -968.427854345148
+delta_energy_hartree: -0.029551280932
+elapsed_seconds: 543.4
+elapsed_seconds_per_step: 22.6

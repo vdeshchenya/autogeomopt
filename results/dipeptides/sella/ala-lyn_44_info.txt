@@ -1,0 +1,23 @@
+molecule: ala-lyn_44
+input_xyz: inputs/dipeptides/ala-lyn_44.xyz
+final_xyz: results/dipeptides/sella/ala-lyn_44_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -2405587.735521956347
+final_energy_kj_mol: -2405690.930007584393
+delta_energy_kj_mol: -103.194485628046
+initial_energy_hartree: -916.239979373409
+final_energy_hartree: -916.279284077198
+delta_energy_hartree: -0.039304703789
+elapsed_seconds: 599.9
+elapsed_seconds_per_step: 16.7

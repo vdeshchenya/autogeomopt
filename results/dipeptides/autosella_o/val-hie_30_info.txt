@@ -1,0 +1,23 @@
+molecule: val-hie_30
+input_xyz: inputs/dipeptides/val-hie_30.xyz
+final_xyz: results/dipeptides/autosella_o/val-hie_30_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -2747841.543492292985
+final_energy_kj_mol: -2747920.535637459252
+delta_energy_kj_mol: -78.992145166267
+initial_energy_hartree: -1046.597570295850
+final_energy_hartree: -1046.627656814994
+delta_energy_hartree: -0.030086519144
+elapsed_seconds: 725.4
+elapsed_seconds_per_step: 22.0

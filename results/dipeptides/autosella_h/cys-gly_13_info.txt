@@ -1,0 +1,23 @@
+molecule: cys-gly_13
+input_xyz: inputs/dipeptides/cys-gly_13.xyz
+final_xyz: results/dipeptides/autosella_h/cys-gly_13_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 42
+converged: True
+status: ok
+initial_energy_kj_mol: -2892831.463206002954
+final_energy_kj_mol: -2893043.315544421319
+delta_energy_kj_mol: -211.852338418365
+initial_energy_hartree: -1101.821314201003
+final_energy_hartree: -1101.902004495236
+delta_energy_hartree: -0.080690294233
+elapsed_seconds: 528.1
+elapsed_seconds_per_step: 12.6

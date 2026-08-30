@@ -1,0 +1,23 @@
+molecule: pro-val_47
+input_xyz: inputs/dipeptides/pro-val_47.xyz
+final_xyz: results/dipeptides/sella/pro-val_47_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -2360197.562897083350
+final_energy_kj_mol: -2360412.969242137857
+delta_energy_kj_mol: -215.406345054507
+initial_energy_hartree: -898.951775656929
+final_energy_hartree: -899.033819600800
+delta_energy_hartree: -0.082043943871
+elapsed_seconds: 777.2
+elapsed_seconds_per_step: 19.9

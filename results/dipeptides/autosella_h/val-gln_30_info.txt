@@ -1,0 +1,23 @@
+molecule: val-gln_30
+input_xyz: inputs/dipeptides/val-gln_30.xyz
+final_xyz: results/dipeptides/autosella_h/val-gln_30_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 19
+converged: True
+status: ok
+initial_energy_kj_mol: -2703235.965930372477
+final_energy_kj_mol: -2703316.890543157700
+delta_energy_kj_mol: -80.924612785224
+initial_energy_hartree: -1029.608203056494
+final_energy_hartree: -1029.639025613682
+delta_energy_hartree: -0.030822557188
+elapsed_seconds: 414.6
+elapsed_seconds_per_step: 21.8

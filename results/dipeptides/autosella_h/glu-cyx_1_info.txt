@@ -1,0 +1,23 @@
+molecule: glu-cyx_1
+input_xyz: inputs/dipeptides/glu-cyx_1.xyz
+final_xyz: results/dipeptides/autosella_h/glu-cyx_1_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -2
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3591239.481955528259
+final_energy_kj_mol: -3591438.502275949810
+delta_energy_kj_mol: -199.020320421550
+initial_energy_hartree: -1367.830879865189
+final_energy_hartree: -1367.906682701887
+delta_energy_hartree: -0.075802836698
+elapsed_seconds: 542.6
+elapsed_seconds_per_step: 18.1

@@ -1,0 +1,23 @@
+molecule: ala-trp_7_mm
+input_xyz: inputs/dipeptides_mm/ala-trp_7_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ala-trp_7_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -2902702.112038373481
+final_energy_kj_mol: -2902752.893697968218
+delta_energy_kj_mol: -50.781659594737
+initial_energy_hartree: -1105.580845790322
+final_energy_hartree: -1105.600187502974
+delta_energy_hartree: -0.019341712652
+elapsed_seconds: 699.8
+elapsed_seconds_per_step: 24.1

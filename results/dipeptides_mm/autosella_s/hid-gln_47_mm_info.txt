@@ -1,0 +1,23 @@
+molecule: hid-gln_47_mm
+input_xyz: inputs/dipeptides_mm/hid-gln_47_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/hid-gln_47_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 37
+converged: True
+status: ok
+initial_energy_kj_mol: -3087590.163093764335
+final_energy_kj_mol: -3087641.266928243451
+delta_energy_kj_mol: -51.103834479116
+initial_energy_hartree: -1176.000985361172
+final_energy_hartree: -1176.020449783757
+delta_energy_hartree: -0.019464422585
+elapsed_seconds: 904.6
+elapsed_seconds_per_step: 24.4

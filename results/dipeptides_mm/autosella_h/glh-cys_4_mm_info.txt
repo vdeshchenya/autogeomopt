@@ -1,0 +1,23 @@
+molecule: glh-cys_4_mm
+input_xyz: inputs/dipeptides_mm/glh-cys_4_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/glh-cys_4_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3594480.017205560580
+final_energy_kj_mol: -3594513.141539998818
+delta_energy_kj_mol: -33.124334438238
+initial_energy_hartree: -1369.065134557631
+final_energy_hartree: -1369.077750950313
+delta_energy_hartree: -0.012616392682
+elapsed_seconds: 492.5
+elapsed_seconds_per_step: 17.0

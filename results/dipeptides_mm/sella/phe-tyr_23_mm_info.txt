@@ -1,0 +1,23 @@
+molecule: phe-tyr_23_mm
+input_xyz: inputs/dipeptides_mm/phe-tyr_23_mm.xyz
+final_xyz: results/dipeptides_mm/sella/phe-tyr_23_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3361285.358311205637
+final_energy_kj_mol: -3361326.293006897904
+delta_energy_kj_mol: -40.934695692267
+initial_energy_hartree: -1280.245979762184
+final_energy_hartree: -1280.261570964360
+delta_energy_hartree: -0.015591202176
+elapsed_seconds: 782.1
+elapsed_seconds_per_step: 30.1

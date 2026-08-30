@@ -1,0 +1,23 @@
+molecule: phe-gln_24
+input_xyz: inputs/dipeptides/phe-gln_24.xyz
+final_xyz: results/dipeptides/sella/phe-gln_24_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 38
+converged: True
+status: ok
+initial_energy_kj_mol: -3103330.479137441143
+final_energy_kj_mol: -3103425.590646793135
+delta_energy_kj_mol: -95.111509351991
+initial_energy_hartree: -1181.996155121239
+final_energy_hartree: -1182.032381181956
+delta_energy_hartree: -0.036226060717
+elapsed_seconds: 992.3
+elapsed_seconds_per_step: 26.1

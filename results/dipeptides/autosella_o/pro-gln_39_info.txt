@@ -1,0 +1,23 @@
+molecule: pro-gln_39
+input_xyz: inputs/dipeptides/pro-gln_39.xyz
+final_xyz: results/dipeptides/autosella_o/pro-gln_39_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 17
+converged: True
+status: ok
+initial_energy_kj_mol: -2700058.213407279924
+final_energy_kj_mol: -2700143.910810010042
+delta_energy_kj_mol: -85.697402730118
+initial_energy_hartree: -1028.397861041851
+final_energy_hartree: -1028.430501458723
+delta_energy_hartree: -0.032640416872
+elapsed_seconds: 349.4
+elapsed_seconds_per_step: 20.6

@@ -1,0 +1,23 @@
+molecule: hip-tyr_27_mm
+input_xyz: inputs/dipeptides_mm/hip-tyr_27_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/hip-tyr_27_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3346512.401874388102
+final_energy_kj_mol: -3346562.268733126111
+delta_energy_kj_mol: -49.866858738009
+initial_energy_hartree: -1274.619257817654
+final_energy_hartree: -1274.638251101061
+delta_energy_hartree: -0.018993283407
+elapsed_seconds: 767.5
+elapsed_seconds_per_step: 24.0

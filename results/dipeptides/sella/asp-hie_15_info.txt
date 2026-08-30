@@ -1,0 +1,23 @@
+molecule: asp-hie_15
+input_xyz: inputs/dipeptides/asp-hie_15.xyz
+final_xyz: results/dipeptides/sella/asp-hie_15_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3034960.685851679649
+final_energy_kj_mol: -3035261.008810864761
+delta_energy_kj_mol: -300.322959185112
+initial_energy_hartree: -1155.955476136684
+final_energy_hartree: -1156.069863110755
+delta_energy_hartree: -0.114386974071
+elapsed_seconds: 683.5
+elapsed_seconds_per_step: 21.4

@@ -1,0 +1,23 @@
+molecule: cys-hip_10_mm
+input_xyz: inputs/dipeptides_mm/cys-hip_10_mm.xyz
+final_xyz: results/dipeptides_mm/sella/cys-hip_10_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -3587902.104411485139
+final_energy_kj_mol: -3587950.325624434743
+delta_energy_kj_mol: -48.221212949604
+initial_energy_hartree: -1366.559739890969
+final_energy_hartree: -1366.578106380998
+delta_energy_hartree: -0.018366490029
+elapsed_seconds: 607.9
+elapsed_seconds_per_step: 19.6

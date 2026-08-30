@@ -1,0 +1,23 @@
+molecule: arg-hid_22
+input_xyz: inputs/dipeptides/arg-hid_22.xyz
+final_xyz: results/dipeptides/sella/arg-hid_22_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -3284895.703038744628
+final_energy_kj_mol: -3285022.339565103408
+delta_energy_kj_mol: -126.636526358780
+initial_energy_hartree: -1251.150696668718
+final_energy_hartree: -1251.198929974278
+delta_energy_hartree: -0.048233305560
+elapsed_seconds: 903.7
+elapsed_seconds_per_step: 25.8

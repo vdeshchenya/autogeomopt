@@ -1,0 +1,23 @@
+molecule: hid-leu_46
+input_xyz: inputs/dipeptides/hid-leu_46.xyz
+final_xyz: results/dipeptides/autosella_s/hid-leu_46_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -2850817.555271213874
+final_energy_kj_mol: -2851117.988747261465
+delta_energy_kj_mol: -300.433476047590
+initial_energy_hartree: -1085.819061790444
+final_energy_hartree: -1085.933490858165
+delta_energy_hartree: -0.114429067721
+elapsed_seconds: 639.4
+elapsed_seconds_per_step: 20.6

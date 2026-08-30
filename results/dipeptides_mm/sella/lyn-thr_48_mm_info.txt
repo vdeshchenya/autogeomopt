@@ -1,0 +1,23 @@
+molecule: lyn-thr_48_mm
+input_xyz: inputs/dipeptides_mm/lyn-thr_48_mm.xyz
+final_xyz: results/dipeptides_mm/sella/lyn-thr_48_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -2706322.049766127951
+final_energy_kj_mol: -2706358.200823454186
+delta_energy_kj_mol: -36.151057326235
+initial_energy_hartree: -1030.783630312072
+final_energy_hartree: -1030.797399522619
+delta_energy_hartree: -0.013769210547
+elapsed_seconds: 691.5
+elapsed_seconds_per_step: 22.3

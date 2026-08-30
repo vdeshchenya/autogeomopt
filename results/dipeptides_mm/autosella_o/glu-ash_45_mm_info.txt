@@ -1,0 +1,23 @@
+molecule: glu-ash_45_mm
+input_xyz: inputs/dipeptides_mm/glu-ash_45_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/glu-ash_45_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3042793.992228086572
+final_energy_kj_mol: -3042831.704701101407
+delta_energy_kj_mol: -37.712473014835
+initial_energy_hartree: -1158.939024966254
+final_energy_hartree: -1158.953388888628
+delta_energy_hartree: -0.014363922374
+elapsed_seconds: 561.6
+elapsed_seconds_per_step: 21.6

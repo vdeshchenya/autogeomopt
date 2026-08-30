@@ -1,0 +1,23 @@
+molecule: cys-ala_7_mm
+input_xyz: inputs/dipeptides_mm/cys-ala_7_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/cys-ala_7_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 44
+converged: True
+status: ok
+initial_energy_kj_mol: -2996212.860903279856
+final_energy_kj_mol: -2996241.112417678349
+delta_energy_kj_mol: -28.251514398493
+initial_energy_hartree: -1141.197209037445
+final_energy_hartree: -1141.207969470992
+delta_energy_hartree: -0.010760433547
+elapsed_seconds: 597.8
+elapsed_seconds_per_step: 13.6

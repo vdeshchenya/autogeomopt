@@ -1,0 +1,23 @@
+molecule: asn-ala_1_mm
+input_xyz: inputs/dipeptides_mm/asn-ala_1_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/asn-ala_1_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2393706.470910266507
+final_energy_kj_mol: -2393739.465763892047
+delta_energy_kj_mol: -32.994853625540
+initial_energy_hartree: -911.714644677860
+final_energy_hartree: -911.727211753905
+delta_energy_hartree: -0.012567076045
+elapsed_seconds: 390.6
+elapsed_seconds_per_step: 17.0

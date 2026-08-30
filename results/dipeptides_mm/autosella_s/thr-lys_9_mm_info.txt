@@ -1,0 +1,23 @@
+molecule: thr-lys_9_mm
+input_xyz: inputs/dipeptides_mm/thr-lys_9_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/thr-lys_9_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -2707388.169208916370
+final_energy_kj_mol: -2707448.764723469038
+delta_energy_kj_mol: -60.595514552668
+initial_energy_hartree: -1031.189693762532
+final_energy_hartree: -1031.212773375129
+delta_energy_hartree: -0.023079612597
+elapsed_seconds: 804.8
+elapsed_seconds_per_step: 25.2

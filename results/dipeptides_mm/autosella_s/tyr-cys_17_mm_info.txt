@@ -1,0 +1,23 @@
+molecule: tyr-cys_17_mm
+input_xyz: inputs/dipeptides_mm/tyr-cys_17_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/tyr-cys_17_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -3800174.388758316636
+final_energy_kj_mol: -3800211.418028286193
+delta_energy_kj_mol: -37.029269969556
+initial_energy_hartree: -1447.409983080826
+final_energy_hartree: -1447.424086784903
+delta_energy_hartree: -0.014103704077
+elapsed_seconds: 556.7
+elapsed_seconds_per_step: 25.3

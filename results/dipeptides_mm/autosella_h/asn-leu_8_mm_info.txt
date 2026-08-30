@@ -1,0 +1,23 @@
+molecule: asn-leu_8_mm
+input_xyz: inputs/dipeptides_mm/asn-leu_8_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/asn-leu_8_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 18
+converged: True
+status: ok
+initial_energy_kj_mol: -2703247.393543036655
+final_energy_kj_mol: -2703283.875943776686
+delta_energy_kj_mol: -36.482400740031
+initial_energy_hartree: -1029.612555604288
+final_energy_hartree: -1029.626451016876
+delta_energy_hartree: -0.013895412588
+elapsed_seconds: 388.2
+elapsed_seconds_per_step: 21.6

@@ -1,0 +1,23 @@
+molecule: tyr-lys_21_mm
+input_xyz: inputs/dipeptides_mm/tyr-lys_21_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/tyr-lys_21_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -3210691.423064437695
+final_energy_kj_mol: -3210743.487968645059
+delta_energy_kj_mol: -52.064904207364
+initial_energy_hartree: -1222.887779066868
+final_energy_hartree: -1222.907609541580
+delta_energy_hartree: -0.019830474712
+elapsed_seconds: 831.6
+elapsed_seconds_per_step: 30.8

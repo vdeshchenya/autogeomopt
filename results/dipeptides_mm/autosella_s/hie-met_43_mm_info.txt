@@ -1,0 +1,23 @@
+molecule: hie-met_43_mm
+input_xyz: inputs/dipeptides_mm/hie-met_43_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/hie-met_43_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -3793278.903717053123
+final_energy_kj_mol: -3793317.535536533687
+delta_energy_kj_mol: -38.631819480564
+initial_energy_hartree: -1444.783631533267
+final_energy_hartree: -1444.798345616217
+delta_energy_hartree: -0.014714082950
+elapsed_seconds: 714.4
+elapsed_seconds_per_step: 23.0

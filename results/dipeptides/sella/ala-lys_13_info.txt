@@ -1,0 +1,23 @@
+molecule: ala-lys_13
+input_xyz: inputs/dipeptides/ala-lys_13.xyz
+final_xyz: results/dipeptides/sella/ala-lys_13_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -2406366.805287085474
+final_energy_kj_mol: -2406783.284790431615
+delta_energy_kj_mol: -416.479503346141
+initial_energy_hartree: -916.536711375735
+final_energy_hartree: -916.695340040955
+delta_energy_hartree: -0.158628665220
+elapsed_seconds: 566.6
+elapsed_seconds_per_step: 17.7

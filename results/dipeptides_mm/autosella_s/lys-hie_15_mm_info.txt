@@ -1,0 +1,23 @@
+molecule: lys-hie_15_mm
+input_xyz: inputs/dipeptides_mm/lys-hie_15_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/lys-hie_15_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -2997405.720288915094
+final_energy_kj_mol: -2997452.392193306703
+delta_energy_kj_mol: -46.671904391609
+initial_energy_hartree: -1141.651545182725
+final_energy_hartree: -1141.669321572289
+delta_energy_hartree: -0.017776389564
+elapsed_seconds: 548.7
+elapsed_seconds_per_step: 21.9

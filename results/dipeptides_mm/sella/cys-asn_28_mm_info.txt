@@ -1,0 +1,23 @@
+molecule: cys-asn_28_mm
+input_xyz: inputs/dipeptides_mm/cys-asn_28_mm.xyz
+final_xyz: results/dipeptides_mm/sella/cys-asn_28_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -3439091.683458976448
+final_energy_kj_mol: -3439146.005642537028
+delta_energy_kj_mol: -54.322183560580
+initial_energy_hartree: -1309.880843914435
+final_energy_hartree: -1309.901534141447
+delta_energy_hartree: -0.020690227012
+elapsed_seconds: 370.7
+elapsed_seconds_per_step: 16.9

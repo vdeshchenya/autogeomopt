@@ -1,0 +1,32 @@
+molecule: 135125478_7_mm
+input_xyz: inputs/test_mm/135125478_7_mm.xyz
+minimizer: minimizers/sella_wrapper.py
+status: failed
+error: Traceback (most recent call last):
+  File "<repository>/minimize_dft_folder.py", line 380, in main
+    info = run_one(
+           ^^^^^^^^
+  File "<repository>/minimize_dft_folder.py", line 205, in run_one
+    final_pos, optimizer_calls = minimize_func(
+                                 ^^^^^^^^^^^^^^
+  File "<repository>/minimizers/sella_wrapper.py", line 68, in minimize_func
+    for _ in opt.irun(fmax=0, steps=max_force_calls - 1):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/ase/optimize/optimize.py", line 344, in irun
+    self.step()
+  File "<environment>/lib/python3.12/site-packages/sella/optimize/optimize.py", line 376, in step
+    rho = self.pes.kick(s, ev, **self.diagkwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/sella/peswrapper.py", line 1210, in kick
+    ratio = PES.kick(self, dx, diag=diag, **diag_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/sella/peswrapper.py", line 571, in kick
+    dx_initial, dx_final, g_par = self.set_x(x0 + dx)
+                                  ^^^^^^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/sella/peswrapper.py", line 884, in set_x
+    res = self._set_x_ode(target)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<environment>/lib/python3.12/site-packages/sella/peswrapper.py", line 851, in _set_x_ode
+    raise RuntimeError("Geometry update ODE is taking too long "
+RuntimeError: Geometry update ODE is taking too long to converge!
+

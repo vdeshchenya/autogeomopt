@@ -1,0 +1,23 @@
+molecule: gly-pro_8
+input_xyz: inputs/dipeptides/gly-pro_8.xyz
+final_xyz: results/dipeptides/sella/gly-pro_8_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2050641.219382633921
+final_energy_kj_mol: -2050843.959705058951
+delta_energy_kj_mol: -202.740322425030
+initial_energy_hartree: -781.047991226865
+final_energy_hartree: -781.125210937497
+delta_energy_hartree: -0.077219710632
+elapsed_seconds: 436.9
+elapsed_seconds_per_step: 14.6

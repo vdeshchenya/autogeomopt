@@ -1,0 +1,23 @@
+molecule: ala-glh_10
+input_xyz: inputs/dipeptides/ala-glh_10.xyz
+final_xyz: results/dipeptides/autosella_s/ala-glh_10_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -2548765.959741482977
+final_energy_kj_mol: -2549089.012805358041
+delta_energy_kj_mol: -323.053063875064
+initial_energy_hartree: -970.773684907602
+final_energy_hartree: -970.896729321327
+delta_energy_hartree: -0.123044413725
+elapsed_seconds: 624.9
+elapsed_seconds_per_step: 18.9

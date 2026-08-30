@@ -1,0 +1,23 @@
+molecule: gln-glu_36
+input_xyz: inputs/dipeptides/gln-glu_36.xyz
+final_xyz: results/dipeptides/autosella_o/gln-glu_36_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -3093719.506074752193
+final_energy_kj_mol: -3093820.925649650395
+delta_energy_kj_mol: -101.419574898202
+initial_energy_hartree: -1178.335528809139
+final_energy_hartree: -1178.374157485134
+delta_energy_hartree: -0.038628675995
+elapsed_seconds: 857.6
+elapsed_seconds_per_step: 24.5

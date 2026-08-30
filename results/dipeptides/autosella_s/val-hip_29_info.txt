@@ -1,0 +1,23 @@
+molecule: val-hip_29
+input_xyz: inputs/dipeptides/val-hip_29.xyz
+final_xyz: results/dipeptides/autosella_s/val-hip_29_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2748883.216789348051
+final_energy_kj_mol: -2748982.695149039850
+delta_energy_kj_mol: -99.478359691799
+initial_energy_hartree: -1046.994322701141
+final_energy_hartree: -1047.032212007312
+delta_energy_hartree: -0.037889306171
+elapsed_seconds: 731.8
+elapsed_seconds_per_step: 24.4

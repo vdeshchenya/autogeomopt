@@ -1,0 +1,23 @@
+molecule: cys-hie_32_mm
+input_xyz: inputs/dipeptides_mm/cys-hie_32_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/cys-hie_32_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 44
+converged: True
+status: ok
+initial_energy_kj_mol: -3586889.730773306917
+final_energy_kj_mol: -3586933.792883774731
+delta_energy_kj_mol: -44.062110467814
+initial_energy_hartree: -1366.174147136373
+final_energy_hartree: -1366.190929507928
+delta_energy_hartree: -0.016782371555
+elapsed_seconds: 839.1
+elapsed_seconds_per_step: 19.1

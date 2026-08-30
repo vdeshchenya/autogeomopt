@@ -1,0 +1,23 @@
+molecule: phe-asp_19_mm
+input_xyz: inputs/dipeptides_mm/phe-asp_19_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/phe-asp_19_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -3050952.000757887959
+final_energy_kj_mol: -3050992.617111819331
+delta_energy_kj_mol: -40.616353931371
+initial_energy_hartree: -1162.046246314575
+final_energy_hartree: -1162.061716266778
+delta_energy_hartree: -0.015469952203
+elapsed_seconds: 584.5
+elapsed_seconds_per_step: 25.4

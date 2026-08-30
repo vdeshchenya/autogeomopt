@@ -1,0 +1,23 @@
+molecule: tyr-phe_29
+input_xyz: inputs/dipeptides/tyr-phe_29.xyz
+final_xyz: results/dipeptides/autosella_s/tyr-phe_29_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -3361232.566287192050
+final_energy_kj_mol: -3361333.674920904916
+delta_energy_kj_mol: -101.108633712865
+initial_energy_hartree: -1280.225872342164
+final_energy_hartree: -1280.264382586916
+delta_energy_hartree: -0.038510244752
+elapsed_seconds: 848.0
+elapsed_seconds_per_step: 30.3

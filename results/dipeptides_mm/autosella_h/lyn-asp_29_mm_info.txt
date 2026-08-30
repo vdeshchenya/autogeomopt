@@ -1,0 +1,23 @@
+molecule: lyn-asp_29_mm
+input_xyz: inputs/dipeptides_mm/lyn-asp_29_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/lyn-asp_29_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -2899349.114626503550
+final_energy_kj_mol: -2899391.599542340729
+delta_energy_kj_mol: -42.484915837180
+initial_energy_hartree: -1104.303756522645
+final_energy_hartree: -1104.319938172491
+delta_energy_hartree: -0.016181649846
+elapsed_seconds: 741.1
+elapsed_seconds_per_step: 20.6

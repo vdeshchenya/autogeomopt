@@ -1,0 +1,23 @@
+molecule: asn-hip_25
+input_xyz: inputs/dipeptides/asn-hip_25.xyz
+final_xyz: results/dipeptides/autosella_s/asn-hip_25_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -2985429.495791097172
+final_energy_kj_mol: -2985529.863463862799
+delta_energy_kj_mol: -100.367672765628
+initial_energy_hartree: -1137.090042176695
+final_energy_hartree: -1137.128270204327
+delta_energy_hartree: -0.038228027632
+elapsed_seconds: 679.6
+elapsed_seconds_per_step: 25.2

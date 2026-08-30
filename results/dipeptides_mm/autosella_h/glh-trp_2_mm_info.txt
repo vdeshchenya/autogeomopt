@@ -1,0 +1,23 @@
+molecule: glh-trp_2_mm
+input_xyz: inputs/dipeptides_mm/glh-trp_2_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/glh-trp_2_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -3500960.280939278193
+final_energy_kj_mol: -3501011.367436050437
+delta_energy_kj_mol: -51.086496772245
+initial_energy_hartree: -1333.445348190108
+final_energy_hartree: -1333.464806009109
+delta_energy_hartree: -0.019457819001
+elapsed_seconds: 672.5
+elapsed_seconds_per_step: 26.9

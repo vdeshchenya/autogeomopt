@@ -1,0 +1,23 @@
+molecule: thr-glh_38
+input_xyz: inputs/dipeptides/thr-glh_38.xyz
+final_xyz: results/dipeptides/sella/thr-glh_38_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 49
+converged: True
+status: ok
+initial_energy_kj_mol: -2849731.886061023921
+final_energy_kj_mol: -2849805.070097442716
+delta_energy_kj_mol: -73.184036418796
+initial_energy_hartree: -1085.405552226830
+final_energy_hartree: -1085.433426554184
+delta_energy_hartree: -0.027874327354
+elapsed_seconds: 908.3
+elapsed_seconds_per_step: 18.5

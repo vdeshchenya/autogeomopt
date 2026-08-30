@@ -1,0 +1,23 @@
+molecule: ash-ile_23_mm
+input_xyz: inputs/dipeptides_mm/ash-ile_23_mm.xyz
+final_xyz: results/dipeptides_mm/sella/ash-ile_23_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -2755453.390868773218
+final_energy_kj_mol: -2755485.622120140120
+delta_energy_kj_mol: -32.231251366902
+initial_energy_hartree: -1049.496769847059
+final_energy_hartree: -1049.509046082364
+delta_energy_hartree: -0.012276235305
+elapsed_seconds: 755.2
+elapsed_seconds_per_step: 18.4

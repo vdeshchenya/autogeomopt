@@ -1,0 +1,23 @@
+molecule: thr-phe_27_mm
+input_xyz: inputs/dipeptides_mm/thr-phe_27_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/thr-phe_27_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -2857994.552548484877
+final_energy_kj_mol: -2858026.957438631449
+delta_energy_kj_mol: -32.404890146572
+initial_energy_hartree: -1088.552635685999
+final_energy_hartree: -1088.564978056822
+delta_energy_hartree: -0.012342370823
+elapsed_seconds: 586.5
+elapsed_seconds_per_step: 23.5

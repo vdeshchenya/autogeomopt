@@ -1,0 +1,23 @@
+molecule: met-cyx_20_mm
+input_xyz: inputs/dipeptides_mm/met-cyx_20_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/met-cyx_20_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -4246529.983378035016
+final_energy_kj_mol: -4246567.060929215513
+delta_energy_kj_mol: -37.077551180497
+initial_energy_hartree: -1617.417850500735
+final_energy_hartree: -1617.431972594154
+delta_energy_hartree: -0.014122093419
+elapsed_seconds: 431.3
+elapsed_seconds_per_step: 19.6

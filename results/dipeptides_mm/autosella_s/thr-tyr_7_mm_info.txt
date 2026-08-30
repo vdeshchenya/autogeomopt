@@ -1,0 +1,23 @@
+molecule: thr-tyr_7_mm
+input_xyz: inputs/dipeptides_mm/thr-tyr_7_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/thr-tyr_7_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 18
+converged: True
+status: ok
+initial_energy_kj_mol: -3055465.913098005112
+final_energy_kj_mol: -3055496.354199497495
+delta_energy_kj_mol: -30.441101492383
+initial_energy_hartree: -1163.765504726285
+final_energy_hartree: -1163.777099129512
+delta_energy_hartree: -0.011594403227
+elapsed_seconds: 409.7
+elapsed_seconds_per_step: 22.8

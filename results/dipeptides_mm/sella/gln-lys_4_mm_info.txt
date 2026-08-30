@@ -1,0 +1,23 @@
+molecule: gln-lys_4_mm
+input_xyz: inputs/dipeptides_mm/gln-lys_4_mm.xyz
+final_xyz: results/dipeptides_mm/sella/gln-lys_4_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -2952811.392420068383
+final_energy_kj_mol: -2952859.705494626891
+delta_energy_kj_mol: -48.313074558508
+initial_energy_hartree: -1124.666462725170
+final_energy_hartree: -1124.684864203438
+delta_energy_hartree: -0.018401478268
+elapsed_seconds: 769.6
+elapsed_seconds_per_step: 22.6

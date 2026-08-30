@@ -1,0 +1,23 @@
+molecule: ash-hie_19_mm
+input_xyz: inputs/dipeptides_mm/ash-hie_19_mm.xyz
+final_xyz: results/dipeptides_mm/sella/ash-hie_19_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3036606.661819262896
+final_energy_kj_mol: -3036637.630477095954
+delta_energy_kj_mol: -30.968657833058
+initial_energy_hartree: -1156.582395273458
+final_energy_hartree: -1156.594190612283
+delta_energy_hartree: -0.011795338825
+elapsed_seconds: 589.6
+elapsed_seconds_per_step: 19.7

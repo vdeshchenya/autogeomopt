@@ -1,0 +1,23 @@
+molecule: ala-ser_5_mm
+input_xyz: inputs/dipeptides_mm/ala-ser_5_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/ala-ser_5_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -2148279.292367792688
+final_energy_kj_mol: -2148313.711819898337
+delta_energy_kj_mol: -34.419452105649
+initial_energy_hartree: -818.236369209084
+final_energy_hartree: -818.249478886034
+delta_energy_hartree: -0.013109676950
+elapsed_seconds: 289.3
+elapsed_seconds_per_step: 13.8

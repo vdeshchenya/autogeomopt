@@ -1,0 +1,23 @@
+molecule: cys-asn_28_mm
+input_xyz: inputs/dipeptides_mm/cys-asn_28_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/cys-asn_28_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 19
+converged: True
+status: ok
+initial_energy_kj_mol: -3439091.683458968531
+final_energy_kj_mol: -3439146.005840255413
+delta_energy_kj_mol: -54.322381286882
+initial_energy_hartree: -1309.880843914432
+final_energy_hartree: -1309.901534216754
+delta_energy_hartree: -0.020690302322
+elapsed_seconds: 302.5
+elapsed_seconds_per_step: 15.9

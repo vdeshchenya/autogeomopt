@@ -1,0 +1,23 @@
+molecule: phe-glu_11
+input_xyz: inputs/dipeptides/phe-glu_11.xyz
+final_xyz: results/dipeptides/autosella_o/phe-glu_11_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3153902.423242948949
+final_energy_kj_mol: -3154211.528087473940
+delta_energy_kj_mol: -309.104844524991
+initial_energy_hartree: -1201.257991361874
+final_energy_hartree: -1201.375723179421
+delta_energy_hartree: -0.117731817547
+elapsed_seconds: 649.3
+elapsed_seconds_per_step: 22.4

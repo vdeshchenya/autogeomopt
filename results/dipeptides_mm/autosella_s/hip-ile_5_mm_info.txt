@@ -1,0 +1,23 @@
+molecule: hip-ile_5_mm
+input_xyz: inputs/dipeptides_mm/hip-ile_5_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/hip-ile_5_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2852119.243300365750
+final_energy_kj_mol: -2852153.300504554063
+delta_energy_kj_mol: -34.057204188313
+initial_energy_hartree: -1086.314848576920
+final_energy_hartree: -1086.327820280925
+delta_energy_hartree: -0.012971704005
+elapsed_seconds: 766.1
+elapsed_seconds_per_step: 25.5

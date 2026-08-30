@@ -1,0 +1,23 @@
+molecule: lys-leu_46
+input_xyz: inputs/dipeptides/lys-leu_46.xyz
+final_xyz: results/dipeptides/autosella_s/lys-leu_46_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -2715854.027841867879
+final_energy_kj_mol: -2716325.792605631519
+delta_energy_kj_mol: -471.764763763640
+initial_energy_hartree: -1034.414169022650
+final_energy_hartree: -1034.593854731484
+delta_energy_hartree: -0.179685708834
+elapsed_seconds: 631.7
+elapsed_seconds_per_step: 23.4

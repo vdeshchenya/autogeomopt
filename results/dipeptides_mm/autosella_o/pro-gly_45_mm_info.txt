@@ -1,0 +1,23 @@
+molecule: pro-gly_45_mm
+input_xyz: inputs/dipeptides_mm/pro-gly_45_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/pro-gly_45_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 15
+converged: True
+status: ok
+initial_energy_kj_mol: -2050838.478373432765
+final_energy_kj_mol: -2050860.274714697152
+delta_energy_kj_mol: -21.796341264388
+initial_energy_hartree: -781.123123208539
+final_energy_hartree: -781.131424996487
+delta_energy_hartree: -0.008301787948
+elapsed_seconds: 251.8
+elapsed_seconds_per_step: 16.8

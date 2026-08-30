@@ -1,0 +1,23 @@
+molecule: ser-hip_42_mm
+input_xyz: inputs/dipeptides_mm/ser-hip_42_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/ser-hip_42_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -2740037.264062109869
+final_energy_kj_mol: -2740076.126154628117
+delta_energy_kj_mol: -38.862092518248
+initial_energy_hartree: -1043.625077246211
+final_energy_hartree: -1043.639879035529
+delta_energy_hartree: -0.014801789318
+elapsed_seconds: 908.3
+elapsed_seconds_per_step: 23.3

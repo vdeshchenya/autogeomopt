@@ -1,0 +1,23 @@
+molecule: glu-ser_16
+input_xyz: inputs/dipeptides/glu-ser_16.xyz
+final_xyz: results/dipeptides/autosella_o/glu-ser_16_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -2744983.763359044213
+final_energy_kj_mol: -2745230.748149797320
+delta_energy_kj_mol: -246.984790753108
+initial_energy_hartree: -1045.509099328162
+final_energy_hartree: -1045.603170866790
+delta_energy_hartree: -0.094071538628
+elapsed_seconds: 521.3
+elapsed_seconds_per_step: 20.1

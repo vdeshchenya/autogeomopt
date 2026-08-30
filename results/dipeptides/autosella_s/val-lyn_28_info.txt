@@ -1,0 +1,23 @@
+molecule: val-lyn_28
+input_xyz: inputs/dipeptides/val-lyn_28.xyz
+final_xyz: results/dipeptides/autosella_s/val-lyn_28_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2611959.893753402866
+final_energy_kj_mol: -2612058.587701365817
+delta_energy_kj_mol: -98.693947962951
+initial_energy_hartree: -994.842983208644
+final_energy_hartree: -994.880573748166
+delta_energy_hartree: -0.037590539522
+elapsed_seconds: 502.4
+elapsed_seconds_per_step: 21.8

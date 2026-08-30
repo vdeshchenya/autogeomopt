@@ -1,0 +1,23 @@
+molecule: glu-glh_47
+input_xyz: inputs/dipeptides/glu-glh_47.xyz
+final_xyz: results/dipeptides/sella/glu-glh_47_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -3145743.378011503257
+final_energy_kj_mol: -3146039.019252543338
+delta_energy_kj_mol: -295.641241040081
+initial_energy_hartree: -1198.150375154750
+final_energy_hartree: -1198.262978956554
+delta_energy_hartree: -0.112603801804
+elapsed_seconds: 741.9
+elapsed_seconds_per_step: 22.5

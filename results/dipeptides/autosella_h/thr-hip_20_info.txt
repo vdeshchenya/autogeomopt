@@ -1,0 +1,23 @@
+molecule: thr-hip_20
+input_xyz: inputs/dipeptides/thr-hip_20.xyz
+final_xyz: results/dipeptides/autosella_h/thr-hip_20_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 19
+converged: True
+status: ok
+initial_energy_kj_mol: -2843144.437909472268
+final_energy_kj_mol: -2843246.875969359186
+delta_energy_kj_mol: -102.438059886917
+initial_energy_hartree: -1082.896525734312
+final_energy_hartree: -1082.935542330752
+delta_energy_hartree: -0.039016596440
+elapsed_seconds: 447.0
+elapsed_seconds_per_step: 23.5

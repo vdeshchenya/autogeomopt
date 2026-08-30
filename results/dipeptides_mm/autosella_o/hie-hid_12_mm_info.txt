@@ -1,0 +1,23 @@
+molecule: hie-hid_12_mm
+input_xyz: inputs/dipeptides_mm/hie-hid_12_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/hie-hid_12_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3132210.179533921182
+final_energy_kj_mol: -3132259.645067547914
+delta_energy_kj_mol: -49.465533626731
+initial_energy_hartree: -1192.995852078806
+final_energy_hartree: -1193.014692505551
+delta_energy_hartree: -0.018840426745
+elapsed_seconds: 737.4
+elapsed_seconds_per_step: 25.4

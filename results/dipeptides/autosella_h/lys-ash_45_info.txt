@@ -1,0 +1,23 @@
+molecule: lys-ash_45
+input_xyz: inputs/dipeptides/lys-ash_45.xyz
+final_xyz: results/dipeptides/autosella_h/lys-ash_45_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -2901565.011345305480
+final_energy_kj_mol: -2901870.038014197256
+delta_energy_kj_mol: -305.026668891776
+initial_energy_hartree: -1105.147747009439
+final_energy_hartree: -1105.263925531921
+delta_energy_hartree: -0.116178522482
+elapsed_seconds: 665.2
+elapsed_seconds_per_step: 20.8

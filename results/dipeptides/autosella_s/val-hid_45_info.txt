@@ -1,0 +1,23 @@
+molecule: val-hid_45
+input_xyz: inputs/dipeptides/val-hid_45.xyz
+final_xyz: results/dipeptides/autosella_s/val-hid_45_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2747648.791616415139
+final_energy_kj_mol: -2747909.294923101086
+delta_energy_kj_mol: -260.503306685947
+initial_energy_hartree: -1046.524154983587
+final_energy_hartree: -1046.623375453005
+delta_energy_hartree: -0.099220469418
+elapsed_seconds: 521.4
+elapsed_seconds_per_step: 21.7

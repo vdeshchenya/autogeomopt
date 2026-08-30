@@ -1,0 +1,23 @@
+molecule: ash-cyx_47_mm
+input_xyz: inputs/dipeptides_mm/ash-cyx_47_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/ash-cyx_47_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -3489879.310362040531
+final_energy_kj_mol: -3489917.519331175834
+delta_energy_kj_mol: -38.208969135303
+initial_energy_hartree: -1329.224829394138
+final_energy_hartree: -1329.239382421897
+delta_energy_hartree: -0.014553027759
+elapsed_seconds: 376.5
+elapsed_seconds_per_step: 17.9

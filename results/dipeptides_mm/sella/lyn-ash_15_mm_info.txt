@@ -1,0 +1,23 @@
+molecule: lyn-ash_15_mm
+input_xyz: inputs/dipeptides_mm/lyn-ash_15_mm.xyz
+final_xyz: results/dipeptides_mm/sella/lyn-ash_15_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -2900724.888099228498
+final_energy_kj_mol: -2900764.695446338039
+delta_energy_kj_mol: -39.807347109541
+initial_energy_hartree: -1104.827760964328
+final_energy_hartree: -1104.842922782106
+delta_energy_hartree: -0.015161817778
+elapsed_seconds: 929.7
+elapsed_seconds_per_step: 22.7

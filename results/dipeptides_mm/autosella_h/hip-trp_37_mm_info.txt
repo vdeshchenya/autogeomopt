@@ -1,0 +1,23 @@
+molecule: hip-trp_37_mm
+input_xyz: inputs/dipeptides_mm/hip-trp_37_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/hip-trp_37_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 20
+converged: True
+status: ok
+initial_energy_kj_mol: -3494380.887443349231
+final_energy_kj_mol: -3494440.228370353114
+delta_energy_kj_mol: -59.340927003883
+initial_energy_hartree: -1330.939389553895
+final_energy_hartree: -1330.961991319331
+delta_energy_hartree: -0.022601765436
+elapsed_seconds: 534.4
+elapsed_seconds_per_step: 26.7

@@ -1,0 +1,23 @@
+molecule: cys-trp_15_mm
+input_xyz: inputs/dipeptides_mm/cys-trp_15_mm.xyz
+final_xyz: results/dipeptides_mm/sella/cys-trp_15_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 38
+converged: True
+status: ok
+initial_energy_kj_mol: -3948055.445206560660
+final_energy_kj_mol: -3948110.584490539972
+delta_energy_kj_mol: -55.139283979312
+initial_energy_hartree: -1503.734902812119
+final_energy_hartree: -1503.755904256244
+delta_energy_hartree: -0.021001444125
+elapsed_seconds: 890.1
+elapsed_seconds_per_step: 23.4

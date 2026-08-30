@@ -1,0 +1,23 @@
+molecule: gly-ile_38
+input_xyz: inputs/dipeptides/gly-ile_38.xyz
+final_xyz: results/dipeptides/autosella_h/gly-ile_38_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -2157118.537853336893
+final_energy_kj_mol: -2157203.913175032940
+delta_energy_kj_mol: -85.375321696047
+initial_energy_hartree: -821.603060010571
+final_energy_hartree: -821.635577753256
+delta_energy_hartree: -0.032517742685
+elapsed_seconds: 318.1
+elapsed_seconds_per_step: 15.1

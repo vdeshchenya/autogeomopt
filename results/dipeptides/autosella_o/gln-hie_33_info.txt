@@ -1,0 +1,23 @@
+molecule: gln-hie_33
+input_xyz: inputs/dipeptides/gln-hie_33.xyz
+final_xyz: results/dipeptides/autosella_o/gln-hie_33_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3087532.116951714270
+final_energy_kj_mol: -3087629.620627488475
+delta_energy_kj_mol: -97.503675774205
+initial_energy_hartree: -1175.978876753280
+final_energy_hartree: -1176.016013942068
+delta_energy_hartree: -0.037137188788
+elapsed_seconds: 622.6
+elapsed_seconds_per_step: 23.9

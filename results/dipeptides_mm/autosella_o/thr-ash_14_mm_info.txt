@@ -1,0 +1,23 @@
+molecule: thr-ash_14_mm
+input_xyz: inputs/dipeptides_mm/thr-ash_14_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/thr-ash_14_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2746562.119410644285
+final_energy_kj_mol: -2746594.014608452097
+delta_energy_kj_mol: -31.895197807811
+initial_energy_hartree: -1046.110263399132
+final_energy_hartree: -1046.122411638396
+delta_energy_hartree: -0.012148239264
+elapsed_seconds: 424.7
+elapsed_seconds_per_step: 17.7

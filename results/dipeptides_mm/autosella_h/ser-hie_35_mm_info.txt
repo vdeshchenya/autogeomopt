@@ -1,0 +1,23 @@
+molecule: ser-hie_35_mm
+input_xyz: inputs/dipeptides_mm/ser-hie_35_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/ser-hie_35_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2738981.013611294329
+final_energy_kj_mol: -2739017.374104879797
+delta_energy_kj_mol: -36.360493585467
+initial_energy_hartree: -1043.222772696276
+final_energy_hartree: -1043.236621676881
+delta_energy_hartree: -0.013848980605
+elapsed_seconds: 467.7
+elapsed_seconds_per_step: 20.3

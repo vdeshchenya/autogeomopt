@@ -1,0 +1,23 @@
+molecule: asn-lyn_44
+input_xyz: inputs/dipeptides/asn-lyn_44.xyz
+final_xyz: results/dipeptides/autosella_o/asn-lyn_44_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -2848492.169393788092
+final_energy_kj_mol: -2848601.791749790311
+delta_energy_kj_mol: -109.622356002219
+initial_energy_hartree: -1084.933369085536
+final_energy_hartree: -1084.975122035852
+delta_energy_hartree: -0.041752950316
+elapsed_seconds: 775.1
+elapsed_seconds_per_step: 24.2

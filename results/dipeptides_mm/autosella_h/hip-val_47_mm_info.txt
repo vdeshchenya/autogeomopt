@@ -1,0 +1,23 @@
+molecule: hip-val_47_mm
+input_xyz: inputs/dipeptides_mm/hip-val_47_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/hip-val_47_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 18
+converged: True
+status: ok
+initial_energy_kj_mol: -2748925.173125666101
+final_energy_kj_mol: -2748962.561589750461
+delta_energy_kj_mol: -37.388464084361
+initial_energy_hartree: -1047.010303025681
+final_energy_hartree: -1047.024543539571
+delta_energy_hartree: -0.014240513890
+elapsed_seconds: 395.3
+elapsed_seconds_per_step: 22.0

@@ -1,0 +1,23 @@
+molecule: ash-gly_24_mm
+input_xyz: inputs/dipeptides_mm/ash-gly_24_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ash-gly_24_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -2342672.600204950199
+final_energy_kj_mol: -2342706.086809176020
+delta_energy_kj_mol: -33.486604225822
+initial_energy_hartree: -892.276869887144
+final_energy_hartree: -892.289624261101
+delta_energy_hartree: -0.012754373957
+elapsed_seconds: 377.2
+elapsed_seconds_per_step: 14.0

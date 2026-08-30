@@ -1,0 +1,23 @@
+molecule: asn-asn_18
+input_xyz: inputs/dipeptides/asn-asn_18.xyz
+final_xyz: results/dipeptides/autosella_h/asn-asn_18_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -2836532.448320409283
+final_energy_kj_mol: -2836650.018719309941
+delta_energy_kj_mol: -117.570398900658
+initial_energy_hartree: -1080.378151901904
+final_energy_hartree: -1080.422932101883
+delta_energy_hartree: -0.044780199979
+elapsed_seconds: 564.5
+elapsed_seconds_per_step: 20.2

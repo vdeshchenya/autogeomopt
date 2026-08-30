@@ -1,0 +1,23 @@
+molecule: gly-val_41_mm
+input_xyz: inputs/dipeptides_mm/gly-val_41_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/gly-val_41_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 19
+converged: True
+status: ok
+initial_energy_kj_mol: -2054004.864319229499
+final_energy_kj_mol: -2054029.615052419482
+delta_energy_kj_mol: -24.750733189983
+initial_energy_hartree: -782.329135922532
+final_energy_hartree: -782.338562978936
+delta_energy_hartree: -0.009427056404
+elapsed_seconds: 288.0
+elapsed_seconds_per_step: 15.2

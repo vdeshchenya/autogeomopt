@@ -1,0 +1,23 @@
+molecule: arg-hip_26_mm
+input_xyz: inputs/dipeptides_mm/arg-hip_26_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/arg-hip_26_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 2
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -3285776.310959946364
+final_energy_kj_mol: -3285833.840134666767
+delta_energy_kj_mol: -57.529174720403
+initial_energy_hartree: -1251.486102512223
+final_energy_hartree: -1251.508014217658
+delta_energy_hartree: -0.021911705435
+elapsed_seconds: 988.3
+elapsed_seconds_per_step: 27.5

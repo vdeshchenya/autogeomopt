@@ -1,0 +1,23 @@
+molecule: hid-gly_37_mm
+input_xyz: inputs/dipeptides_mm/hid-gly_37_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/hid-gly_37_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -2438304.354318889789
+final_energy_kj_mol: -2438338.901916303206
+delta_energy_kj_mol: -34.547597413417
+initial_energy_hartree: -928.701081368995
+final_energy_hartree: -928.714239853915
+delta_energy_hartree: -0.013158484920
+elapsed_seconds: 531.0
+elapsed_seconds_per_step: 17.1

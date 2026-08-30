@@ -1,0 +1,23 @@
+molecule: ile-leu_12
+input_xyz: inputs/dipeptides/ile-leu_12.xyz
+final_xyz: results/dipeptides/autosella_h/ile-leu_12_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -2569612.319946732372
+final_energy_kj_mol: -2569946.256441236008
+delta_energy_kj_mol: -333.936494503636
+initial_energy_hartree: -978.713644179270
+final_energy_hartree: -978.840833872798
+delta_energy_hartree: -0.127189693528
+elapsed_seconds: 465.5
+elapsed_seconds_per_step: 19.4

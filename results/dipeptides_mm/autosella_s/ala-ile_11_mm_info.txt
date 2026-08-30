@@ -1,0 +1,23 @@
+molecule: ala-ile_11_mm
+input_xyz: inputs/dipeptides_mm/ala-ile_11_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ala-ile_11_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -2260369.289189917967
+final_energy_kj_mol: -2260400.416798077058
+delta_energy_kj_mol: -31.127608159091
+initial_energy_hartree: -860.929194276213
+final_energy_hartree: -860.941050156020
+delta_energy_hartree: -0.011855879807
+elapsed_seconds: 478.7
+elapsed_seconds_per_step: 16.5

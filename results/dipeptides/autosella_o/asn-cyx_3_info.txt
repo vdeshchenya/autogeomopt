@@ -1,0 +1,23 @@
+molecule: asn-cyx_3
+input_xyz: inputs/dipeptides/asn-cyx_3.xyz
+final_xyz: results/dipeptides/autosella_o/asn-cyx_3_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -3437474.118079322390
+final_energy_kj_mol: -3437740.351302161813
+delta_energy_kj_mol: -266.233222839423
+initial_energy_hartree: -1309.264745799116
+final_energy_hartree: -1309.366148678338
+delta_energy_hartree: -0.101402879222
+elapsed_seconds: 552.3
+elapsed_seconds_per_step: 19.7

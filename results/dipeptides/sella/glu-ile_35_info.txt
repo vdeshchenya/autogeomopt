@@ -1,0 +1,23 @@
+molecule: glu-ile_35
+input_xyz: inputs/dipeptides/glu-ile_35.xyz
+final_xyz: results/dipeptides/sella/glu-ile_35_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -2857227.303285259288
+final_energy_kj_mol: -2857307.378401089460
+delta_energy_kj_mol: -80.075115830172
+initial_energy_hartree: -1088.260405875075
+final_energy_hartree: -1088.290904875961
+delta_energy_hartree: -0.030499000886
+elapsed_seconds: 594.0
+elapsed_seconds_per_step: 20.5

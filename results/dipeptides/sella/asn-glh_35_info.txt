@@ -1,0 +1,23 @@
+molecule: asn-glh_35
+input_xyz: inputs/dipeptides/asn-glh_35.xyz
+final_xyz: results/dipeptides/sella/asn-glh_35_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -2991884.199555217754
+final_energy_kj_mol: -2991978.582545080688
+delta_energy_kj_mol: -94.382989862934
+initial_energy_hartree: -1139.548509002232
+final_energy_hartree: -1139.584457584530
+delta_energy_hartree: -0.035948582298
+elapsed_seconds: 409.1
+elapsed_seconds_per_step: 18.6

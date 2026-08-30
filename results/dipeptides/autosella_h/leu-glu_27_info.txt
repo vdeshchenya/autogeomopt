@@ -1,0 +1,23 @@
+molecule: leu-glu_27
+input_xyz: inputs/dipeptides/leu-glu_27.xyz
+final_xyz: results/dipeptides/autosella_h/leu-glu_27_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -2857188.798842213582
+final_energy_kj_mol: -2857282.198739023414
+delta_energy_kj_mol: -93.399896809831
+initial_energy_hartree: -1088.245740307247
+final_energy_hartree: -1088.281314449176
+delta_energy_hartree: -0.035574141929
+elapsed_seconds: 535.7
+elapsed_seconds_per_step: 21.4

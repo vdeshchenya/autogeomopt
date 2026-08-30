@@ -1,0 +1,23 @@
+molecule: leu-asn_46_mm
+input_xyz: inputs/dipeptides_mm/leu-asn_46_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/leu-asn_46_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -2703245.144254388753
+final_energy_kj_mol: -2703285.340862850659
+delta_energy_kj_mol: -40.196608461905
+initial_energy_hartree: -1029.611698895487
+final_energy_hartree: -1029.627008975084
+delta_energy_hartree: -0.015310079597
+elapsed_seconds: 425.5
+elapsed_seconds_per_step: 19.3

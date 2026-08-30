@@ -1,0 +1,23 @@
+molecule: ash-hid_22_mm
+input_xyz: inputs/dipeptides_mm/ash-hid_22_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ash-hid_22_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -3036595.657924024388
+final_energy_kj_mol: -3036635.191913185641
+delta_energy_kj_mol: -39.533989161253
+initial_energy_hartree: -1156.578204111108
+final_energy_hartree: -1156.593261812342
+delta_energy_hartree: -0.015057701234
+elapsed_seconds: 765.3
+elapsed_seconds_per_step: 21.3

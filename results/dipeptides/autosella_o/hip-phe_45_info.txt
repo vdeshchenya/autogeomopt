@@ -1,0 +1,23 @@
+molecule: hip-phe_45
+input_xyz: inputs/dipeptides/hip-phe_45.xyz
+final_xyz: results/dipeptides/autosella_o/hip-phe_45_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3148752.908944762312
+final_energy_kj_mol: -3149108.916784082074
+delta_energy_kj_mol: -356.007839319762
+initial_energy_hartree: -1199.296644949651
+final_energy_hartree: -1199.432241174448
+delta_energy_hartree: -0.135596224797
+elapsed_seconds: 706.7
+elapsed_seconds_per_step: 23.6

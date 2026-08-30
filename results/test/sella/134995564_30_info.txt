@@ -1,0 +1,23 @@
+molecule: 134995564_30
+input_xyz: inputs/test/134995564_30.xyz
+final_xyz: results/test/sella/134995564_30_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 15
+converged: True
+status: ok
+initial_energy_kj_mol: -3284448.358702600002
+final_energy_kj_mol: -3284525.869181013200
+delta_energy_kj_mol: -77.510478413198
+initial_energy_hartree: -1250.980312209540
+final_energy_hartree: -1251.009834391622
+delta_energy_hartree: -0.029522182082
+elapsed_seconds: 280.3
+elapsed_seconds_per_step: 18.7

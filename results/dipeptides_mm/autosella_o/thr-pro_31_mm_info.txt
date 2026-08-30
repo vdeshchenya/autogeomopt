@@ -1,0 +1,23 @@
+molecule: thr-pro_31_mm
+input_xyz: inputs/dipeptides_mm/thr-pro_31_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/thr-pro_31_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -2454699.001902160700
+final_energy_kj_mol: -2454736.281398038380
+delta_energy_kj_mol: -37.279495877679
+initial_energy_hartree: -934.945472850427
+final_energy_hartree: -934.959671860519
+delta_energy_hartree: -0.014199010092
+elapsed_seconds: 476.0
+elapsed_seconds_per_step: 18.3

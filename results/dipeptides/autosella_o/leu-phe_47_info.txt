@@ -1,0 +1,23 @@
+molecule: leu-phe_47
+input_xyz: inputs/dipeptides/leu-phe_47.xyz
+final_xyz: results/dipeptides/autosella_o/leu-phe_47_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -2866581.333823216148
+final_energy_kj_mol: -2866875.796565467492
+delta_energy_kj_mol: -294.462742251344
+initial_energy_hartree: -1091.823167947977
+final_energy_hartree: -1091.935322883298
+delta_energy_hartree: -0.112154935321
+elapsed_seconds: 718.3
+elapsed_seconds_per_step: 22.4

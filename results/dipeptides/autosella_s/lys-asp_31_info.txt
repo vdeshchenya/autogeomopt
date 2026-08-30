@@ -1,0 +1,23 @@
+molecule: lys-asp_31
+input_xyz: inputs/dipeptides/lys-asp_31.xyz
+final_xyz: results/dipeptides/autosella_s/lys-asp_31_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 42
+converged: True
+status: ok
+initial_energy_kj_mol: -2900664.248961282428
+final_energy_kj_mol: -2900786.778289790265
+delta_energy_kj_mol: -122.529328507837
+initial_energy_hartree: -1104.804664736458
+final_energy_hartree: -1104.851333692974
+delta_energy_hartree: -0.046668956516
+elapsed_seconds: 875.5
+elapsed_seconds_per_step: 20.8

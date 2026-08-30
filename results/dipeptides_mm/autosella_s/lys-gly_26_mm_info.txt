@@ -1,0 +1,23 @@
+molecule: lys-gly_26_mm
+input_xyz: inputs/dipeptides_mm/lys-gly_26_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/lys-gly_26_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2303495.021558787674
+final_energy_kj_mol: -2303531.697451688815
+delta_energy_kj_mol: -36.675892901141
+initial_energy_hartree: -877.354918249046
+final_energy_hartree: -877.368887358906
+delta_energy_hartree: -0.013969109860
+elapsed_seconds: 438.8
+elapsed_seconds_per_step: 14.6

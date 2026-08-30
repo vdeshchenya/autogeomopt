@@ -1,0 +1,23 @@
+molecule: cys-lyn_3
+input_xyz: inputs/dipeptides/cys-lyn_3.xyz
+final_xyz: results/dipeptides/autosella_o/cys-lyn_3_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -3450787.339975023642
+final_energy_kj_mol: -3451078.234593484551
+delta_energy_kj_mol: -290.894618460909
+initial_energy_hartree: -1314.335484219914
+final_energy_hartree: -1314.446280128657
+delta_energy_hartree: -0.110795908743
+elapsed_seconds: 700.9
+elapsed_seconds_per_step: 21.2

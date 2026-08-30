@@ -1,0 +1,23 @@
+molecule: gly-ser_2_mm
+input_xyz: inputs/dipeptides_mm/gly-ser_2_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/gly-ser_2_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2045110.534848804120
+final_energy_kj_mol: -2045134.596181977307
+delta_energy_kj_mol: -24.061333173187
+initial_energy_hartree: -778.941464739234
+final_energy_hartree: -778.950629217039
+delta_energy_hartree: -0.009164477805
+elapsed_seconds: 308.9
+elapsed_seconds_per_step: 13.4

@@ -1,0 +1,23 @@
+molecule: ser-phe_13
+input_xyz: inputs/dipeptides/ser-phe_13.xyz
+final_xyz: results/dipeptides/autosella_h/ser-phe_13_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -2754499.164685020689
+final_energy_kj_mol: -2754815.751353446860
+delta_energy_kj_mol: -316.586668426171
+initial_energy_hartree: -1049.133324288201
+final_energy_hartree: -1049.253905781973
+delta_energy_hartree: -0.120581493772
+elapsed_seconds: 446.4
+elapsed_seconds_per_step: 21.3

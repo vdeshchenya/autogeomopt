@@ -1,0 +1,23 @@
+molecule: hid-lys_13
+input_xyz: inputs/dipeptides/hid-lys_13.xyz
+final_xyz: results/dipeptides/autosella_h/hid-lys_13_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -2997059.919381718151
+final_energy_kj_mol: -2997441.106145357247
+delta_energy_kj_mol: -381.186763639096
+initial_energy_hartree: -1141.519836573058
+final_energy_hartree: -1141.665022943647
+delta_energy_hartree: -0.145186370589
+elapsed_seconds: 818.3
+elapsed_seconds_per_step: 23.4

@@ -1,0 +1,23 @@
+molecule: hip-cyx_5
+input_xyz: inputs/dipeptides/hip-cyx_5.xyz
+final_xyz: results/dipeptides/autosella_s/hip-cyx_5_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3586509.431236370467
+final_energy_kj_mol: -3586947.487916999497
+delta_energy_kj_mol: -438.056680629030
+initial_energy_hartree: -1366.029298692588
+final_energy_hartree: -1366.196145670604
+delta_energy_hartree: -0.166846978016
+elapsed_seconds: 615.5
+elapsed_seconds_per_step: 19.2

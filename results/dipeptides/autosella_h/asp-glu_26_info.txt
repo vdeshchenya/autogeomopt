@@ -1,0 +1,23 @@
+molecule: asp-glu_26
+input_xyz: inputs/dipeptides/asp-glu_26.xyz
+final_xyz: results/dipeptides/autosella_h/asp-glu_26_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -2
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3041064.866155997850
+final_energy_kj_mol: -3041199.441210423596
+delta_energy_kj_mol: -134.575054425746
+initial_energy_hartree: -1158.280435627262
+final_energy_hartree: -1158.331692558477
+delta_energy_hartree: -0.051256931215
+elapsed_seconds: 518.6
+elapsed_seconds_per_step: 17.3

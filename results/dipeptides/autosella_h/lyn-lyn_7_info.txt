@@ -1,0 +1,23 @@
+molecule: lyn-lyn_7
+input_xyz: inputs/dipeptides/lyn-lyn_7.xyz
+final_xyz: results/dipeptides/autosella_h/lyn-lyn_7_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -2860091.102514806204
+final_energy_kj_mol: -2860528.965583289042
+delta_energy_kj_mol: -437.863068482839
+initial_energy_hartree: -1089.351169395467
+final_energy_hartree: -1089.517942630511
+delta_energy_hartree: -0.166773235044
+elapsed_seconds: 816.1
+elapsed_seconds_per_step: 25.5

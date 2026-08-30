@@ -1,0 +1,23 @@
+molecule: gly-hip_24_mm
+input_xyz: inputs/dipeptides_mm/gly-hip_24_mm.xyz
+final_xyz: results/dipeptides_mm/sella/gly-hip_24_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -2439375.508553768974
+final_energy_kj_mol: -2439408.567429827526
+delta_energy_kj_mol: -33.058876058552
+initial_energy_hartree: -929.109062470486
+final_energy_hartree: -929.121653931388
+delta_energy_hartree: -0.012591460902
+elapsed_seconds: 614.6
+elapsed_seconds_per_step: 17.1

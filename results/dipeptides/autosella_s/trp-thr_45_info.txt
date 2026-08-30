@@ -1,0 +1,23 @@
+molecule: trp-thr_45
+input_xyz: inputs/dipeptides/trp-thr_45.xyz
+final_xyz: results/dipeptides/autosella_s/trp-thr_45_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -3203067.485763052944
+final_energy_kj_mol: -3203413.159573144279
+delta_energy_kj_mol: -345.673810091335
+initial_energy_hartree: -1219.983974706455
+final_energy_hartree: -1220.115634907391
+delta_energy_hartree: -0.131660200936
+elapsed_seconds: 812.0
+elapsed_seconds_per_step: 28.0

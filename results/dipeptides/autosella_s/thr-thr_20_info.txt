@@ -1,0 +1,23 @@
+molecule: thr-thr_20
+input_xyz: inputs/dipeptides/thr-thr_20.xyz
+final_xyz: results/dipeptides/autosella_s/thr-thr_20_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -2552125.606096435804
+final_energy_kj_mol: -2552217.192121723667
+delta_energy_kj_mol: -91.586025287863
+initial_energy_hartree: -972.053306623954
+final_energy_hartree: -972.088189898707
+delta_energy_hartree: -0.034883274753
+elapsed_seconds: 479.1
+elapsed_seconds_per_step: 19.2

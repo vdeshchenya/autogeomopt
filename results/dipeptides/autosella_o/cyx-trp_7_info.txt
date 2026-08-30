@@ -1,0 +1,23 @@
+molecule: cyx-trp_7
+input_xyz: inputs/dipeptides/cyx-trp_7.xyz
+final_xyz: results/dipeptides/autosella_o/cyx-trp_7_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3946362.491496660281
+final_energy_kj_mol: -3946703.904580354225
+delta_energy_kj_mol: -341.413083693944
+initial_energy_hartree: -1503.090090798267
+final_energy_hartree: -1503.220128174224
+delta_energy_hartree: -0.130037375957
+elapsed_seconds: 757.7
+elapsed_seconds_per_step: 23.7

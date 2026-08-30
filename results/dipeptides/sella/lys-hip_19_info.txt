@@ -1,0 +1,23 @@
+molecule: lys-hip_19
+input_xyz: inputs/dipeptides/lys-hip_19.xyz
+final_xyz: results/dipeptides/sella/lys-hip_19_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 2
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -2998172.799880511127
+final_energy_kj_mol: -2998270.279100942891
+delta_energy_kj_mol: -97.479220431764
+initial_energy_hartree: -1141.943710369138
+final_energy_hartree: -1141.980838243378
+delta_energy_hartree: -0.037127874240
+elapsed_seconds: 952.0
+elapsed_seconds_per_step: 24.4

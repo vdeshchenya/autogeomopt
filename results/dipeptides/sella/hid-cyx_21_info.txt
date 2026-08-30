@@ -1,0 +1,23 @@
+molecule: hid-cyx_21
+input_xyz: inputs/dipeptides/hid-cyx_21.xyz
+final_xyz: results/dipeptides/sella/hid-cyx_21_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -3585478.239836914465
+final_energy_kj_mol: -3585565.809683057014
+delta_energy_kj_mol: -87.569846142549
+initial_energy_hartree: -1365.636538631246
+final_energy_hartree: -1365.669892224149
+delta_energy_hartree: -0.033353592903
+elapsed_seconds: 736.3
+elapsed_seconds_per_step: 18.9

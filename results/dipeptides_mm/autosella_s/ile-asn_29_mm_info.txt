@@ -1,0 +1,23 @@
+molecule: ile-asn_29_mm
+input_xyz: inputs/dipeptides_mm/ile-asn_29_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ile-asn_29_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 38
+converged: True
+status: ok
+initial_energy_kj_mol: -2703259.826213350985
+final_energy_kj_mol: -2703305.151034279261
+delta_energy_kj_mol: -45.324820928276
+initial_energy_hartree: -1029.617290958324
+final_energy_hartree: -1029.634554270894
+delta_energy_hartree: -0.017263312570
+elapsed_seconds: 860.4
+elapsed_seconds_per_step: 22.6

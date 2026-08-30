@@ -1,0 +1,23 @@
+molecule: lys-glh_13
+input_xyz: inputs/dipeptides/lys-glh_13.xyz
+final_xyz: results/dipeptides/autosella_o/lys-glh_13_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3004674.721840390470
+final_energy_kj_mol: -3005005.779058331624
+delta_energy_kj_mol: -331.057217941154
+initial_energy_hartree: -1144.420161655632
+final_energy_hartree: -1144.546254690635
+delta_energy_hartree: -0.126093035003
+elapsed_seconds: 689.5
+elapsed_seconds_per_step: 23.0

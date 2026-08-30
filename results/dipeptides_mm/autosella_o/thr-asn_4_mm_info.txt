@@ -1,0 +1,23 @@
+molecule: thr-asn_4_mm
+input_xyz: inputs/dipeptides_mm/thr-asn_4_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/thr-asn_4_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -2694363.635909706354
+final_energy_kj_mol: -2694404.573078293353
+delta_energy_kj_mol: -40.937168586999
+initial_energy_hartree: -1026.228911021084
+final_energy_hartree: -1026.244503165136
+delta_energy_hartree: -0.015592144052
+elapsed_seconds: 369.8
+elapsed_seconds_per_step: 17.6

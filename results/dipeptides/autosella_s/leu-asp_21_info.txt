@@ -1,0 +1,23 @@
+molecule: leu-asp_21
+input_xyz: inputs/dipeptides/leu-asp_21.xyz
+final_xyz: results/dipeptides/autosella_s/leu-asp_21_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -2754007.839670112822
+final_energy_kj_mol: -2754100.071817056742
+delta_energy_kj_mol: -92.232146943919
+initial_energy_hartree: -1048.946188473166
+final_energy_hartree: -1048.981317842661
+delta_energy_hartree: -0.035129369495
+elapsed_seconds: 510.7
+elapsed_seconds_per_step: 18.9

@@ -1,0 +1,23 @@
+molecule: leu-cyx_37
+input_xyz: inputs/dipeptides/leu-cyx_37.xyz
+final_xyz: results/dipeptides/autosella_s/leu-cyx_37_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -3304331.862940115854
+final_energy_kj_mol: -3304408.679327121936
+delta_energy_kj_mol: -76.816387006082
+initial_energy_hartree: -1258.553539011222
+final_energy_hartree: -1258.582796827849
+delta_energy_hartree: -0.029257816627
+elapsed_seconds: 421.6
+elapsed_seconds_per_step: 17.6

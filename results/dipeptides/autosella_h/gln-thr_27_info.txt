@@ -1,0 +1,23 @@
+molecule: gln-thr_27
+input_xyz: inputs/dipeptides/gln-thr_27.xyz
+final_xyz: results/dipeptides/autosella_h/gln-thr_27_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -2797499.513359639794
+final_energy_kj_mol: -2797599.669891494326
+delta_energy_kj_mol: -100.156531854533
+initial_energy_hartree: -1065.511292134023
+final_energy_hartree: -1065.549439742329
+delta_energy_hartree: -0.038147608306
+elapsed_seconds: 484.7
+elapsed_seconds_per_step: 19.4

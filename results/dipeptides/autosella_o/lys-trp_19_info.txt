@@ -1,0 +1,23 @@
+molecule: lys-trp_19
+input_xyz: inputs/dipeptides/lys-trp_19.xyz
+final_xyz: results/dipeptides/autosella_o/lys-trp_19_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3358536.031208971515
+final_energy_kj_mol: -3358657.262577876449
+delta_energy_kj_mol: -121.231368904933
+initial_energy_hartree: -1279.198816372446
+final_energy_hartree: -1279.244990962258
+delta_energy_hartree: -0.046174589812
+elapsed_seconds: 870.6
+elapsed_seconds_per_step: 29.0

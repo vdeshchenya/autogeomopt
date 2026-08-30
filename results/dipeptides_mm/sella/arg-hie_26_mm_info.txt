@@ -1,0 +1,23 @@
+molecule: arg-hie_26_mm
+input_xyz: inputs/dipeptides_mm/arg-hie_26_mm.xyz
+final_xyz: results/dipeptides_mm/sella/arg-hie_26_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3284944.338111315854
+final_energy_kj_mol: -3285006.545881481841
+delta_energy_kj_mol: -62.207770165987
+initial_energy_hartree: -1251.169220789552
+final_energy_hartree: -1251.192914477881
+delta_energy_hartree: -0.023693688329
+elapsed_seconds: 770.9
+elapsed_seconds_per_step: 24.1

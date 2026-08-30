@@ -1,0 +1,23 @@
+molecule: arg-ash_7
+input_xyz: inputs/dipeptides/arg-ash_7.xyz
+final_xyz: results/dipeptides/autosella_s/arg-ash_7_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 43
+converged: True
+status: ok
+initial_energy_kj_mol: -3188984.712473069318
+final_energy_kj_mol: -3189353.750311688054
+delta_energy_kj_mol: -369.037838618737
+initial_energy_hartree: -1214.620129639322
+final_energy_hartree: -1214.760688728750
+delta_energy_hartree: -0.140559089428
+elapsed_seconds: 1141.9
+elapsed_seconds_per_step: 26.6

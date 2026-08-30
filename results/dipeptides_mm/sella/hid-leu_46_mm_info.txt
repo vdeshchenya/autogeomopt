@@ -1,0 +1,23 @@
+molecule: hid-leu_46_mm
+input_xyz: inputs/dipeptides_mm/hid-leu_46_mm.xyz
+final_xyz: results/dipeptides_mm/sella/hid-leu_46_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -2851063.139204682782
+final_energy_kj_mol: -2851117.980605027638
+delta_energy_kj_mol: -54.841400344856
+initial_energy_hartree: -1085.912599770711
+final_energy_hartree: -1085.933487756952
+delta_energy_hartree: -0.020887986241
+elapsed_seconds: 749.5
+elapsed_seconds_per_step: 21.4

@@ -1,0 +1,23 @@
+molecule: ash-tyr_48
+input_xyz: inputs/dipeptides/ash-tyr_48.xyz
+final_xyz: results/dipeptides/sella/ash-tyr_48_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 44
+converged: True
+status: ok
+initial_energy_kj_mol: -3249608.128745952155
+final_energy_kj_mol: -3249915.179258348886
+delta_energy_kj_mol: -307.050512396730
+initial_energy_hartree: -1237.710369440266
+final_energy_hartree: -1237.827318804029
+delta_energy_hartree: -0.116949363763
+elapsed_seconds: 947.0
+elapsed_seconds_per_step: 21.5

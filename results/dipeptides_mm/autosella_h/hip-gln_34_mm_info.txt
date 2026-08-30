@@ -1,0 +1,23 @@
+molecule: hip-gln_34_mm
+input_xyz: inputs/dipeptides_mm/hip-gln_34_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/hip-gln_34_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -3088661.398687363602
+final_energy_kj_mol: -3088710.778717769310
+delta_energy_kj_mol: -49.380030405708
+initial_energy_hartree: -1176.408997450563
+final_energy_hartree: -1176.427805310851
+delta_energy_hartree: -0.018807860288
+elapsed_seconds: 598.7
+elapsed_seconds_per_step: 22.2

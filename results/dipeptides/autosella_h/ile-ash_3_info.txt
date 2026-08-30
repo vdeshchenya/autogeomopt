@@ -1,0 +1,23 @@
+molecule: ile-ash_3
+input_xyz: inputs/dipeptides/ile-ash_3.xyz
+final_xyz: results/dipeptides/autosella_h/ile-ash_3_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -2755216.018257404678
+final_energy_kj_mol: -2755486.353803377599
+delta_energy_kj_mol: -270.335545972921
+initial_energy_hartree: -1049.406359394207
+final_energy_hartree: -1049.509324765791
+delta_energy_hartree: -0.102965371584
+elapsed_seconds: 631.8
+elapsed_seconds_per_step: 18.6

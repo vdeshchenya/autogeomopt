@@ -1,0 +1,23 @@
+molecule: 163354050_46
+input_xyz: inputs/test/163354050_46.xyz
+final_xyz: results/test/autosella_o/163354050_46_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -1923210.740328590153
+final_energy_kj_mol: -1923455.792775550624
+delta_energy_kj_mol: -245.052446960472
+initial_energy_hartree: -732.512285055796
+final_energy_hartree: -732.605620603543
+delta_energy_hartree: -0.093335547747
+elapsed_seconds: 289.9
+elapsed_seconds_per_step: 13.8

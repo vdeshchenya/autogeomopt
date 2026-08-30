@@ -1,0 +1,23 @@
+molecule: met-hip_16
+input_xyz: inputs/dipeptides/met-hip_16.xyz
+final_xyz: results/dipeptides/autosella_s/met-hip_16_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -3794060.983058329206
+final_energy_kj_mol: -3794364.482588006649
+delta_energy_kj_mol: -303.499529677443
+initial_energy_hartree: -1445.081509822609
+final_energy_hartree: -1445.197106688483
+delta_energy_hartree: -0.115596865874
+elapsed_seconds: 826.5
+elapsed_seconds_per_step: 23.6

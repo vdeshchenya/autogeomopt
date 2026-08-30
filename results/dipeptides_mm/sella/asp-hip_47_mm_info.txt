@@ -1,0 +1,23 @@
+molecule: asp-hip_47_mm
+input_xyz: inputs/dipeptides_mm/asp-hip_47_mm.xyz
+final_xyz: results/dipeptides_mm/sella/asp-hip_47_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 53
+converged: True
+status: ok
+initial_energy_kj_mol: -3036518.865385578480
+final_energy_kj_mol: -3036627.352757407352
+delta_energy_kj_mol: -108.487371828873
+initial_energy_hartree: -1156.548955377918
+final_energy_hartree: -1156.590276035593
+delta_energy_hartree: -0.041320657675
+elapsed_seconds: 1138.8
+elapsed_seconds_per_step: 21.5

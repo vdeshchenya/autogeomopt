@@ -1,0 +1,23 @@
+molecule: trp-lyn_36
+input_xyz: inputs/dipeptides/trp-lyn_36.xyz
+final_xyz: results/dipeptides/sella/trp-lyn_36_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 37
+converged: True
+status: ok
+initial_energy_kj_mol: -3357485.517539222259
+final_energy_kj_mol: -3357582.347768736072
+delta_energy_kj_mol: -96.830229513813
+initial_energy_hartree: -1278.798696847022
+final_energy_hartree: -1278.835577533676
+delta_energy_hartree: -0.036880686654
+elapsed_seconds: 1002.1
+elapsed_seconds_per_step: 27.1

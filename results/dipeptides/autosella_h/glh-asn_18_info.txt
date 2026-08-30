@@ -1,0 +1,23 @@
+molecule: glh-asn_18
+input_xyz: inputs/dipeptides/glh-asn_18.xyz
+final_xyz: results/dipeptides/autosella_h/glh-asn_18_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -2991927.299700228963
+final_energy_kj_mol: -2992013.444137842860
+delta_energy_kj_mol: -86.144437613897
+initial_energy_hartree: -1139.564924980495
+final_energy_hartree: -1139.597735663962
+delta_energy_hartree: -0.032810683467
+elapsed_seconds: 405.2
+elapsed_seconds_per_step: 19.3

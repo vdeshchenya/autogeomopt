@@ -1,0 +1,23 @@
+molecule: tyr-lyn_8_mm
+input_xyz: inputs/dipeptides_mm/tyr-lyn_8_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/tyr-lyn_8_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 24
+converged: True
+status: ok
+initial_energy_kj_mol: -3209643.039741313085
+final_energy_kj_mol: -3209688.292947601527
+delta_energy_kj_mol: -45.253206288442
+initial_energy_hartree: -1222.488470947621
+final_energy_hartree: -1222.505706983615
+delta_energy_hartree: -0.017236035994
+elapsed_seconds: 645.8
+elapsed_seconds_per_step: 26.9

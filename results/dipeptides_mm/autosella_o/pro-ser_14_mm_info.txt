@@ -1,0 +1,23 @@
+molecule: pro-ser_14_mm
+input_xyz: inputs/dipeptides_mm/pro-ser_14_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/pro-ser_14_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 18
+converged: True
+status: ok
+initial_energy_kj_mol: -2351482.656638711691
+final_energy_kj_mol: -2351510.345662129112
+delta_energy_kj_mol: -27.689023417421
+initial_energy_hartree: -895.632443165953
+final_energy_hartree: -895.642989358000
+delta_energy_hartree: -0.010546192047
+elapsed_seconds: 332.7
+elapsed_seconds_per_step: 18.5

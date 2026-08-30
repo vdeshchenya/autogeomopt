@@ -1,0 +1,23 @@
+molecule: gln-met_20
+input_xyz: inputs/dipeptides/gln-met_20.xyz
+final_xyz: results/dipeptides/sella/gln-met_20_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -3748608.893446677830
+final_energy_kj_mol: -3748706.420515188947
+delta_energy_kj_mol: -97.527068511117
+initial_energy_hartree: -1427.769723171343
+final_energy_hartree: -1427.806869269954
+delta_energy_hartree: -0.037146098611
+elapsed_seconds: 734.4
+elapsed_seconds_per_step: 18.8

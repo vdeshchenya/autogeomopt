@@ -1,0 +1,23 @@
+molecule: thr-cys_49
+input_xyz: inputs/dipeptides/thr-cys_49.xyz
+final_xyz: results/dipeptides/autosella_s/thr-cys_49_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 31
+converged: True
+status: ok
+initial_energy_kj_mol: -3296619.738114553038
+final_energy_kj_mol: -3296929.631320491433
+delta_energy_kj_mol: -309.893205938395
+initial_energy_hartree: -1255.616145796767
+final_energy_hartree: -1255.734177885318
+delta_energy_hartree: -0.118032088551
+elapsed_seconds: 529.3
+elapsed_seconds_per_step: 17.1

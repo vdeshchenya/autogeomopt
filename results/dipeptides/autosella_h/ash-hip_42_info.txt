@@ -1,0 +1,23 @@
+molecule: ash-hip_42
+input_xyz: inputs/dipeptides/ash-hip_42.xyz
+final_xyz: results/dipeptides/autosella_h/ash-hip_42_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3037583.035340778530
+final_energy_kj_mol: -3037686.323287748266
+delta_energy_kj_mol: -103.287946969736
+initial_energy_hartree: -1156.954276307770
+final_energy_hartree: -1156.993616609104
+delta_energy_hartree: -0.039340301334
+elapsed_seconds: 729.9
+elapsed_seconds_per_step: 24.3

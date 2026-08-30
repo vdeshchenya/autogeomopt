@@ -1,0 +1,23 @@
+molecule: val-val_8
+input_xyz: inputs/dipeptides/val-val_8.xyz
+final_xyz: results/dipeptides/autosella_o/val-val_8_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 48
+converged: True
+status: ok
+initial_energy_kj_mol: -2363240.711041788571
+final_energy_kj_mol: -2363587.049394010101
+delta_energy_kj_mol: -346.338352221530
+initial_energy_hartree: -900.110849571450
+final_energy_hartree: -900.242762883116
+delta_energy_hartree: -0.131913311666
+elapsed_seconds: 984.9
+elapsed_seconds_per_step: 20.5

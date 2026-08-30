@@ -1,0 +1,23 @@
+molecule: trp-gln_9
+input_xyz: inputs/dipeptides/trp-gln_9.xyz
+final_xyz: results/dipeptides/autosella_h/trp-gln_9_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 28
+converged: True
+status: ok
+initial_energy_kj_mol: -3448451.229765177704
+final_energy_kj_mol: -3448831.722972990479
+delta_energy_kj_mol: -380.493207812775
+initial_energy_hartree: -1313.445706832510
+final_energy_hartree: -1313.590629041636
+delta_energy_hartree: -0.144922209126
+elapsed_seconds: 879.7
+elapsed_seconds_per_step: 31.4

@@ -1,0 +1,23 @@
+molecule: cyx-ile_39_mm
+input_xyz: inputs/dipeptides_mm/cyx-ile_39_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/cyx-ile_39_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 20
+converged: True
+status: ok
+initial_energy_kj_mol: -3304309.320717536844
+final_energy_kj_mol: -3304347.381087933667
+delta_energy_kj_mol: -38.060370396823
+initial_energy_hartree: -1258.544953132085
+final_energy_hartree: -1258.559449561574
+delta_energy_hartree: -0.014496429489
+elapsed_seconds: 341.1
+elapsed_seconds_per_step: 17.1

@@ -1,0 +1,23 @@
+molecule: gly-ala_42
+input_xyz: inputs/dipeptides/gly-ala_42.xyz
+final_xyz: results/dipeptides/autosella_s/gly-ala_42_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -1847602.450657389825
+final_energy_kj_mol: -1847655.315515987342
+delta_energy_kj_mol: -52.864858597517
+initial_energy_hartree: -703.714608402457
+final_energy_hartree: -703.734743563705
+delta_energy_hartree: -0.020135161248
+elapsed_seconds: 397.5
+elapsed_seconds_per_step: 11.7

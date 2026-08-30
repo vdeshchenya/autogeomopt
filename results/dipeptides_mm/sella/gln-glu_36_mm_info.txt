@@ -1,0 +1,23 @@
+molecule: gln-glu_36_mm
+input_xyz: inputs/dipeptides_mm/gln-glu_36_mm.xyz
+final_xyz: results/dipeptides_mm/sella/gln-glu_36_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -3093772.412287163548
+final_energy_kj_mol: -3093820.935021552723
+delta_energy_kj_mol: -48.522734389175
+initial_energy_hartree: -1178.355679721223
+final_energy_hartree: -1178.374161054703
+delta_energy_hartree: -0.018481333480
+elapsed_seconds: 905.6
+elapsed_seconds_per_step: 22.1

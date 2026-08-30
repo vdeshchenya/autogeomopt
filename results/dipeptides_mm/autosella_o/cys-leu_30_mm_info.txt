@@ -1,0 +1,23 @@
+molecule: cys-leu_30_mm
+input_xyz: inputs/dipeptides_mm/cys-leu_30_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/cys-leu_30_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -3305753.307958797552
+final_energy_kj_mol: -3305787.153785430826
+delta_energy_kj_mol: -33.845826633275
+initial_energy_hartree: -1259.094938826064
+final_energy_hartree: -1259.107830020610
+delta_energy_hartree: -0.012891194546
+elapsed_seconds: 703.2
+elapsed_seconds_per_step: 19.5

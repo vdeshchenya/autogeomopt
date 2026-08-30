@@ -1,0 +1,23 @@
+molecule: glh-gly_45_mm
+input_xyz: inputs/dipeptides_mm/glh-gly_45_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/glh-gly_45_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 20
+converged: True
+status: ok
+initial_energy_kj_mol: -2445838.246684845537
+final_energy_kj_mol: -2445866.674394303467
+delta_energy_kj_mol: -28.427709457930
+initial_energy_hartree: -931.570589424783
+final_energy_hartree: -931.581416967484
+delta_energy_hartree: -0.010827542701
+elapsed_seconds: 339.5
+elapsed_seconds_per_step: 17.0

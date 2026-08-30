@@ -1,0 +1,23 @@
+molecule: leu-lys_1_mm
+input_xyz: inputs/dipeptides_mm/leu-lys_1_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/leu-lys_1_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -2716289.197051370051
+final_energy_kj_mol: -2716320.739276022185
+delta_energy_kj_mol: -31.542224652134
+initial_energy_hartree: -1034.579916220996
+final_energy_hartree: -1034.591930019885
+delta_energy_hartree: -0.012013798889
+elapsed_seconds: 625.3
+elapsed_seconds_per_step: 23.2

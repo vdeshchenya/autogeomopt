@@ -1,0 +1,23 @@
+molecule: ash-lyn_41_mm
+input_xyz: inputs/dipeptides_mm/ash-lyn_41_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ash-lyn_41_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -2900781.978844646364
+final_energy_kj_mol: -2900818.387051292229
+delta_energy_kj_mol: -36.408206645865
+initial_energy_hartree: -1104.849505680861
+final_energy_hartree: -1104.863372834411
+delta_energy_hartree: -0.013867153550
+elapsed_seconds: 615.8
+elapsed_seconds_per_step: 21.2

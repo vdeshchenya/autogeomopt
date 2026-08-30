@@ -1,0 +1,23 @@
+molecule: hid-hid_41_mm
+input_xyz: inputs/dipeptides_mm/hid-hid_41_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_h/hid-hid_41_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3132190.788202550262
+final_energy_kj_mol: -3132236.865964008495
+delta_energy_kj_mol: -46.077761458233
+initial_energy_hartree: -1192.988466310749
+final_energy_hartree: -1193.006016403221
+delta_energy_hartree: -0.017550092472
+elapsed_seconds: 638.1
+elapsed_seconds_per_step: 24.5

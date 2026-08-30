@@ -1,0 +1,23 @@
+molecule: asp-lys_35_mm
+input_xyz: inputs/dipeptides_mm/asp-lys_35_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/asp-lys_35_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2900675.519841460977
+final_energy_kj_mol: -2900715.561085172929
+delta_energy_kj_mol: -40.041243711952
+initial_energy_hartree: -1104.808957588001
+final_energy_hartree: -1104.824208492290
+delta_energy_hartree: -0.015250904289
+elapsed_seconds: 1076.3
+elapsed_seconds_per_step: 35.9

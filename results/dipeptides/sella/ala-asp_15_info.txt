@@ -1,0 +1,23 @@
+molecule: ala-asp_15
+input_xyz: inputs/dipeptides/ala-asp_15.xyz
+final_xyz: results/dipeptides/sella/ala-asp_15_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 35
+converged: True
+status: ok
+initial_energy_kj_mol: -2444326.076732666697
+final_energy_kj_mol: -2444547.683014304377
+delta_energy_kj_mol: -221.606281637680
+initial_energy_hartree: -930.994634307730
+final_energy_hartree: -931.079039682732
+delta_energy_hartree: -0.084405375002
+elapsed_seconds: 490.9
+elapsed_seconds_per_step: 14.0

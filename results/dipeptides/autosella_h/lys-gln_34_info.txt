@@ -1,0 +1,23 @@
+molecule: lys-gln_34
+input_xyz: inputs/dipeptides/lys-gln_34.xyz
+final_xyz: results/dipeptides/autosella_h/lys-gln_34_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -2952538.781636681408
+final_energy_kj_mol: -2952862.961501753423
+delta_energy_kj_mol: -324.179865072016
+initial_energy_hartree: -1124.562630761422
+final_energy_hartree: -1124.686104351057
+delta_energy_hartree: -0.123473589635
+elapsed_seconds: 587.3
+elapsed_seconds_per_step: 22.6

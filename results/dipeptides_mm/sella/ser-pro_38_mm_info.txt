@@ -1,0 +1,23 @@
+molecule: ser-pro_38_mm
+input_xyz: inputs/dipeptides_mm/ser-pro_38_mm.xyz
+final_xyz: results/dipeptides_mm/sella/ser-pro_38_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -2351477.841722499114
+final_energy_kj_mol: -2351510.908052324783
+delta_energy_kj_mol: -33.066329825670
+initial_energy_hartree: -895.630609261221
+final_energy_hartree: -895.643203561113
+delta_energy_hartree: -0.012594299892
+elapsed_seconds: 645.7
+elapsed_seconds_per_step: 20.2

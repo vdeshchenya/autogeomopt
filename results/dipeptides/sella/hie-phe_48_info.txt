@@ -1,0 +1,23 @@
+molecule: hie-phe_48
+input_xyz: inputs/dipeptides/hie-phe_48.xyz
+final_xyz: results/dipeptides/sella/hie-phe_48_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 37
+converged: True
+status: ok
+initial_energy_kj_mol: -3147697.194508722983
+final_energy_kj_mol: -3148031.796865102835
+delta_energy_kj_mol: -334.602356379852
+initial_energy_hartree: -1198.894544556962
+final_energy_hartree: -1199.021987863885
+delta_energy_hartree: -0.127443306923
+elapsed_seconds: 850.6
+elapsed_seconds_per_step: 23.0

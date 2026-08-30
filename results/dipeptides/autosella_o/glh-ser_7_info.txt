@@ -1,0 +1,23 @@
+molecule: glh-ser_7
+input_xyz: inputs/dipeptides/glh-ser_7.xyz
+final_xyz: results/dipeptides/autosella_o/glh-ser_7_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -2746320.947854356375
+final_energy_kj_mol: -2746575.806700181682
+delta_energy_kj_mol: -254.858845825307
+initial_energy_hartree: -1046.018406004577
+final_energy_hartree: -1046.115476612393
+delta_energy_hartree: -0.097070607816
+elapsed_seconds: 523.8
+elapsed_seconds_per_step: 20.1

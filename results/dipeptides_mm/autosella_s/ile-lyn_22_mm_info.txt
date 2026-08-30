@@ -1,0 +1,23 @@
+molecule: ile-lyn_22_mm
+input_xyz: inputs/dipeptides_mm/ile-lyn_22_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ile-lyn_22_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2715197.406467454042
+final_energy_kj_mol: -2715242.910176614299
+delta_energy_kj_mol: -45.503709160257
+initial_energy_hartree: -1034.164075149263
+final_energy_hartree: -1034.181406596762
+delta_energy_hartree: -0.017331447499
+elapsed_seconds: 731.5
+elapsed_seconds_per_step: 24.4

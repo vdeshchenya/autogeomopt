@@ -1,0 +1,23 @@
+molecule: ser-cyx_48_mm
+input_xyz: inputs/dipeptides_mm/ser-cyx_48_mm.xyz
+final_xyz: results/dipeptides_mm/sella/ser-cyx_48_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3192280.434182866942
+final_energy_kj_mol: -3192320.226298718248
+delta_energy_kj_mol: -39.792115851305
+initial_energy_hartree: -1215.875403744197
+final_energy_hartree: -1215.890559760695
+delta_energy_hartree: -0.015156016498
+elapsed_seconds: 499.0
+elapsed_seconds_per_step: 15.6

@@ -1,0 +1,23 @@
+molecule: gly-glh_10
+input_xyz: inputs/dipeptides/gly-glh_10.xyz
+final_xyz: results/dipeptides/autosella_o/gly-glh_10_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -2445748.912206912879
+final_energy_kj_mol: -2445901.606283111498
+delta_energy_kj_mol: -152.694076198619
+initial_energy_hartree: -931.536563719127
+final_energy_hartree: -931.594721821266
+delta_energy_hartree: -0.058158102139
+elapsed_seconds: 390.7
+elapsed_seconds_per_step: 17.8

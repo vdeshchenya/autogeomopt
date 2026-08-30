@@ -1,0 +1,23 @@
+molecule: arg-glu_6_mm
+input_xyz: inputs/dipeptides_mm/arg-glu_6_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/arg-glu_6_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 43
+converged: True
+status: ok
+initial_energy_kj_mol: -3291456.797423172276
+final_energy_kj_mol: -3291531.057029720861
+delta_energy_kj_mol: -74.259606548585
+initial_energy_hartree: -1253.649685541452
+final_energy_hartree: -1253.677969531833
+delta_energy_hartree: -0.028283990381
+elapsed_seconds: 1078.4
+elapsed_seconds_per_step: 25.1

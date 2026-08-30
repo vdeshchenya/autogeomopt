@@ -1,0 +1,23 @@
+molecule: phe-cys_38_mm
+input_xyz: inputs/dipeptides_mm/phe-cys_38_mm.xyz
+final_xyz: results/dipeptides_mm/sella/phe-cys_38_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 36
+converged: True
+status: ok
+initial_energy_kj_mol: -3602684.028145319317
+final_energy_kj_mol: -3602714.424535563681
+delta_energy_kj_mol: -30.396390244365
+initial_energy_hartree: -1372.189877298553
+final_energy_hartree: -1372.201454672165
+delta_energy_hartree: -0.011577373612
+elapsed_seconds: 770.0
+elapsed_seconds_per_step: 21.4

@@ -1,0 +1,23 @@
+molecule: leu-thr_41
+input_xyz: inputs/dipeptides/leu-thr_41.xyz
+final_xyz: results/dipeptides/sella/leu-thr_41_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -2560996.268421955872
+final_energy_kj_mol: -2561084.749274068512
+delta_energy_kj_mol: -88.480852112640
+initial_energy_hartree: -975.431963467829
+final_energy_hartree: -975.465664044581
+delta_energy_hartree: -0.033700576752
+elapsed_seconds: 686.6
+elapsed_seconds_per_step: 21.5

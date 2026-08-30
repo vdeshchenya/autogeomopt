@@ -1,0 +1,23 @@
+molecule: tyr-gln_7
+input_xyz: inputs/dipeptides/tyr-gln_7.xyz
+final_xyz: results/dipeptides/autosella_s/tyr-gln_7_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 32
+converged: True
+status: ok
+initial_energy_kj_mol: -3300597.146618510596
+final_energy_kj_mol: -3300928.730031577870
+delta_energy_kj_mol: -331.583413067274
+initial_energy_hartree: -1257.131060689212
+final_energy_hartree: -1257.257354141354
+delta_energy_hartree: -0.126293452142
+elapsed_seconds: 873.4
+elapsed_seconds_per_step: 27.3

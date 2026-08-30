@@ -1,0 +1,23 @@
+molecule: val-gly_5
+input_xyz: inputs/dipeptides/val-gly_5.xyz
+final_xyz: results/dipeptides/sella/val-gly_5_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -2053800.183236951474
+final_energy_kj_mol: -2054006.360119424760
+delta_energy_kj_mol: -206.176882473286
+initial_energy_hartree: -782.251177015511
+final_energy_hartree: -782.329705642738
+delta_energy_hartree: -0.078528627227
+elapsed_seconds: 528.4
+elapsed_seconds_per_step: 13.5

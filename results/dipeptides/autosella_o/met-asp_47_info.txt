@@ -1,0 +1,23 @@
+molecule: met-asp_47
+input_xyz: inputs/dipeptides/met-asp_47.xyz
+final_xyz: results/dipeptides/autosella_o/met-asp_47_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3695950.246029144619
+final_energy_kj_mol: -3696285.136607766617
+delta_energy_kj_mol: -334.890578621998
+initial_energy_hartree: -1407.713103613793
+final_energy_hartree: -1407.840656698770
+delta_energy_hartree: -0.127553084977
+elapsed_seconds: 510.4
+elapsed_seconds_per_step: 19.6

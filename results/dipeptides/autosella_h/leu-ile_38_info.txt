@@ -1,0 +1,23 @@
+molecule: leu-ile_38
+input_xyz: inputs/dipeptides/leu-ile_38.xyz
+final_xyz: results/dipeptides/autosella_h/leu-ile_38_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -2569828.992857351433
+final_energy_kj_mol: -2569936.660282938275
+delta_energy_kj_mol: -107.667425586842
+initial_energy_hartree: -978.796170532487
+final_energy_hartree: -978.837178889132
+delta_energy_hartree: -0.041008356645
+elapsed_seconds: 439.8
+elapsed_seconds_per_step: 20.0

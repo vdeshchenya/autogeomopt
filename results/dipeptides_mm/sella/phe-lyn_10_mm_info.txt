@@ -1,0 +1,23 @@
+molecule: phe-lyn_10_mm
+input_xyz: inputs/dipeptides_mm/phe-lyn_10_mm.xyz
+final_xyz: results/dipeptides_mm/sella/phe-lyn_10_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 25
+converged: True
+status: ok
+initial_energy_kj_mol: -3012114.410133821424
+final_energy_kj_mol: -3012146.980759979226
+delta_energy_kj_mol: -32.570626157802
+initial_energy_hartree: -1147.253789275137
+final_energy_hartree: -1147.266194771473
+delta_energy_hartree: -0.012405496336
+elapsed_seconds: 647.8
+elapsed_seconds_per_step: 25.9

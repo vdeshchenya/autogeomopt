@@ -1,0 +1,23 @@
+molecule: ile-thr_26
+input_xyz: inputs/dipeptides/ile-thr_26.xyz
+final_xyz: results/dipeptides/autosella_h/ile-thr_26_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 22
+converged: True
+status: ok
+initial_energy_kj_mol: -2560994.117886906024
+final_energy_kj_mol: -2561083.864366683178
+delta_energy_kj_mol: -89.746479777154
+initial_energy_hartree: -975.431144372287
+final_energy_hartree: -975.465327001158
+delta_energy_hartree: -0.034182628871
+elapsed_seconds: 394.5
+elapsed_seconds_per_step: 17.9

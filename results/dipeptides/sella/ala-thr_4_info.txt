@@ -1,0 +1,23 @@
+molecule: ala-thr_4
+input_xyz: inputs/dipeptides/ala-thr_4.xyz
+final_xyz: results/dipeptides/sella/ala-thr_4_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 41
+converged: True
+status: ok
+initial_energy_kj_mol: -2251295.066753213760
+final_energy_kj_mol: -2251513.361673830543
+delta_energy_kj_mol: -218.294920616783
+initial_energy_hartree: -857.473005480658
+final_energy_hartree: -857.556149624856
+delta_energy_hartree: -0.083144144198
+elapsed_seconds: 594.2
+elapsed_seconds_per_step: 14.5

@@ -1,0 +1,23 @@
+molecule: val-cys_11
+input_xyz: inputs/dipeptides/val-cys_11.xyz
+final_xyz: results/dipeptides/autosella_s/val-cys_11_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 33
+converged: True
+status: ok
+initial_energy_kj_mol: -3202381.699971228838
+final_energy_kj_mol: -3202606.037218483165
+delta_energy_kj_mol: -224.337247254327
+initial_energy_hartree: -1219.722772693127
+final_energy_hartree: -1219.808218237998
+delta_energy_hartree: -0.085445544871
+elapsed_seconds: 602.3
+elapsed_seconds_per_step: 18.3

@@ -1,0 +1,23 @@
+molecule: ash-glh_47
+input_xyz: inputs/dipeptides/ash-glh_47.xyz
+final_xyz: results/dipeptides/autosella_h/ash-glh_47_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 42
+converged: True
+status: ok
+initial_energy_kj_mol: -3043901.445773976855
+final_energy_kj_mol: -3044171.099686108064
+delta_energy_kj_mol: -269.653912131209
+initial_energy_hartree: -1159.360831745138
+final_energy_hartree: -1159.463537496103
+delta_energy_hartree: -0.102705750965
+elapsed_seconds: 921.6
+elapsed_seconds_per_step: 21.9

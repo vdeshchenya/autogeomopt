@@ -1,0 +1,23 @@
+molecule: ser-asn_44_mm
+input_xyz: inputs/dipeptides_mm/ser-asn_44_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ser-asn_44_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 39
+converged: True
+status: ok
+initial_energy_kj_mol: -2591177.188051318750
+final_energy_kj_mol: -2591227.654846774414
+delta_energy_kj_mol: -50.466795455664
+initial_energy_hartree: -986.927268656803
+final_energy_hartree: -986.946490444038
+delta_energy_hartree: -0.019221787235
+elapsed_seconds: 661.9
+elapsed_seconds_per_step: 17.0

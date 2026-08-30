@@ -1,0 +1,23 @@
+molecule: ser-arg_42
+input_xyz: inputs/dipeptides/ser-arg_42.xyz
+final_xyz: results/dipeptides/sella/ser-arg_42_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 67
+converged: True
+status: ok
+initial_energy_kj_mol: -2891659.724170101807
+final_energy_kj_mol: -2891786.444065127522
+delta_energy_kj_mol: -126.719895025715
+initial_energy_hartree: -1101.375022372095
+final_energy_hartree: -1101.423287431103
+delta_energy_hartree: -0.048265059008
+elapsed_seconds: 1673.8
+elapsed_seconds_per_step: 25.0

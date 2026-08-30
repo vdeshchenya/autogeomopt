@@ -1,0 +1,23 @@
+molecule: ash-trp_9_mm
+input_xyz: inputs/dipeptides_mm/ash-trp_9_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/ash-trp_9_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3397752.584756421857
+final_energy_kj_mol: -3397797.261593944393
+delta_energy_kj_mol: -44.676837522537
+initial_energy_hartree: -1294.135612766453
+final_energy_hartree: -1294.152629275178
+delta_energy_hartree: -0.017016508725
+elapsed_seconds: 686.9
+elapsed_seconds_per_step: 26.4

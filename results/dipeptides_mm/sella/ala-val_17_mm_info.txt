@@ -1,0 +1,23 @@
+molecule: ala-val_17_mm
+input_xyz: inputs/dipeptides_mm/ala-val_17_mm.xyz
+final_xyz: results/dipeptides_mm/sella/ala-val_17_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -2157197.080791732296
+final_energy_kj_mol: -2157231.081738423556
+delta_energy_kj_mol: -34.000946691260
+initial_energy_hartree: -821.632975435892
+final_energy_hartree: -821.645925712548
+delta_energy_hartree: -0.012950276656
+elapsed_seconds: 445.3
+elapsed_seconds_per_step: 14.8

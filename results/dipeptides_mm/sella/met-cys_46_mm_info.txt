@@ -1,0 +1,23 @@
+molecule: met-cys_46_mm
+input_xyz: inputs/dipeptides_mm/met-cys_46_mm.xyz
+final_xyz: results/dipeptides_mm/sella/met-cys_46_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 34
+converged: True
+status: ok
+initial_energy_kj_mol: -4247946.602865081280
+final_energy_kj_mol: -4247977.710519122891
+delta_energy_kj_mol: -31.107654041611
+initial_energy_hartree: -1617.957412367644
+final_energy_hartree: -1617.969260647329
+delta_energy_hartree: -0.011848279685
+elapsed_seconds: 647.4
+elapsed_seconds_per_step: 19.0

@@ -1,0 +1,23 @@
+molecule: ser-met_21
+input_xyz: inputs/dipeptides/ser-met_21.xyz
+final_xyz: results/dipeptides/autosella_o/ser-met_21_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 27
+converged: True
+status: ok
+initial_energy_kj_mol: -3399952.025574782398
+final_energy_kj_mol: -3400044.786880102009
+delta_energy_kj_mol: -92.761305319611
+initial_energy_hartree: -1294.973335531784
+final_energy_hartree: -1295.008666447060
+delta_energy_hartree: -0.035330915276
+elapsed_seconds: 471.0
+elapsed_seconds_per_step: 17.4

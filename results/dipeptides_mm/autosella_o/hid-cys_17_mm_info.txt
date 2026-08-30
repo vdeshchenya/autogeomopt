@@ -1,0 +1,23 @@
+molecule: hid-cys_17_mm
+input_xyz: inputs/dipeptides_mm/hid-cys_17_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/hid-cys_17_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3586898.121022480540
+final_energy_kj_mol: -3586943.343827893492
+delta_energy_kj_mol: -45.222805412952
+initial_energy_hartree: -1366.177342813511
+final_energy_hartree: -1366.194567270423
+delta_energy_hartree: -0.017224456912
+elapsed_seconds: 592.7
+elapsed_seconds_per_step: 19.8

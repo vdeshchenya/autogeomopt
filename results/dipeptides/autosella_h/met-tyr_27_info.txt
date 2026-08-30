@@ -1,0 +1,23 @@
+molecule: met-tyr_27
+input_xyz: inputs/dipeptides/met-tyr_27.xyz
+final_xyz: results/dipeptides/autosella_h/met-tyr_27_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 21
+converged: True
+status: ok
+initial_energy_kj_mol: -4006487.973121779505
+final_energy_kj_mol: -4006593.498054127209
+delta_energy_kj_mol: -105.524932347704
+initial_energy_hartree: -1525.990677307976
+final_energy_hartree: -1526.030869632043
+delta_energy_hartree: -0.040192324067
+elapsed_seconds: 598.0
+elapsed_seconds_per_step: 28.5

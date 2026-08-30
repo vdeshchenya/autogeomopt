@@ -1,0 +1,23 @@
+molecule: glh-phe_20
+input_xyz: inputs/dipeptides/glh-phe_20.xyz
+final_xyz: results/dipeptides/autosella_o/glh-phe_20_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3155498.182076649275
+final_energy_kj_mol: -3155592.499968261924
+delta_energy_kj_mol: -94.317891612649
+initial_energy_hartree: -1201.865783802484
+final_energy_hartree: -1201.901707590168
+delta_energy_hartree: -0.035923787684
+elapsed_seconds: 803.3
+elapsed_seconds_per_step: 26.8

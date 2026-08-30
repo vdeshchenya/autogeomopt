@@ -1,0 +1,23 @@
+molecule: leu-hie_35_mm
+input_xyz: inputs/dipeptides_mm/leu-hie_35_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_s/leu-hie_35_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_s.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 29
+converged: True
+status: ok
+initial_energy_kj_mol: -2851056.623446004465
+final_energy_kj_mol: -2851094.252791387495
+delta_energy_kj_mol: -37.629345383029
+initial_energy_hartree: -1085.910118049297
+final_energy_hartree: -1085.924450310028
+delta_energy_hartree: -0.014332260731
+elapsed_seconds: 730.1
+elapsed_seconds_per_step: 25.2

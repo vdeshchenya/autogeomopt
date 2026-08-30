@@ -1,0 +1,23 @@
+molecule: ile-tyr_41
+input_xyz: inputs/dipeptides/ile-tyr_41.xyz
+final_xyz: results/dipeptides/autosella_h/ile-tyr_41_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_h.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 26
+converged: True
+status: ok
+initial_energy_kj_mol: -3064283.289926761761
+final_energy_kj_mol: -3064397.510593087878
+delta_energy_kj_mol: -114.220666326117
+initial_energy_hartree: -1167.123866196296
+final_energy_hartree: -1167.167370550518
+delta_energy_hartree: -0.043504354222
+elapsed_seconds: 817.7
+elapsed_seconds_per_step: 31.4

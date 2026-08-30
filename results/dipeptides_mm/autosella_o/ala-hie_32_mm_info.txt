@@ -1,0 +1,23 @@
+molecule: ala-hie_32_mm
+input_xyz: inputs/dipeptides_mm/ala-hie_32_mm.xyz
+final_xyz: results/dipeptides_mm/autosella_o/ala-hie_32_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 20
+converged: True
+status: ok
+initial_energy_kj_mol: -2541519.041478153318
+final_energy_kj_mol: -2541552.768558518030
+delta_energy_kj_mol: -33.727080364712
+initial_energy_hartree: -968.013479514938
+final_energy_hartree: -968.026325481419
+delta_energy_hartree: -0.012845966481
+elapsed_seconds: 343.0
+elapsed_seconds_per_step: 17.1

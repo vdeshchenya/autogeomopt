@@ -1,0 +1,23 @@
+molecule: asp-cys_13
+input_xyz: inputs/dipeptides/asp-cys_13.xyz
+final_xyz: results/dipeptides/sella/asp-cys_13_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: -1
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 30
+converged: True
+status: ok
+initial_energy_kj_mol: -3489774.453788971528
+final_energy_kj_mol: -3489958.653195025399
+delta_energy_kj_mol: -184.199406053871
+initial_energy_hartree: -1329.184891634676
+final_energy_hartree: -1329.255049483218
+delta_energy_hartree: -0.070157848542
+elapsed_seconds: 483.4
+elapsed_seconds_per_step: 16.1

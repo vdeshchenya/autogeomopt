@@ -1,0 +1,23 @@
+molecule: pro-phe_6_mm
+input_xyz: inputs/dipeptides_mm/pro-phe_6_mm.xyz
+final_xyz: results/dipeptides_mm/sella/pro-phe_6_mm_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/sella_wrapper.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 23
+converged: True
+status: ok
+initial_energy_kj_mol: -2760497.239669616800
+final_energy_kj_mol: -2760526.080152866431
+delta_energy_kj_mol: -28.840483249631
+initial_energy_hartree: -1051.417870396836
+final_energy_hartree: -1051.428855156771
+delta_energy_hartree: -0.010984759935
+elapsed_seconds: 549.1
+elapsed_seconds_per_step: 23.9

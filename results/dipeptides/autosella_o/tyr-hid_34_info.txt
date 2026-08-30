@@ -1,0 +1,23 @@
+molecule: tyr-hid_34
+input_xyz: inputs/dipeptides/tyr-hid_34.xyz
+final_xyz: results/dipeptides/autosella_o/tyr-hid_34_final.xyz
+method: r2SCAN-3c
+basis: r2SCAN-3c default
+task: ENGRAD
+scf: TightSCF
+minimizer: minimizers/autosella_o.py
+charge: 0
+multiplicity: 1
+ncores: 48
+max_force_calls: 200
+n_calls: 69
+converged: True
+status: ok
+initial_energy_kj_mol: -3345144.059676182456
+final_energy_kj_mol: -3345546.421709625982
+delta_energy_kj_mol: -402.362033443525
+initial_energy_hartree: -1274.098083798953
+final_energy_hartree: -1274.251335403864
+delta_energy_hartree: -0.153251604911
+elapsed_seconds: 1931.8
+elapsed_seconds_per_step: 28.0
