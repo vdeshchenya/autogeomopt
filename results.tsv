@@ -1,0 +1,511 @@
+cycle	timestamp	commit	accepted	mean_rel_steps	mean_rel_energy	max_final_energy_delta_kcal_mol	converged	is_valid	duration_s	commit_description
+1	2026-08-08T22:34:51Z	029efa3a	1	1.000000	1.000000	0.000000	1.0000	1	146.8	cycle 1: starting algo.py (vendored Sella 2.5.0) — train+valid anchor
+2	2026-08-08T22:42:04Z	0fd682d7	0	1.001957	1.000000	0.000099	1.0000	0	138.3	cycle 2: prefer positive-curvature BFGS updates
+3	2026-08-08T22:46:06Z	bb7d2368	0	1.000586	0.999486	8.432203	1.0000	0	55.4	cycle 3: use rational-function minimum steps
+4	2026-08-08T22:49:26Z	97497576	0	1000.000000	-1.000000	-1.000000	-1.0000	0	74.0	cycle 4: curvature-scale internal trust metric
+5	2026-08-08T22:53:40Z	467db358	0	1000.000000	-1.000000	-1.000000	-1.0000	0	42.0	cycle 5: select one conditioned torsion per bond
+6	2026-08-08T22:55:52Z	19be5e0d	0	1.005045	1.000001	0.000120	1.0000	1	146.4	cycle 6: safeguard Newton internal backtransforms
+7	2026-08-08T22:59:58Z	196a4bd0	0	1.001191	0.999966	2.198693	1.0000	0	149.9	cycle 7: accelerate trust on agreement streaks
+8	2026-08-08T23:04:31Z	af0bd208	0	1.058042	0.999156	11.928692	1.0000	0	42.6	cycle 8: robustify nonlinear secant transport
+9	2026-08-08T23:09:57Z	f5d7e350	0	0.999055	0.999487	8.432184	1.0000	0	51.4	cycle 9: reject uphill geodesic trials
+10	2026-08-08T23:12:12Z	15afa498	0	1.000000	1.000000	0.000000	1.0000	1	141.7	cycle 10: preserve projected initial Hessian
+11	2026-08-08T23:17:10Z	f2957df2	0	1.095244	0.994944	88.702001	1.0000	0	73.3	cycle 11: add transported conjugate subspace steps
+12	2026-08-08T23:20:34Z	ee07b0fb	0	1000.000000	-1.000000	-1.000000	-1.0000	0	117.6	cycle 12: use Bofill Hessian updates
+13	2026-08-08T23:24:16Z	014ce656	0	0.995737	0.999486	8.432194	1.0000	0	53.3	cycle 13: contract trust after sign failures
+14	2026-08-08T23:27:28Z	e223f11a	0	0.977065	0.999491	8.432316	1.0000	0	43.0	cycle 14: add nonlocal contact Hessian prior
+15	2026-08-08T23:29:51Z	e40c449d	0	1000.000000	-1.000000	-1.000000	-1.0000	0	56.6	cycle 15: augment branched-center impropers
+16	2026-08-08T23:32:50Z	5902a90a	0	1.008663	0.999174	5.801535	1.0000	0	136.9	cycle 16: solve signed-spectrum trust subproblem
+17	2026-08-08T23:36:42Z	e5f8f3f5	0	1000.000000	-1.000000	-1.000000	-1.0000	0	51.8	cycle 17: bound geodesics by projected atom motion
+18	2026-08-08T23:39:32Z	59e1f0fe	0	1000.000000	-1.000000	-1.000000	-1.0000	0	176.8	cycle 18: refresh Hessian on gradient worsening
+19	2026-08-08T23:44:09Z	55cd69f8	0	0.997784	0.999631	6.475297	1.0000	0	81.4	cycle 19: add ring-closure torsion stiffness
+20	2026-08-08T23:47:15Z	beeee5a0	0	1.001280	0.999545	8.432196	1.0000	0	64.0	cycle 20: retain two TS-BFGS secants
+21	2026-08-08T23:51:20Z	0eb1e0a8	0	0.994796	0.999520	8.432242	1.0000	0	49.2	cycle 21: normalize nonlocal contact Hessian
+22	2026-08-08T23:54:03Z	c4b3654b	0	0.995315	0.999413	8.167903	1.0000	0	78.8	cycle 22: calibrate trust growth to 1.20
+23	2026-08-08T23:58:29Z	ddea3bdc	0	1.017344	0.999492	8.432262	1.0000	0	89.6	cycle 23: energy-consistent secant work
+24	2026-08-09T00:03:10Z	44d0d77b	0	1.010570	0.999247	8.432196	1.0000	0	53.8	cycle 24: dogleg trust-active internal steps
+25	2026-08-09T00:07:13Z	e6d0bcaf	0	1.080526	0.999358	8.432216	1.0000	0	63.5	cycle 25: retain independent angular coordinates
+26	2026-08-09T00:10:09Z	7270d5f6	0	0.995574	0.999736	1.856026	1.0000	0	137.1	cycle 26: account for realized internal step
+27	2026-08-09T00:14:21Z	3d1bcf2c	0	1000.000000	-1.000000	-1.000000	-1.0000	0	159.6	cycle 27: use Powell symmetric Broyden updates
+28	2026-08-09T00:18:29Z	15e6e10e	0	1.001233	1.000000	0.000276	1.0000	1	124.6	cycle 28: tighten geodesic relative tolerance
+29	2026-08-09T00:22:11Z	cddd5225	0	1.010067	0.999966	2.198855	1.0000	0	123.7	cycle 29: cap reflected Hessian conditioning
+30	2026-08-09T00:26:52Z	2796ca38	0	0.999762	1.000000	0.000215	1.0000	0	122.6	cycle 30: predict in pre-step tangent frame
+31	2026-08-09T00:30:49Z	7a25405d	0	0.993779	1.000548	2.198853	1.0000	1	135.0	cycle 31: bound relative bond strain
+32	2026-08-09T00:37:07Z	d5f3c310	0	1000.000000	-1.000000	-1.000000	-1.0000	0	152.6	cycle 32: optimize in Cartesian coordinates
+33	2026-08-09T00:41:26Z	b4a4cb7a	0	0.998428	0.999851	4.151576	1.0000	0	133.0	cycle 33: transport curvature into current tangent
+34	2026-08-09T00:45:36Z	b94437e9	0	1.360192	0.999251	8.432273	1.0000	0	62.0	cycle 34: couple redundant torsion curvature
+35	2026-08-09T00:52:18Z	e9585ab6	0	1.002023	0.999793	4.151633	1.0000	0	133.8	cycle 35: fix initial Hessian range projector
+36	2026-08-09T00:56:02Z	7983ffe6	0	0.993737	0.999486	8.432186	1.0000	0	96.4	cycle 36: follow exact geodesic metric
+37	2026-08-09T00:59:21Z	ec44c208	0	1.012290	0.999489	8.432217	1.0000	0	56.2	cycle 37: restore strict trust agreement window
+38	2026-08-09T01:03:40Z	ad1ecf95	0	1.000000	1.000000	0.000052	1.0000	0	141.9	cycle 38: screen three-state gradient DIIS steps
+39	2026-08-09T01:08:11Z	fef674ca	0	1.000000	1.000000	0.000000	1.0000	1	139.3	cycle 39: enable fragment-aware TRICs
+40	2026-08-09T01:13:45Z	1604dd7b	0	1.051988	0.999680	8.432221	1.0000	0	67.1	cycle 40: use Powell damped BFGS updates
+41	2026-08-09T01:17:08Z	ef31411b	0	1.017461	0.999699	6.476025	1.0000	0	89.1	cycle 41: add soft angle chord coordinates
+42	2026-08-09T01:20:52Z	dbb5db57	0	1000.000000	-1.000000	-1.000000	-1.0000	0	9.8	cycle 42: use mass metric backtransform
+43	2026-08-09T01:23:18Z	720f9242	0	1.000000	1.000000	0.000000	1.0000	1	130.9	cycle 43: retain trust after model overperformance
+44	2026-08-09T01:28:56Z	dfb4c218	0	1.662189	1.000473	8.432249	1.0000	1	67.2	cycle 44: project initial compliance
+45	2026-08-09T01:32:04Z	4819fe6d	0	1000.000000	-1.000000	-1.000000	-1.0000	0	64.4	cycle 45: correct geodesic endpoints
+46	2026-08-09T01:35:43Z	7306e343	0	1000.000000	-1.000000	-1.000000	-1.0000	0	156.4	cycle 46: use DFP Hessian updates
+47	2026-08-09T01:40:12Z	64f2544b	0	0.992383	0.999256	8.432220	1.0000	0	71.3	cycle 47: grow trust on force progress
+48	2026-08-09T01:43:17Z	ca00f5b7	0	1.027828	1.002144	1.855947	1.0000	1	140.7	cycle 48: normalize angular curvature
+49	2026-08-09T01:47:38Z	3f609a5d	0	1.023420	0.998845	8.432194	1.0000	0	69.3	cycle 49: reexpress gradients at endpoint
+50	2026-08-09T01:52:01Z	430a745b	0	1.000046	1.000000	0.000108	1.0000	1	167.8	cycle 50: use mass metric backtransform
+51	2026-08-09T01:56:38Z	0727e81c	0	1.046898	0.999543	8.432204	1.0000	0	51.6	cycle 51: add Cartesian tangent bound
+52	2026-08-09T01:59:01Z	23f35daf	0	1.001380	0.999408	6.475450	1.0000	0	72.4	cycle 52: condition angular curvature
+53	2026-08-09T02:02:58Z	bc24fd0d	0	1.329825	0.998325	8.432306	1.0000	0	65.1	cycle 53: cap trust after slope overshoot
+54	2026-08-09T02:05:19Z	1962354f	0	1000.000000	-1.000000	-1.000000	-1.0000	0	163.0	cycle 54: use Greenstadt updates
+55	2026-08-09T02:11:27Z	359d946b	0	1.160424	0.998597	8.432199	1.0000	0	47.7	cycle 55: preview nonlinear Cartesian trust
+56	2026-08-09T02:14:39Z	5b76a433	0	1.001944	1.000000	0.000274	1.0000	1	161.8	cycle 56: persist positive Hessian spectrum
+57	2026-08-09T02:20:05Z	e5dfa966	1	0.988127	1.000003	0.000346	1.0000	1	136.3	cycle 57: soften dummy improper curvature
+58	2026-08-09T02:26:22Z	fa3d8ab7	1	0.979130	1.000076	0.017082	1.0000	1	139.3	cycle 58: calibrate Hessian scale online
+59	2026-08-09T02:30:58Z	69f39afe	1	0.977080	1.000055	0.017082	1.0000	1	162.3	cycle 59: grow trust one-sided for minima
+60	2026-08-09T02:36:12Z	f3c092ca	1	0.972668	1.000021	2.198864	1.0000	1	132.8	cycle 60: calibrate on realized geodesic step
+61	2026-08-09T02:40:53Z	2e234166	1	0.969716	1.000020	2.198922	1.0000	1	136.2	cycle 61: average servo scale estimates
+62	2026-08-09T02:47:40Z	6fe254bb	1	0.968694	1.000020	2.198922	1.0000	1	131.8	cycle 62: gate rho feedback to thermal regime
+63	2026-08-09T02:52:23Z	c58b1d67	1	0.968265	1.000020	2.198922	1.0000	1	131.9	cycle 63: add coordinates for steric clashes
+64	2026-08-09T02:56:45Z	3fc9dfcc	1	0.965460	1.000020	2.198773	1.0000	1	154.6	cycle 64: widen steric clash predicate
+65	2026-08-09T03:02:06Z	54b5772c	1	0.958128	1.000023	2.198812	1.0000	1	115.3	cycle 65: infer conjugation from planarity
+66	2026-08-09T03:08:23Z	dbe22ad5	0	0.966991	1.000212	8.432183	1.0000	1	63.1	cycle 66: replay one independent secant
+67	2026-08-09T03:11:18Z	83f24b1b	1	0.957084	1.000023	2.198812	1.0000	1	117.4	cycle 67: rebuild chart after proton handoff
+68	2026-08-09T03:16:37Z	b093ab1c	0	0.958460	1.000022	2.198724	1.0000	1	143.8	cycle 68: widen robust servo weight
+69	2026-08-09T03:21:00Z	58cdea5f	1	0.950688	1.000023	2.198812	1.0000	1	132.3	cycle 69: carry ring closure in torsional H0
+70	2026-08-09T03:25:49Z	99d70cf5	0	0.954384	1.000023	2.198695	1.0000	1	155.0	cycle 70: assimilate secants in seed metric
+71	2026-08-09T03:29:54Z	746b66ec	1	0.949654	1.000023	2.198812	1.0000	1	123.7	cycle 71: condition near-linear torsion seeds
+72	2026-08-09T03:36:21Z	48118767	0	0.949620	1.000023	2.198909	1.0000	1	131.4	cycle 72: retire resolved steric contacts
+73	2026-08-09T03:40:28Z	9ab237c5	1	0.941673	1.000459	1.856009	1.0000	1	115.6	cycle 73: replay secants in seed metric
+74	2026-08-09T03:46:10Z	d4c5bce4	0	0.942847	1.000459	1.856142	1.0000	1	119.6	cycle 74: Powell-damp weak secants
+75	2026-08-09T03:52:15Z	c0bfbf32	0	0.925463	0.999997	8.432235	1.0000	0	62.3	cycle 75: soften free acyclic rotor H0
+76	2026-08-09T03:54:38Z	2739dc5b	1	0.939045	1.000459	1.856009	1.0000	1	125.1	cycle 76: align automatic bond cutoff
+77	2026-08-09T03:59:57Z	0ce9c950	0	0.931582	0.999951	1.856089	1.0000	0	149.1	cycle 77: soften heavy-centre bend H0
+78	2026-08-09T04:05:57Z	75bce4fa	1	0.938684	1.000453	2.198992	1.0000	1	118.5	cycle 78: count genuine acyclic rotors
+79	2026-08-09T04:10:29Z	174ef343	0	0.944937	1.000689	2.198806	1.0000	1	157.3	cycle 79: contract only active trust bounds
+80	2026-08-09T04:14:58Z	f976abfd	0	0.962815	0.999449	94.825995	1.0000	0	80.9	cycle 80: admit newly formed steric contacts
+81	2026-08-09T04:19:54Z	d86d2760	0	1000.000000	-1.000000	-1.000000	-1.0000	0	118.5	cycle 81: cover heteroaromatic pi centres
+82	2026-08-09T04:25:05Z	bec6fbac	0	0.943020	1.000689	2.198914	1.0000	1	127.8	cycle 82: integrate geodesics with DOP853
+83	2026-08-09T04:28:58Z	f80fdfea	0	0.938587	1.000454	2.198992	1.0000	1	131.5	cycle 83: normalize hypervalent angle redundancy
+84	2026-08-09T04:33:33Z	e87a7b67	1	0.938344	1.000459	1.856074	1.0000	1	122.9	cycle 84: normalize passive gradient transport
+85	2026-08-09T04:39:02Z	3638abee	0	0.939778	1.000694	1.855960	1.0000	1	122.6	cycle 85: add topological one-four curvature
+86	2026-08-09T04:43:00Z	784385d4	0	0.938556	1.000262	7.553114	1.0000	1	67.2	cycle 86: widen near-linear chart cone
+87	2026-08-09T04:46:08Z	d2ce9b46	0	0.938761	1.000459	1.856074	1.0000	1	108.2	cycle 87: shrink trust after chart rebuild
+88	2026-08-09T04:50:15Z	9cea0353	0	0.941750	1.000719	1.652695	1.0000	1	116.6	cycle 88: lengthen negative-curvature modes
+89	2026-08-09T04:53:57Z	fdad1383	0	0.941678	1.000683	2.198732	1.0000	1	124.8	cycle 89: seed missing local improper curvature
+90	2026-08-09T04:58:08Z	faf742db	1	0.928006	1.000023	2.198696	1.0000	1	131.7	cycle 90: retain only thermal secant memory
+91	2026-08-09T05:02:38Z	66ea3662	0	0.925097	0.999656	6.475417	1.0000	0	82.4	cycle 91: respect conjugated torsion inflection
+92	2026-08-09T05:06:16Z	b1a3a9ab	1	0.926960	1.000605	2.198726	1.0000	1	137.1	cycle 92: rebuild after redundant heavy bond loss
+93	2026-08-09T05:11:19Z	0d51071a	0	0.924654	1.000370	2.198981	1.0000	1	128.9	cycle 93: soften acyclic benzylic torsions
+94	2026-08-09T05:15:58Z	865dba46	0	0.926926	1.000605	2.198726	1.0000	1	147.7	cycle 94: rebuild after redundant heavy bond formation
+95	2026-08-09T05:21:37Z	580b45bb	0	0.929164	1.000611	2.199078	1.0000	1	128.9	cycle 95: stiffen contracted carbonyl stretches
+96	2026-08-09T05:26:21Z	f21ad75f	0	0.923454	1.000580	2.198866	1.0000	1	121.8	cycle 96: grow trust on force progress
+97	2026-08-09T05:31:44Z	a0e62e12	0	0.927389	1.000605	2.198726	1.0000	1	146.6	cycle 97: select BFGS on positive curvature
+98	2026-08-09T05:36:33Z	cbd642a8	0	0.927330	1.000605	2.198943	1.0000	1	137.0	cycle 98: use genuine torsion valence
+99	2026-08-09T05:42:53Z	d5c3a8a6	0	1000.000000	-1.000000	-1.000000	-1.0000	0	249.8	cycle 99: realize hydrogen bonds explicitly
+100	2026-08-09T05:48:40Z	507e3188	0	0.931791	1.001272	2.199266	1.0000	1	118.5	cycle 100: use clean tangent for tight secants
+101	2026-08-09T05:52:24Z	77463a49	0	0.926947	1.000605	2.198677	1.0000	1	122.5	cycle 101: require sizing estimator agreement
+102	2026-08-09T05:56:08Z	72c1e83e	0	0.927794	1.000611	1.855961	1.0000	1	111.1	cycle 102: keep bad-ratio contraction monotone
+103	2026-08-09T05:59:40Z	24328ec0	0	0.926222	1.000605	2.198711	1.0000	1	123.7	cycle 103: stiffen small-ring angles
+104	2026-08-09T06:04:22Z	d7d32b91	0	0.929481	1.000605	2.198991	1.0000	1	136.0	cycle 104: drop released steric contacts
+105	2026-08-09T06:08:47Z	39d1e384	1	0.926439	1.000605	2.198809	1.0000	1	126.8	cycle 105: guard retained secant curvature
+106	2026-08-09T06:14:23Z	36445ee3	0	1000.000000	-1.000000	-1.000000	-1.0000	0	47.0	cycle 106: bound steps with a soft maximum
+107	2026-08-09T06:17:46Z	9311fa8c	0	0.928561	1.000611	2.198811	1.0000	1	143.5	cycle 107: balance geodesic relative tolerance
+108	2026-08-09T06:21:53Z	f63ab5bb	1	0.925376	1.000605	2.198809	1.0000	1	137.4	cycle 108: stiffen terminal nitrile stretches
+109	2026-08-09T06:26:28Z	61110721	0	0.924623	1.000605	2.198809	1.0000	1	117.6	cycle 109: stiffen phosphorus-leg bends
+110	2026-08-09T06:32:20Z	9e277da3	1	0.924438	1.000605	2.198711	1.0000	1	124.5	cycle 110: require joint secant curvature
+111	2026-08-09T06:37:31Z	67858d6f	0	0.931125	1.000605	2.198712	1.0000	1	129.8	cycle 111: enable verified iterative realization
+112	2026-08-09T06:44:52Z	2b832444	0	0.920206	1.000239	6.475344	1.0000	1	57.4	cycle 112: add collective ring distances
+113	2026-08-09T06:49:27Z	5c08469f	0	0.924099	1.000605	2.198725	1.0000	1	136.2	cycle 113: Powell-damp weak update secants
+114	2026-08-09T06:54:50Z	d791d2f5	0	0.924986	1.000605	2.198682	1.0000	1	119.4	cycle 114: contract on force regression
+115	2026-08-09T07:04:12Z	695b17c7	0	0.924295	1.000605	2.198711	1.0000	1	124.7	cycle 115: release resolved linear dummies
+116	2026-08-09T07:09:22Z	d94594d8	0	0.924654	1.000605	2.198711	1.0000	1	124.7	cycle 116: stiffen two-coordinate carbon stretches
+117	2026-08-09T07:15:23Z	58bacbe9	0	0.924438	1.000605	2.198711	1.0000	1	116.3	cycle 117: ignore terminal rho in rigid regime
+118	2026-08-09T07:21:27Z	0e2f8f19	0	0.921757	1.000143	8.167893	1.0000	1	114.2	cycle 118: project passive gradient transport
+119	2026-08-09T07:28:14Z	058bf0b8	1	0.919794	1.000605	2.198998	1.0000	1	117.1	cycle 119: scale long heavy bond stretches
+120	2026-08-09T07:33:05Z	cc7b3b7c	0	0.918717	1.000605	2.198911	1.0000	1	117.6	cycle 120: floor rigid trust radius at opening scale
+121	2026-08-09T07:37:48Z	2d1d15d6	0	0.943496	1.000606	2.198721	1.0000	1	118.4	cycle 121: preserve observed direction during sizing
+122	2026-08-09T07:44:10Z	ae2abc57	0	0.919794	1.000605	2.198998	1.0000	1	131.3	cycle 122: symmetrize fallback improper seeds
+123	2026-08-09T07:48:53Z	dce0b2a6	0	0.925932	1.000606	2.198811	1.0000	1	124.6	cycle 123: normalize dihedral evaluation
+124	2026-08-09T07:53:28Z	e7ad7276	0	0.919993	1.000606	2.198998	1.0000	1	120.6	cycle 124: condition near-linear angle seeds
+125	2026-08-09T07:58:00Z	26b5487f	0	0.920682	1.000603	2.198710	1.0000	1	122.7	cycle 125: whiten secants by projected seed
+126	2026-08-09T08:02:51Z	63cd53c5	0	0.918745	1.000605	2.198998	1.0000	1	125.6	cycle 126: clear retained secants at terminal amplitude
+127	2026-08-09T08:07:08Z	c8b1d3b8	0	0.922105	1.000569	2.198683	1.0000	1	132.9	cycle 127: stiffen terminal polar hydrogen stretches
+128	2026-08-09T08:11:42Z	9115acce	0	0.919923	1.000611	2.198865	1.0000	1	149.3	cycle 128: observe reflected proposal model
+129	2026-08-09T08:16:16Z	7383549a	0	0.919794	1.000605	2.198998	1.0000	1	122.5	cycle 129: use genuine bonds for ring topology
+130	2026-08-09T08:20:29Z	288c153b	0	0.915529	1.000370	2.198682	1.0000	1	124.7	cycle 130: ignore uphill sizing observations
+131	2026-08-09T08:26:04Z	9324c716	0	0.922543	1.000371	2.198689	1.0000	1	139.1	cycle 131: retain second prior secant
+132	2026-08-09T08:30:04Z	6c3bfc41	0	0.919794	1.000605	2.198998	1.0000	1	133.1	cycle 132: require downhill trust growth
+133	2026-08-09T08:34:21Z	4e382c0f	0	0.916406	1.000128	8.432212	1.0000	1	56.5	cycle 133: generalize long-bond scaling
+134	2026-08-09T08:39:27Z	81fb337d	0	0.938442	1.000605	2.198916	1.0000	1	128.8	cycle 134: symmetrize secants by least change
+135	2026-08-09T08:43:10Z	d8c88769	0	0.920904	1.000435	4.151315	1.0000	1	117.3	cycle 135: stabilize angle coordinates
+136	2026-08-09T08:49:42Z	cbee36a0	0	0.917028	1.000605	2.199158	1.0000	1	113.4	cycle 136: track hydrogen partner sets
+137	2026-08-09T08:54:01Z	c15bdc9d	0	0.921483	1.000605	2.198831	1.0000	1	139.5	cycle 137: size positive curvature only
+138	2026-08-09T08:57:07Z	f5d1a424	0	0.924618	1.000239	6.475370	1.0000	1	61.6	cycle 138: use tikhonov trust path
+139	2026-08-09T09:00:46Z	8664d63f	0	0.940579	1.000611	2.198771	1.0000	1	119.7	cycle 139: seed steric contact curvature
+140	2026-08-09T09:05:01Z	600a36b4	0	0.921227	1.000606	2.198759	1.0000	1	137.0	cycle 140: center geodesic position state
+141	2026-08-09T09:08:44Z	0958c12b	0	0.919794	1.000605	2.198998	1.0000	1	119.7	cycle 141: use genuine steric path graph
+142	2026-08-09T09:11:48Z	d20a26a8	0	0.924919	1.000004	6.475308	1.0000	1	60.3	cycle 142: stiffen planar-center angles
+143	2026-08-09T09:15:20Z	45727b70	0	0.943424	1.000977	8.432241	1.0000	1	52.3	cycle 143: grow trust only thermally
+144	2026-08-09T09:19:55Z	e4d475cb	0	0.919054	1.000605	2.198998	1.0000	1	119.4	cycle 144: transfer sizing across rebuilds
+145	2026-08-09T09:25:39Z	c03c6781	0	0.921046	1.000605	2.198753	1.0000	1	134.1	cycle 145: transport sizing linear work
+146	2026-08-09T09:30:43Z	cbf68486	0	0.920532	1.000605	2.198718	1.0000	1	137.2	cycle 146: normalize geodesic tangent state
+147	2026-08-09T09:34:06Z	c7ed5095	0	0.919794	1.000605	2.198998	1.0000	1	112.4	cycle 147: restrict badger to heavy bonds
+148	2026-08-09T09:39:27Z	076ed4d5	0	0.919603	1.000605	2.198998	1.0000	1	132.5	cycle 148: guard symmetrized secant curvature
+149	2026-08-09T09:43:33Z	bb3470c7	0	0.919794	1.000605	2.198998	1.0000	1	125.6	cycle 149: use genuine planar legs
+150	2026-08-09T09:48:43Z	aacdc594	0	0.918062	1.000606	2.199343	1.0000	1	117.4	cycle 150: size from retained secant plane
+151	2026-08-09T09:54:44Z	1d8660ca	0	0.919794	1.000605	2.198998	1.0000	1	112.3	cycle 151: orient linear dummies by environment
+152	2026-08-09T10:00:12Z	bde23a3b	1	0.919031	1.000605	2.198998	1.0000	1	116.3	cycle 152: exclude conjugated rotors
+153	2026-08-09T10:05:16Z	e53f50fc	0	0.917026	1.000605	2.198809	1.0000	1	110.1	cycle 153: use psb for negative secants
+154	2026-08-09T10:10:02Z	f58929e2	0	0.919031	1.000605	2.198998	1.0000	1	116.5	cycle 154: exclude linear rotors
+155	2026-08-09T10:15:51Z	8fbe13bb	0	0.919031	1.000605	2.198998	1.0000	1	116.4	cycle 155: gate badger to genuine bonds
+156	2026-08-09T10:23:14Z	3fcd77b3	0	0.931141	1.000624	0.000980	1.0000	1	122.5	cycle 156: transfer common rebuild curvature
+157	2026-08-09T10:29:31Z	6f005239	0	0.919312	1.000605	2.198998	1.0000	1	122.5	cycle 157: separate conjugated rigidity scopes
+158	2026-08-09T10:35:19Z	225135d0	1	0.918743	1.000605	2.198978	1.0000	1	114.3	cycle 158: reject concave basin secants
+159	2026-08-09T10:40:01Z	08812a1a	0	0.916289	0.999957	8.432213	1.0000	0	63.2	cycle 159: rebuild on emerging planarity
+160	2026-08-09T10:44:40Z	aee00550	0	0.924355	1.001235	2.198719	1.0000	1	125.7	cycle 160: observe exact ode displacement
+161	2026-08-09T10:53:19Z	d4cec6f8	1	0.918162	1.000605	2.198978	1.0000	1	122.6	cycle 161: restrict ring pucker stiffness by size
+162	2026-08-09T10:58:41Z	fc3cbf4d	0	0.918162	1.000605	2.198978	1.0000	1	123.8	cycle 162: repair internal coordinate equality
+163	2026-08-09T11:02:18Z	faa9cbfb	0	0.921335	1.000606	2.198692	1.0000	1	117.7	cycle 163: compose torsion priors by maximum
+164	2026-08-09T11:06:16Z	c09317ed	0	0.918162	1.000605	2.198978	1.0000	1	125.7	cycle 164: contract refused concave steps strictly
+165	2026-08-09T11:10:55Z	05a65396	0	0.918549	1.000605	2.198978	1.0000	1	130.9	cycle 165: match steric contact coordinates
+166	2026-08-09T11:15:48Z	5d6c4c42	0	0.918171	1.000605	2.198978	1.0000	1	117.6	cycle 166: project sizing observations to range
+167	2026-08-09T11:21:55Z	ae7cff4c	0	0.918162	1.000605	2.198978	1.0000	1	116.4	cycle 167: preserve calibrated initial Hessian seed
+168	2026-08-09T11:27:16Z	790c0a2c	0	0.918162	1.000605	2.198978	1.0000	1	118.7	cycle 168: rebuild after heavy bond exchange
+169	2026-08-09T11:31:30Z	50b90f73	0	0.906941	0.999711	6.475293	1.0000	0	61.0	cycle 169: use Schlegel covalent bend prior
+170	2026-08-09T11:35:20Z	0e262f6a	0	0.920645	1.000128	8.432315	1.0000	1	51.8	cycle 170: parallel transport gradient as covector
+171	2026-08-09T11:40:49Z	d63a65cf	1	0.908934	1.000371	2.198978	1.0000	1	134.3	cycle 171: soften terminal symmetry rotors
+172	2026-08-09T11:47:45Z	d78a2adf	0	0.908934	1.000371	2.198978	1.0000	1	122.7	cycle 172: span expanded fragment connectors minimally
+173	2026-08-09T11:52:32Z	963c1d35	1	0.908770	1.000371	2.212098	1.0000	1	125.8	cycle 173: condition updates in live diagonal metric
+174	2026-08-09T11:59:08Z	bbe60f02	0	0.908770	1.000371	2.212098	1.0000	1	110.3	cycle 174: stop contracting extreme positive ratios
+175	2026-08-09T12:07:05Z	c6db0b77	0	0.911383	1.000206	6.475362	1.0000	1	97.9	cycle 175: refresh persistent analytic curvature prior
+176	2026-08-09T12:12:31Z	80d98ede	0	0.908808	0.999894	8.432249	1.0000	0	41.8	cycle 176: scale bends by center radius
+177	2026-08-09T12:18:10Z	fde6d3bc	0	1000.000000	-1.000000	-1.000000	-1.0000	0	33.0	cycle 177: solve exact internal box proposal
+178	2026-08-09T12:25:43Z	07d9c483	0	0.907002	1.000371	2.199141	1.0000	1	128.2	cycle 178: use reciprocal steric coordinates
+179	2026-08-09T12:39:09Z	a7abedce	0	0.910279	1.000606	2.212390	1.0000	1	140.4	cycle 179: condition retained secant columns
+180	2026-08-09T12:46:28Z	1305ea77	0	1000.000000	-1.000000	-1.000000	-1.0000	0	58.9	cycle 180: enforce horizontal geodesic lift
+181	2026-08-09T12:52:51Z	1687732e	0	1000.000000	-1.000000	-1.000000	-1.0000	0	162.1	cycle 181: correlate opening curvature kinematically
+182	2026-08-09T12:59:16Z	6b09b7ef	0	0.908770	1.000371	2.212098	1.0000	1	121.7	cycle 182: use Lagrangian curvature for constraint shift
+183	2026-08-09T13:07:25Z	467be05c	0	1000.000000	-1.000000	-1.000000	-1.0000	0	139.9	cycle 183: assess trust by transported gradient work
+184	2026-08-09T13:19:23Z	de90bb3a	0	0.970347	0.999864	2.198830	1.0000	0	117.5	cycle 184: probe initial gradient curvature
+185	2026-08-09T13:26:22Z	0b7d9e73	0	0.911548	0.999533	14.812602	1.0000	0	88.4	cycle 185: include hydrogen steric contacts
+186	2026-08-09T13:35:50Z	b8af57b9	0	0.907331	1.000371	2.212605	1.0000	1	110.2	cycle 186: align redundant torsion branches
+187	2026-08-09T13:41:18Z	3f98500c	0	0.912453	1.000606	2.212098	1.0000	1	114.5	cycle 187: stiffen terminal carbon fluorine bonds
+188	2026-08-09T13:46:16Z	d5343e0f	0	0.909769	1.000371	2.198691	1.0000	1	116.3	cycle 188: fit scale to full gradient change
+189	2026-08-09T13:51:10Z	7dc9a08a	0	0.912194	1.000376	1.856024	1.0000	1	124.7	cycle 189: refuse concave thermal secants
+190	2026-08-09T14:00:21Z	a2918d4c	0	0.908770	1.000371	2.212098	1.0000	1	112.2	cycle 190: relative Wilson SVD rank cutoff
+191	2026-08-09T14:04:59Z	3d8fdaa4	0	0.908770	1.000371	2.212098	1.0000	1	116.5	cycle 191: check accepted ODE geometry
+192	2026-08-09T14:09:11Z	99fac331	0	0.908261	1.000370	2.198790	1.0000	1	117.3	cycle 192: small-ring stretch closure
+193	2026-08-09T14:19:39Z	1a6a0f3c	0	0.905755	0.999943	7.553080	1.0000	0	45.5	cycle 193: terminal hypervalent oxo stiffness
+194	2026-08-09T14:26:06Z	21b6b3f9	0	0.921096	1.000964	6.475351	1.0000	1	74.4	cycle 194: Jacobi-metric proposal regularization
+195	2026-08-09T14:29:01Z	f67bd6d8	0	0.909624	1.000371	2.212098	1.0000	1	112.9	cycle 195: physical dummy linear-bend seed
+196	2026-08-09T14:34:23Z	4a2a576b	0	0.909028	1.000371	2.198744	1.0000	1	114.3	cycle 196: symmetrize projected cold Hessian
+197	2026-08-09T14:38:23Z	4bf7e244	1	0.907114	1.000370	2.212098	1.0000	1	114.2	cycle 197: terminal heavy-arm bend softness
+198	2026-08-09T14:45:22Z	2aa00b18	0	0.911182	1.000143	8.167902	1.0000	1	63.0	cycle 198: energy-informed third-order thermal secant
+199	2026-08-09T14:50:57Z	6c5dffcf	0	0.908904	0.999893	8.432195	1.0000	0	42.0	cycle 199: symmetric missing-improper cold curvature
+200	2026-08-09T14:55:00Z	c67ad4ab	1	0.905997	1.000371	2.198700	1.0000	1	129.0	cycle 200: covalent-only torsion substituent count
+201	2026-08-09T15:03:32Z	ddad8cb2	0	0.905925	1.000371	2.198700	1.0000	1	114.4	cycle 201: synchronize gradient after constraint projection
+202	2026-08-09T15:07:43Z	982f39b8	0	0.909751	1.000371	2.198716	1.0000	1	113.9	cycle 202: rigid-regime carbonyl bend calibration
+203	2026-08-09T15:12:21Z	9d6b8cb4	0	0.905997	1.000371	2.198700	1.0000	1	110.2	cycle 203: include automatic dummies in state identity
+204	2026-08-09T15:16:21Z	4f9707eb	0	0.905997	1.000371	2.198700	1.0000	1	114.9	cycle 204: exclude shortened bridges from rotor census
+205	2026-08-09T15:20:41Z	61a25d8f	0	0.906067	1.000371	2.198700	1.0000	1	113.3	cycle 205: tertiary amine-oxide stretch calibration
+206	2026-08-09T15:26:36Z	78825641	0	0.909020	1.000330	8.432234	1.0000	1	49.7	cycle 206: radial reflected-Newton trust path
+207	2026-08-09T15:29:58Z	334d47c7	0	0.905410	1.000371	2.198700	1.0000	1	114.3	cycle 207: acyclic dialkyl-ether bend calibration
+208	2026-08-09T15:35:47Z	e5fea664	0	0.905997	1.000371	2.198700	1.0000	1	119.7	cycle 208: exclude fallback impropers from torsion factors
+209	2026-08-09T15:45:57Z	f7df4931	0	0.906306	1.000371	2.198710	1.0000	1	113.4	cycle 209: error-scale LSODA first step
+210	2026-08-09T15:49:50Z	1c2baf5c	0	0.906245	1.000371	2.198700	1.0000	1	119.3	cycle 210: thioamide carbon bend calibration
+211	2026-08-09T15:54:39Z	f584f4fa	0	0.905997	1.000371	2.198700	1.0000	1	120.3	cycle 211: severe articulation-bond chart invalidation
+212	2026-08-09T15:58:40Z	fb462f39	0	0.904520	0.999893	8.432187	1.0000	0	40.7	cycle 212: tertiary alkylamine apex-bend softness
+213	2026-08-09T16:03:18Z	66a94ffd	0	0.905997	1.000371	2.198700	1.0000	1	127.9	cycle 213: remove redundant retained-secant rank gate
+214	2026-08-09T16:08:30Z	257f27c0	0	0.906568	1.000371	2.198700	1.0000	1	112.8	cycle 214: terminal-fluorine bend class calibration
+215	2026-08-09T16:14:06Z	30f5611a	0	0.905145	1.000371	2.198766	1.0000	1	114.3	cycle 215: direct positive interior Newton solve
+216	2026-08-09T16:19:03Z	062c0748	0	0.910329	1.000129	8.432212	1.0000	1	53.1	cycle 216: amide-nitrogen apex-bend softness
+217	2026-08-09T16:23:13Z	e2d10491	0	0.906247	1.000371	2.198700	1.0000	1	114.9	cycle 217: symmetric projected constraint curvature
+218	2026-08-09T16:28:23Z	7632a4a1	0	0.903610	0.999943	7.553109	1.0000	0	52.0	cycle 218: oxo sulfur-nitrogen conjugated torsions
+219	2026-08-09T16:39:12Z	34ac69ec	0	0.911215	1.000606	2.198823	1.0000	1	114.3	cycle 219: requested-boundary trust growth anchor
+220	2026-08-09T16:43:01Z	805ff7c8	0	0.907746	1.000371	2.198700	1.0000	1	113.2	cycle 220: locally-long terminal heavy-arm softness
+221	2026-08-09T16:47:48Z	64a9afdb	0	0.905997	1.000371	2.198700	1.0000	1	113.2	cycle 221: permutation-invariant tied MIS derivative
+222	2026-08-09T16:53:52Z	ca5eeb38	0	0.904589	1.000371	2.198858	1.0000	1	128.3	cycle 222: relative-contraction two-coordinate nitrogen pi centers
+223	2026-08-09T17:00:20Z	91106dd2	0	0.907579	0.999868	1.855928	1.0000	0	121.3	cycle 223: live-length Badger stretch composition
+224	2026-08-09T17:05:54Z	946a9ba5	1	0.901776	1.001037	2.198700	1.0000	1	121.3	cycle 224: free-dimension normalized opening trust radius
+225	2026-08-09T17:17:43Z	40dca53d	0	0.904013	1.001037	2.198946	1.0000	1	124.6	cycle 225: geodesic transport of retained thermal secant
+226	2026-08-09T17:22:42Z	c9c50962	1	0.887155	1.000801	8.432370	1.0000	1	42.5	cycle 226: one-sided redundant torsion multiplicity normalization
+227	2026-08-09T17:31:16Z	18d06f7c	0	0.882739	1.000601	14.658129	1.0000	1	45.9	cycle 227: rigid-regime trust growth rate transfer
+228	2026-08-09T17:37:11Z	d8877eaf	0	1000.000000	-1.000000	-1.000000	-1.0000	0	43.7	cycle 228: planar-attached terminal symmetry rotor softness
+229	2026-08-09T17:41:46Z	98d637e1	0	0.887067	1.000795	8.432370	1.0000	1	49.0	cycle 229: spectral-absolute live secant metric
+230	2026-08-09T17:47:22Z	225d8565	0	0.888497	1.001270	2.322090	1.0000	1	118.5	cycle 230: conjugated amide carbon-nitrogen stretch curvature
+231	2026-08-09T17:51:27Z	991b8dcc	0	0.887155	1.000801	8.432370	1.0000	1	51.3	cycle 231: defer structural secant learning after opening step
+232	2026-08-09T17:56:09Z	4f1d2eba	0	0.887491	1.000801	8.432370	1.0000	1	42.5	cycle 232: one-sided opening steric contact MIS bound
+233	2026-08-09T18:06:44Z	2e14c475	0	0.885712	1.000795	8.432432	1.0000	1	46.9	cycle 233: decoupled passive-gradient geodesic transport
+234	2026-08-09T18:14:16Z	5c5470da	1	0.886488	1.000801	8.432370	1.0000	1	44.8	cycle 234: terminal-heavy free-rotor steric curvature
+235	2026-08-09T18:26:53Z	3ca0f368	0	0.889723	1.000795	8.432444	1.0000	1	54.8	cycle 235: primitive-family balanced global curvature sizing
+236	2026-08-09T18:31:16Z	36b9f11d	0	0.886777	1.000795	8.432370	1.0000	1	42.4	cycle 236: grow trust only from boundary-active proposals
+237	2026-08-09T18:35:23Z	79a4f08b	1	0.885474	1.000702	8.432370	1.0000	1	39.7	cycle 237: recognize acyl oxygen conjugation
+238	2026-08-09T18:43:15Z	0dd3a0da	0	0.880774	1.000697	8.432488	1.0000	1	37.7	cycle 238: guard multisecant cross-response signs
+239	2026-08-09T18:48:50Z	57a3bb23	0	0.885977	1.000565	8.432370	1.0000	1	38.4	cycle 239: transfer reciprocal steric coordinates
+240	2026-08-09T18:51:49Z	596e0332	0	0.885837	1.000702	8.432370	1.0000	1	39.4	cycle 240: expire opening radius boost after use
+241	2026-08-09T18:54:33Z	9ba3ce8e	0	0.885121	1.000565	8.432370	1.0000	1	38.7	cycle 241: stiffen acyl oxygen stretches
+242	2026-08-09T18:58:49Z	0b37b0f1	0	0.884978	1.000697	8.432370	1.0000	1	40.4	cycle 242: transfer spectral absolute update metric
+243	2026-08-09T19:09:33Z	ccc46044	0	0.885474	1.000702	8.432370	1.0000	1	38.3	cycle 243: preserve optimizer state after calculator refusal
+244	2026-08-09T19:15:00Z	c7215e7b	0	0.885474	1.000702	8.432370	1.0000	1	39.7	cycle 244: transfer global sizing across cold chart rebuilds
+245	2026-08-09T19:22:40Z	dcbdd72e	0	0.885270	1.000702	8.432370	1.0000	1	38.6	cycle 245: freeze update metric before sizing observation
+246	2026-08-09T19:26:51Z	3627eaec	0	0.885581	1.000702	8.432370	1.0000	1	38.4	cycle 246: exclude terminal symmetry axes from free rotor census
+247	2026-08-09T19:31:04Z	c57ad12d	0	0.879751	1.000529	8.432370	1.0000	1	39.5	cycle 247: transfer relative bond strain MIS metric
+248	2026-08-09T19:36:23Z	141127bc	0	0.884743	1.000743	0.000880	1.0000	1	104.2	cycle 248: normalize energy amplitude by free dimension
+249	2026-08-09T19:43:06Z	1b77d3ed	0	0.886252	1.000702	8.432370	1.0000	1	38.8	cycle 249: transfer hypercoordinate angle redundancy normalization
+250	2026-08-09T19:47:05Z	12f13c1e	1	0.884371	1.000697	8.432370	1.0000	1	37.3	cycle 250: transfer post-projection passive gradient synchronization
+251	2026-08-09T19:50:38Z	18ba9c7b	0	0.887779	1.000932	8.432370	1.0000	1	50.0	cycle 251: transfer sizing estimator direction agreement
+252	2026-08-09T19:54:05Z	635fa3e2	0	0.885657	1.000697	8.432370	1.0000	1	38.3	cycle 252: transfer resolved linear dummy chart release
+253	2026-08-09T19:58:45Z	62c67967	1	0.884152	1.000697	8.432370	1.0000	1	37.3	cycle 253: transfer direct positive interior Newton solve
+254	2026-08-09T20:05:10Z	e23fb4cf	0	0.884152	1.000697	8.432370	1.0000	1	39.4	cycle 254: exclude fallback impropers from torsion multiplicity
+255	2026-08-09T20:10:18Z	b0075a23	0	0.883353	1.000697	8.432370	1.0000	1	40.8	cycle 255: extend acyl conjugation to sulfur
+256	2026-08-09T20:14:52Z	5957cd6a	0	0.884462	1.000697	8.432370	1.0000	1	39.4	cycle 256: solve retained TS-BFGS weights directly
+257	2026-08-09T20:21:25Z	b47e55c7	0	0.897043	1.001174	1.652751	1.0000	1	111.2	cycle 257: reject poor thermal model steps
+258	2026-08-09T20:28:38Z	774a58fb	0	0.883112	1.000795	8.432203	1.0000	1	43.5	cycle 258: transfer mass metric backtransform
+259	2026-08-09T20:32:48Z	56bd67f6	0	0.883898	1.000560	8.432370	1.0000	1	38.3	cycle 259: transfer redundant bond formation rebuild
+260	2026-08-09T20:36:34Z	5a1f703d	0	0.884632	1.000697	8.432370	1.0000	1	39.6	cycle 260: predict energy in origin tangent range
+261	2026-08-09T20:39:18Z	e2661f39	0	0.888176	1.000932	8.432399	1.0000	1	48.6	cycle 261: transfer uphill sizing refusal
+262	2026-08-09T20:43:34Z	ff3639c4	0	0.891044	1.000577	8.432370	1.0000	1	40.4	cycle 262: transfer small-ring stretch closure
+263	2026-08-09T20:52:07Z	cbb42138	0	0.884387	1.000697	8.432370	1.0000	1	41.6	cycle 263: transfer branched polyfluorocarbon torsion softness
+264	2026-08-09T20:59:23Z	2d1e7890	0	0.883765	1.000702	8.432370	1.0000	1	37.3	cycle 264: clear retained history across projection
+265	2026-08-09T21:06:33Z	bd728bad	0	0.884322	1.000697	8.432370	1.0000	1	40.6	cycle 265: transfer redundant torsion branch alignment
+266	2026-08-09T21:14:20Z	7f584bc2	0	0.884684	1.000697	8.432370	1.0000	1	39.4	cycle 266: solve scalar TS-BFGS weight directly
+267	2026-08-09T21:20:06Z	fdc45241	0	0.883207	1.000697	8.432370	1.0000	1	42.7	cycle 267: transfer fluorinated carbon bend ranking
+268	2026-08-09T21:30:20Z	369de6f7	0	0.885598	1.000697	8.432370	1.0000	1	43.0	cycle 268: replay negative mode lengthening
+269	2026-08-09T21:37:04Z	500e336c	1	0.879895	1.000697	8.432370	1.0000	1	42.5	cycle 269: seed isolated close contact curvature
+270	2026-08-09T21:44:39Z	902991d2	0	0.885187	1.000697	8.432355	1.0000	1	39.6	cycle 270: gate and damp retained secant replay
+271	2026-08-09T21:51:27Z	d3f2ffd8	0	0.884501	1.001043	6.475289	1.0000	1	55.9	cycle 271: use nonmonotone trust reference
+272	2026-08-09T21:58:25Z	9e65e459	0	0.934788	1.000697	8.432209	1.0000	1	44.6	cycle 272: preserve newest secant under replay
+273	2026-08-09T22:03:40Z	722513f0	0	0.878224	1.000560	8.432370	1.0000	1	40.7	cycle 273: cap automatic hydrogen valence
+274	2026-08-09T22:11:36Z	991d00a8	0	0.880128	1.000697	8.432370	1.0000	1	44.6	cycle 274: require predicted reduction for rho
+275	2026-08-09T22:14:28Z	0c496ac0	0	0.882742	1.000560	8.432370	1.0000	1	39.7	cycle 275: soften terminal heteroatom rotors
+276	2026-08-09T22:20:40Z	09f17226	0	0.885342	1.000697	8.432370	1.0000	1	59.1	cycle 276: soften genuine heavy-halogen stretches
+277	2026-08-09T22:30:55Z	c470dd2b	0	0.879895	1.000697	8.432370	1.0000	1	40.7	cycle 277: omit redundant tetrahedral impropers
+278	2026-08-09T22:36:01Z	d5b870d5	0	0.879575	1.000697	8.432534	1.0000	1	36.3	cycle 278: require neutral sizing crossing
+279	2026-08-09T22:45:56Z	951211da	0	0.881404	1.000697	8.432212	1.0000	1	40.7	cycle 279: respect conjugated torsion curvature sign
+280	2026-08-09T22:54:24Z	a4f373a6	0	0.880419	1.000697	8.432370	1.0000	1	45.1	cycle 280: choose transverse linear improper axis
+281	2026-08-09T23:00:22Z	55aea094	0	0.950289	1.000697	8.432242	1.0000	1	55.7	cycle 281: scale only the analytic Hessian reference
+282	2026-08-09T23:04:24Z	daf08816	0	0.882024	1.000697	8.432380	1.0000	1	54.2	cycle 282: stiffen sulfonyl nitrogen bends
+283	2026-08-09T23:10:34Z	875c08f0	0	0.879895	1.000697	8.432370	1.0000	1	63.3	cycle 283: separate projection repair from trust magnitude
+284	2026-08-09T23:17:43Z	3d3cb18b	0	0.879895	1.000697	8.432370	1.0000	1	57.8	cycle 284: cap automatic halogen valence
+285	2026-08-09T23:21:18Z	c8855657	0	0.879929	1.000697	8.432370	1.0000	1	49.5	cycle 285: freeze update metric before sizing
+286	2026-08-09T23:31:38Z	cac8bff7	1	0.879692	1.000697	8.432370	1.0000	1	59.9	cycle 286: stiffen imide nitrogen bends
+287	2026-08-09T23:39:33Z	29d4b625	0	0.882226	1.001071	1.652764	1.0000	1	204.9	cycle 287: project passive gradient transport
+288	2026-08-09T23:50:27Z	ab764c1c	0	0.879924	1.000560	8.432370	1.0000	1	40.7	cycle 288: stiffen contracted imine stretches
+289	2026-08-09T23:58:30Z	e5859759	0	0.879886	1.000697	8.432370	1.0000	1	47.4	cycle 289: scope direct solve to interior steps
+290	2026-08-10T00:01:30Z	6ebc520a	0	1000.000000	-1.000000	-1.000000	-1.0000	0	62.0	cycle 290: seed latent hydrogen bond curvature
+291	2026-08-10T00:05:43Z	a7b999b5	0	0.879762	1.000697	8.432370	1.0000	1	57.7	cycle 291: reduce energy curvature algebra
+292	2026-08-10T00:11:36Z	12fdcef6	0	0.879692	1.000697	8.432370	1.0000	1	58.6	cycle 292: canonicalize Wilson basis signs
+293	2026-08-10T00:16:53Z	c858d2d4	0	0.879692	1.000697	8.432370	1.0000	1	43.8	cycle 293: align contact Wilson pullback rank
+294	2026-08-10T00:20:04Z	7d30d500	0	0.881590	1.000697	8.432370	1.0000	1	46.1	cycle 294: reset trust radius on chart rebuild
+295	2026-08-10T00:26:31Z	be0b00ed	0	0.880697	1.000697	8.432370	1.0000	1	49.3	cycle 295: stiffen contracted nitrogen double bond
+296	2026-08-10T00:31:20Z	29f4b64b	0	0.881777	1.001174	1.652772	1.0000	1	111.3	cycle 296: stiffen contracted nitro nitrogen bends
+297	2026-08-10T00:41:41Z	8821b7d1	0	0.881437	1.000595	8.432370	1.0000	1	42.8	cycle 297: cap initial oxygen valence
+298	2026-08-10T00:44:35Z	394e0ec7	0	0.885317	1.000795	8.432284	1.0000	1	55.9	cycle 298: canonicalize automatic bond order
+299	2026-08-10T00:49:56Z	3c624141	0	0.879692	1.000697	8.432370	1.0000	1	39.5	cycle 299: reassociate trust prediction
+300	2026-08-10T00:52:58Z	097931c2	0	0.879692	1.000697	8.432370	1.0000	1	57.8	cycle 300: normalize transport by physical atoms
+301	2026-08-10T00:56:50Z	796823ca	0	0.880135	1.000697	8.432370	1.0000	1	40.7	cycle 301: recognize phosphoryl oxygen torsions
+302	2026-08-10T01:01:45Z	6433b84b	0	0.879327	1.000697	8.432370	1.0000	1	63.1	cycle 302: replay reflected observation model
+303	2026-08-10T01:06:47Z	6e7b7efe	0	0.881115	1.000697	8.432370	1.0000	1	46.3	cycle 303: stiffen contracted alkene stretches
+304	2026-08-10T01:11:06Z	a28a7e83	0	0.880000	1.000697	8.432370	1.0000	1	64.4	cycle 304: use actual free opening dimension
+305	2026-08-10T01:16:12Z	cc173d42	0	0.879763	1.000697	8.432370	1.0000	1	40.7	cycle 305: stiffen disulfide torsion axes
+306	2026-08-10T01:22:56Z	fb51b121	0	0.879692	1.000697	8.432370	1.0000	1	56.9	cycle 306: read frozen trust model directly
+307	2026-08-10T01:27:29Z	db7d1834	0	0.880592	1.000560	8.432370	1.0000	1	49.3	cycle 307: stiffen guanidine carbon bends
+308	2026-08-10T01:31:31Z	d5724c2a	0	1000.000000	-1.000000	-1.000000	-1.0000	0	89.0	cycle 308: project live update metric
+309	2026-08-10T01:35:52Z	2461042d	0	0.880160	1.000697	8.432370	1.0000	1	50.5	cycle 309: condition near-linear torsion trust
+310	2026-08-10T01:39:28Z	85d4ecf2	0	0.879331	1.000697	8.432370	1.0000	1	40.7	cycle 310: recognize azo torsion conjugation
+311	2026-08-10T01:48:17Z	6d805a10	0	0.887830	1.000795	8.432192	1.0000	1	69.3	cycle 311: stiffen planar ring bond stretches
+312	2026-08-10T01:55:25Z	163f3e19	0	0.879639	1.000697	8.432370	1.0000	1	49.4	cycle 312: repair quasi-Newton secant residual
+313	2026-08-10T01:58:42Z	a4d92430	0	0.882983	1.000795	8.432370	1.0000	1	76.6	cycle 313: stiffen carboxyl carbon bends
+314	2026-08-10T02:08:31Z	77959f09	0	0.879692	1.000697	8.432370	1.0000	1	59.0	cycle 314: add directional halogen bond coordinates
+315	2026-08-10T02:14:29Z	2945d108	0	0.884684	1.000932	8.432368	1.0000	1	48.6	cycle 315: apply sizing after Hessian assimilation
+316	2026-08-10T02:24:18Z	ac02b3ab	0	0.879622	1.000697	8.432370	1.0000	1	40.7	cycle 316: stiffen ring ester oxygen bends
+317	2026-08-10T02:32:05Z	5de605ee	0	0.879942	1.000697	8.432370	1.0000	1	41.7	cycle 317: guard realized descent sign
+318	2026-08-10T02:43:02Z	1f186f70	0	0.879692	1.000697	8.432370	1.0000	1	41.8	cycle 318: rebuild changed linear dummy centers
+319	2026-08-10T02:50:35Z	a75315bb	0	0.883682	1.001273	2.198655	1.0000	1	112.9	cycle 319: transfer contracted nitrogen pi topology
+320	2026-08-10T02:54:54Z	3d802036	0	0.880946	1.000697	8.432370	1.0000	1	57.8	cycle 320: require positive curvature for trust growth
+321	2026-08-10T02:58:47Z	c868d909	0	0.877513	1.000697	8.432488	1.0000	1	37.3	cycle 321: transfer retained cross-response guard
+322	2026-08-10T03:04:26Z	6c7bba89	1	0.879545	1.000697	8.432370	1.0000	1	41.8	cycle 322: transfer acyclic ether bend stiffness
+323	2026-08-10T03:08:02Z	4a718834	0	0.879775	1.000697	8.432370	1.0000	1	56.9	cycle 323: transfer PSB for negative secants
+324	2026-08-10T03:10:59Z	fc6dc9cd	0	0.879529	1.000560	8.432370	1.0000	1	56.8	cycle 324: transfer acyl oxygen stretch stiffness
+325	2026-08-10T03:15:09Z	6c3385c6	0	0.879541	1.000560	8.432370	1.0000	1	59.0	cycle 325: transfer redundant bond formation rebuild
+326	2026-08-10T03:20:28Z	f10f4d96	0	0.880533	1.000697	8.432432	1.0000	1	45.4	cycle 326: decouple passive geodesic transport
+327	2026-08-10T03:26:05Z	13cad8fe	0	0.879666	1.000697	8.432370	1.0000	1	38.4	cycle 327: transfer sizing across chart rebuilds
+328	2026-08-10T03:29:41Z	8a3e29ec	0	0.881580	1.001174	1.652772	1.0000	1	107.8	cycle 328: recognize aryl oxygen conjugation
+329	2026-08-10T03:33:25Z	af8dfb3e	0	0.879545	1.000697	8.432370	1.0000	1	40.9	cycle 329: predict trust in endpoint free space
+330	2026-08-10T03:36:41Z	5f2723f9	0	0.879639	1.000560	8.432370	1.0000	1	41.8	cycle 330: cap automatic hydrogen valence
+331	2026-08-10T03:39:14Z	a32de8dc	0	0.877488	1.000697	8.432488	1.0000	1	39.6	cycle 331: combine retained cross-response sign guard
+332	2026-08-10T03:45:43Z	c5c5b72f	0	0.879012	1.000697	8.432370	1.0000	1	44.3	cycle 332: transfer acyl sulfur conjugation
+333	2026-08-10T03:53:39Z	ce587136	0	0.880831	1.000697	8.432370	1.0000	1	42.8	cycle 333: release resolved linear dummy charts
+334	2026-08-10T03:55:54Z	69e0bf24	0	0.880349	1.000697	8.432370	1.0000	1	57.7	cycle 334: transfer spectral absolute update metric
+335	2026-08-10T03:59:32Z	9c08d65a	0	0.880281	1.000560	8.432370	1.0000	1	39.4	cycle 335: transfer reciprocal steric coordinates
+336	2026-08-10T04:01:57Z	849263e1	0	0.880294	1.000697	8.432370	1.0000	1	56.7	cycle 336: floor rigid trust at opening scale
+337	2026-08-10T04:05:02Z	65766abe	0	0.878822	1.000697	8.432370	1.0000	1	58.8	cycle 337: transfer fluorinated bend ranking
+338	2026-08-10T04:10:11Z	8e3528ab	0	0.880730	1.000697	8.432370	1.0000	1	43.3	cycle 338: refine direct proposal residual
+339	2026-08-10T04:13:20Z	c02a3818	0	0.881229	1.000697	8.432383	1.0000	1	38.4	cycle 339: clear terminal retained history
+340	2026-08-10T04:15:48Z	a6d7826b	0	0.879688	1.000697	8.432610	1.0000	1	41.5	cycle 340: generalize long bond scaling
+341	2026-08-10T04:19:32Z	0eaee2cc	0	0.879545	1.000697	8.432370	1.0000	1	58.8	cycle 341: soften acyclic thioether bends
+342	2026-08-10T04:24:46Z	01faf783	0	1000.000000	-1.000000	-1.000000	-1.0000	0	60.9	cycle 342: add directional hydrogen-bond coordinates (train ODE error)
+343	2026-08-10T04:31:02Z	00f05b03	0	0.880936	1.000657	8.432370	1.0000	1	42.8	cycle 343: stiffen saturated alcohol bends
+344	2026-08-10T04:34:19Z	6f77e03c	0	0.953091	1.000697	8.432242	1.0000	1	62.9	cycle 344: scale only analytic Hessian prior
+345	2026-08-10T04:38:03Z	d774d695	1	0.879032	1.000697	8.432370	1.0000	1	41.8	cycle 345: share positive proposal factorization
+346	2026-08-10T04:46:13Z	affcce51	0	0.883674	1.001035	2.321507	1.0000	1	183.9	cycle 346: stiffen contracted sulfonyl bends
+347	2026-08-10T04:51:32Z	f11d0b8d	0	0.879501	1.000697	8.432370	1.0000	1	38.3	cycle 347: use qr TS-BFGS weights
+348	2026-08-10T04:55:15Z	e4dc3cfb	0	0.879195	1.000560	8.432179	1.0000	1	42.7	cycle 348: complete amide torsion topology
+349	2026-08-10T04:57:54Z	80d76b0a	0	0.878572	1.000697	8.432370	1.0000	1	41.7	cycle 349: fuse sizing estimates in log space
+350	2026-08-10T05:03:47Z	35366867	0	0.880218	1.000697	8.432370	1.0000	1	40.7	cycle 350: separate geodesic connection products
+351	2026-08-10T05:06:46Z	3681568b	0	0.879290	1.000697	8.432370	1.0000	1	48.5	cycle 351: symmetrize update correction locally
+352	2026-08-10T05:09:59Z	99f30619	0	0.879032	1.000697	8.432370	1.0000	1	40.7	cycle 352: align constraint correction solver
+353	2026-08-10T05:14:51Z	edb43446	0	0.880281	1.000560	8.432370	1.0000	1	40.7	cycle 353: share spectral proposal reconstruction
+354	2026-08-10T05:17:54Z	8153a9ed	0	0.879032	1.000697	8.432370	1.0000	1	57.8	cycle 354: reassociate projected force observation
+355	2026-08-10T05:21:14Z	2ffa85c8	0	0.888892	1.000625	8.432306	1.0000	1	65.0	cycle 355: use scale-safe bond norm
+356	2026-08-10T05:25:37Z	0c3fb004	0	0.879547	1.000697	8.432370	1.0000	1	56.7	cycle 356: stiffen urea carbon bends
+357	2026-08-10T05:31:22Z	9835ec5a	0	0.879369	1.000697	8.432370	1.0000	1	48.8	cycle 357: repair quasi-Newton secant residual
+358	2026-08-10T05:40:45Z	aed08d2e	0	0.880094	1.000560	8.432370	1.0000	1	56.9	cycle 358: use divide-and-conquer Hessian eigensystem
+359	2026-08-10T05:45:49Z	fee06bcd	0	0.885253	1.000800	8.432265	1.0000	1	72.3	cycle 359: use chordal torsion retraction
+360	2026-08-10T05:50:22Z	a380d1c3	1	0.878270	1.000697	8.432370	1.0000	1	46.4	cycle 360: stiffen contracted phosphorus nitrogen stretches
+361	2026-08-10T05:59:03Z	98af11b7	0	0.887761	1.001278	1.856009	1.0000	1	119.5	cycle 361: retract covalent bonds multiplicatively
+362	2026-08-10T06:06:25Z	c9515432	0	0.878896	1.000560	8.432370	1.0000	1	46.2	cycle 362: project Hessian action first
+363	2026-08-10T06:16:02Z	6f6c97c1	1	0.877927	1.000697	8.432370	1.0000	1	39.8	cycle 363: stiffen terminal thiophosphoryl stretches
+364	2026-08-10T06:20:39Z	7b89939b	0	0.885267	1.000697	8.432306	1.0000	1	40.7	cycle 364: hold terminal curvature scale
+365	2026-08-10T06:27:40Z	a155f4ad	0	0.877927	1.000697	8.432370	1.0000	1	40.6	cycle 365: pull back gradients through Wilson factors
+366	2026-08-10T06:36:41Z	5b905c9e	0	0.877374	1.000697	8.432370	1.0000	1	38.4	cycle 366: replay log-domain sizing fusion
+367	2026-08-10T06:44:22Z	ee0f21ec	0	0.879028	1.000565	8.432370	1.0000	1	38.3	cycle 367: bisect reflected MIS boundary roots
+368	2026-08-10T06:48:48Z	1d11ec7c	0	0.877927	1.000697	8.432370	1.0000	1	40.4	cycle 368: stiffen acyclic peroxide torsions
+369	2026-08-10T06:56:37Z	b878ddc	0	0.875898	1.000697	8.432209	1.0000	1	39.3	cycle 369: isolate low-rho corrective secants
+370	2026-08-10T07:03:23Z	b73a6cc	0	0.884946	1.001272	2.212256	1.0000	1	121.4	cycle 370: retract bond angles by spherical chord
+371	2026-08-10T07:13:05Z	fe6f79d3	0	0.876889	1.000697	8.432370	1.0000	1	40.7	cycle 371: stiffen acyclic pyramidal-nitrogen N-N torsions
+372	2026-08-10T07:18:14Z	d5253050	0	0.900564	1.000696	8.432204	1.0000	1	44.6	cycle 372: replay retained secants chronologically
+373	NO_RUN_HEADER	6b7c38f1	0	1000.000000	-1.000000	-1.000000	-1.0000	0	0.0	cycle 373: factor projected opening Hessian (infra failure before validation: SSH timeout)
+374	2026-08-10T07:29:35Z	4cf316fe	0	0.881946	1.001174	1.652772	1.0000	1	116.0	cycle 374: stiffen exocyclic aryl sulfur torsions
+375	2026-08-10T07:37:27Z	2dcd2298	0	0.877927	1.000697	8.432370	1.0000	1	39.4	cycle 375: canonicalize Hessian eigenvector signs
+376	2026-08-10T20:25:13Z	289895e1	1	0.874967	1.001136	4.151656	1.0000	1	117.1	cycle 376: retain redundant primitive curvature
+377	2026-08-10T20:31:00Z	75bfccff	0	0.874967	1.001136	4.151656	1.0000	1	114.9	cycle 377: read full primitive trust model
+378	2026-08-10T20:36:59Z	f1c7581b	0	0.875274	1.001136	4.151656	1.0000	1	121.2	cycle 378: apply positive update action directly
+379	2026-08-10T20:51:50Z	10b924f1	0	0.875234	1.001136	4.151656	1.0000	1	110.4	cycle 379: accelerate confirmed interior tails
+380	2026-08-10T20:59:15Z	26eb6a36	0	0.873650	1.001136	4.151656	1.0000	1	114.3	cycle 380: stiffen tert-butyl carbon bends
+381	2026-08-10T21:13:20Z	4f954100	0	0.876735	1.001136	4.151656	1.0000	1	115.0	cycle 381: add saturated six-ring pucker distances
+382	2026-08-10T21:19:06Z	3a250112	0	1000.000000	-1.000000	-1.000000	-1.0000	0	128.6	cycle 382: learn curvature only thermally
+383	2026-08-10T21:30:35Z	816468de	0	0.875144	1.001136	4.151656	1.0000	1	117.0	cycle 383: remove rigid force gauge
+384	2026-08-10T21:36:24Z	f9d06f39	0	0.875233	1.001136	4.151656	1.0000	1	115.4	cycle 384: canonicalize endpoint secants
+385	2026-08-10T21:47:48Z	31bb4775	0	0.875575	1.001136	4.151661	1.0000	1	124.7	cycle 385: stiffen tertiary amine torsions
+386	2026-08-10T21:54:25Z	deefef52	0	0.875528	1.001136	4.151656	1.0000	1	127.4	cycle 386: canonicalize geodesic orientation
+387	2026-08-10T22:07:27Z	57f8fcf0	0	0.875051	1.001136	4.151656	1.0000	1	111.3	cycle 387: isolate auxiliary contact coordinates
+388	2026-08-10T22:22:39Z	b7507e76	0	0.874734	1.001136	4.151656	1.0000	1	112.2	cycle 388: stiffen acid hydroxyl bends
+389	2026-08-10T22:43:00Z	892f2c75	0	0.874879	1.001136	4.151656	1.0000	1	111.2	cycle 389: solve retained compatibility scalar directly
+390	2026-08-10T22:48:32Z	3dd68914	0	0.872528	1.000469	4.151624	1.0000	1	119.4	cycle 390: soften articulation center bends
+391	2026-08-10T22:57:02Z	3bef2fa9	0	0.880722	1.000900	4.151659	1.0000	1	122.5	cycle 391: complete gradients in seed metric
+392	2026-08-10T23:06:49Z	3d4d09c7	0	0.877292	1.001136	4.151656	1.0000	1	121.2	cycle 392: observe torsion secants by circular chord
+393	2026-08-10T23:15:31Z	69e2c93b	0	1000.000000	-1.000000	-1.000000	-1.0000	0	110.4	cycle 393: pivot Wilson backtransform columns
+394	2026-08-10T23:22:44Z	77e07edc	0	0.876850	1.001157	4.151656	1.0000	1	114.3	cycle 394: stiffen saturated bridgehead bends
+395	2026-08-10T23:38:18Z	4fa67cff	0	0.874967	1.001136	4.151656	1.0000	1	113.2	cycle 395: key constraint caches by activity
+396	2026-08-10T23:45:54Z	8c12f434	1	0.872064	1.000769	6.475308	1.0000	1	56.2	cycle 396: replay collective ring distances
+397	2026-08-10T23:52:24Z	271bda1f	0	0.867665	0.999992	8.432189	1.0000	0	53.8	cycle 397: compose articulation bend compliance
+398	2026-08-10T23:59:37Z	29ceaab9	0	0.872064	1.000769	6.475308	1.0000	1	53.8	cycle 398: replay full model trust readout
+399	2026-08-11T00:03:20Z	39df133a	0	0.868617	1.000534	6.475319	1.0000	1	92.3	cycle 399: replay projected passive transport
+400	2026-08-11T00:09:31Z	4fabed4d	0	0.867030	1.000686	6.475308	1.0000	1	56.9	cycle 400: compose relative bond strain metric
+401	2026-08-11T00:16:19Z	1f8cc0e3	0	0.872064	1.000769	6.475308	1.0000	1	55.9	cycle 401: certify joint curvature by Cholesky
+402	2026-08-11T00:21:14Z	70eab628	0	0.872064	1.000769	6.475308	1.0000	1	57.3	cycle 402: measure convergence on physical atoms
+403	2026-08-11T00:24:56Z	f7c9ba28	1	0.869954	1.000769	6.475372	1.0000	1	54.2	cycle 403: replay downhill-only sizing evidence
+404	2026-08-11T00:30:43Z	66a32128	0	0.869798	1.000769	6.475348	1.0000	1	61.6	cycle 404: stiffen cyclic ether bends
+405	2026-08-11T00:40:30Z	9cbb62ba	0	0.870215	1.000769	6.475372	1.0000	1	52.7	cycle 405: continue positive Cholesky proposal path
+406	2026-08-11T00:46:14Z	40e6f033	0	0.871643	1.000769	6.475372	1.0000	1	53.8	cycle 406: stiffen fused ring junction torsions
+407	2026-08-11T00:52:52Z	63f26cc1	0	0.869776	1.000769	6.475374	1.0000	1	55.9	cycle 407: bridge one concave thermal secant
+408	2026-08-11T00:59:25Z	46168333	1	0.867475	1.000715	6.475372	1.0000	1	58.3	cycle 408: soften divalent heavy arm bends
+409	2026-08-11T01:05:39Z	21aa670c	0	0.867263	1.000715	6.475296	1.0000	1	55.8	cycle 409: use thermal local box dual
+410	2026-08-11T01:12:59Z	88a4733	0	0.868351	1.000715	6.475372	1.0000	1	56.2	cycle 410: complete isolated contact curvature
+411	2026-08-11T01:22:29Z	056aed7	0	0.898115	1.001047	4.151632	1.0000	1	125.7	cycle 411: transport learned curvature feasibly
+412	2026-08-11T01:26:22Z	038bb7a	0	0.866904	1.000715	6.475372	1.0000	1	61.1	cycle 412: shape steric contact wall curvature
+413	NO_RUN_HEADER	d7c469c6	0	1000.000000	-1.000000	-1.000000	-1.0000	0	0.0	cycle 413: add balanced articulation centroid (infra failure before validation: SSH timeout)
+414	NO_RUN_HEADER	5e06db77	0	1000.000000	-1.000000	-1.000000	-1.0000	0	0.0	cycle 414: soften divalent angle vertices (infra failure before validation: SSH timeout)
+415	NO_RUN_HEADER	5385ecd9	0	1000.000000	-1.000000	-1.000000	-1.0000	0	0.0	cycle 415: add balanced articulation torsion (infra failure before validation: SSH timeout)
+416	2026-08-11T02:16:30Z	270625e0	0	0.871785	1.000715	6.475367	1.0000	1	54.9	cycle 416: hold terminal curvature scale
+417	2026-08-11T02:23:02Z	8bb46fa4	0	0.868139	1.000681	6.475384	1.0000	1	108.2	cycle 417: admit flexible-path steric contacts
+418	2026-08-11T02:26:37Z	3739d4fd	0	0.872388	1.000715	6.475372	1.0000	1	56.9	cycle 418: extrapolate realized contracting steps
+419	2026-08-11T02:31:07Z	ae72e430	0	0.860274	1.000479	6.475310	1.0000	1	54.2	cycle 419: certify large-drop sizing evidence
+420	2026-08-10T23:36:26Z	a79638d5	0	0.867503	1.000715	6.475372	1.0000	1	54.1	cycle 420: solve retained compatibility directly
+421	2026-08-10T23:41:09Z	a54d115b	0	0.868182	1.000715	6.475372	1.0000	1	55.1	cycle 421: extend diffuse arm softness to trivalent endpoints
+422	2026-08-10T23:47:20Z	b220d420	0	0.867321	1.000715	6.475302	1.0000	1	56.8	cycle 422: realize full ring system centroids
+423	2026-08-10T23:58:52Z	0de30841	0	0.860274	1.000479	6.475310	1.0000	1	55.2	cycle 423: certify large sizing observations by anharmonicity
+424	2026-08-11T00:10:05Z	fbc16354	0	0.867475	1.000715	6.475372	1.0000	1	57.3	cycle 424: stiffen halogenated ether bends
+425	2026-08-11T00:20:07Z	901c06d2	0	0.861393	1.000623	8.432270	1.0000	1	50.8	cycle 425: seed opening radius from model demand
+426	2026-08-11T00:30:32Z	c726e558	0	0.867299	1.000715	6.475372	1.0000	1	54.1	cycle 426: exclude false phosphorus ring torsions
+427	2026-08-11T00:39:34Z	b717299e	0	0.859911	1.000570	8.432210	1.0000	1	46.9	cycle 427: add heavy scaffold breathing coordinate
+428	2026-08-11T00:55:03Z	12d2a51b	0	0.867810	1.000715	6.475314	1.0000	1	56.0	cycle 428: transport retained curvature with servo scale
+429	2026-08-11T01:00:17Z	64476c99	0	1000.000000	-1.000000	-1.000000	-1.0000	0	281.1	cycle 429: refresh inter-ring pair membership
+430	2026-08-11T01:12:42Z	889a609b	0	0.865165	1.000531	6.475335	1.0000	1	90.4	cycle 430: follow instantaneous geodesic metric
+431	2026-08-11T01:23:23Z	744c393d	0	0.891642	1.000163	8.432193	1.0000	1	52.0	cycle 431: span longest heavy scaffold path
+432	2026-08-11T01:31:31Z	92407056	0	1000.000000	-1.000000	-1.000000	-1.0000	0	151.2	cycle 432: learn residual structured curvature
+433	2026-08-11T04:48:50Z	bf8f297e	0	0.867569	1.000715	6.475376	1.0000	1	81.7	cycle 433: orient nearby ring planes
+434	2026-08-11T02:01:22Z	b8328389	0	0.867849	1.001081	4.151656	1.0000	1	113.6	cycle 434: certify thermal trust holds by gradient response
+435	2026-08-11T02:08:57Z	bfa4b8f6	0	0.867475	1.000715	6.475372	1.0000	1	71.7	cycle 435: avoid redundant contact reprojection
+436	2026-08-11T02:14:43Z	652ef03f	0	0.867475	1.000715	6.475372	1.0000	1	84.0	cycle 436: refuse wrong-sign sizing evidence
+437	2026-08-11T02:19:16Z	a4a366a4	0	0.867475	1.000715	6.475372	1.0000	1	82.9	cycle 437: factor reflected interior proposals
+438	2026-08-11T02:28:15Z	6e0349d3	0	0.870142	1.000795	6.475302	1.0000	1	104.1	cycle 438: stiffen terminal carbon hydrogen stretches
+439	2026-08-11T02:35:05Z	88bcd520	0	0.867475	1.000715	6.475372	1.0000	1	80.2	cycle 439: normalize torsion evaluation
+440	2026-08-11T02:45:01Z	5b7a39d5	1	0.867135	1.000715	6.475372	1.0000	1	79.1	cycle 440: soften simple thioamide bends
+441	2026-08-11T02:57:03Z	96b848f6	0	0.867135	1.000715	6.475372	1.0000	1	79.6	cycle 441: use exact ring centroid norm
+442	2026-08-11T03:07:25Z	d948a7f2	0	0.865692	1.000770	6.475372	1.0000	1	84.6	cycle 442: refresh rigid analytic curvature
+443	2026-08-11T03:17:35Z	e3655571	0	0.865569	1.000715	6.475348	1.0000	1	109.9	cycle 443: regularize indefinite proposals with RFO
+444	2026-08-11T03:33:39Z	80770735	0	0.867094	1.000715	6.475394	1.0000	1	71.0	cycle 444: fit persistent soft-mode anharmonicity
+445	2026-08-11T03:52:29Z	9451eb19	0	1000.000000	-1.000000	-1.000000	-1.0000	0	168.3	cycle 445: add distributed articulation twist
+446	2026-08-11T04:07:24Z	b3f6d96b	0	0.871773	1.000715	6.475372	1.0000	1	74.5	cycle 446: extend heavy torsion arm size
+447	2026-08-11T04:16:43Z	57cdddd3	0	0.867135	1.000715	6.475372	1.0000	1	63.7	cycle 447: avoid inter-ring contact double seed
+448	2026-08-11T04:26:47Z	bb0494db	1	0.866879	1.000715	6.475362	1.0000	1	78.5	cycle 448: shorten signed-model gradient overshoot
+449	2026-08-11T04:41:50Z	b4b991f5	0	0.866555	1.000715	6.475362	1.0000	1	94.0	cycle 449: stiffen rotatable nitrogen oxygen torsions
+450	2026-08-11T04:50:41Z	a518a960	0	0.865469	1.000680	6.475297	1.0000	1	78.7	cycle 450: undo catastrophic uphill steps
+451	2026-08-11T05:08:17Z	e80c3ab7	0	0.867212	1.000736	6.475362	1.0000	1	65.6	cycle 451: soften sulfate ester oxygen bends
+452	2026-08-11T05:17:56Z	2b3796ad	0	0.866879	1.000715	6.475362	1.0000	1	75.5	cycle 452: canonicalize constraint multipliers
+453	2026-08-11T05:30:34Z	89272da7	0	0.867426	1.000480	6.475362	1.0000	1	81.6	cycle 453: stiffen tertiary lactam bends
+454	2026-08-11T05:44:16Z	94e3b878	0	0.866879	1.000715	6.475362	1.0000	1	71.0	cycle 454: report solved restricted magnitude
+455	2026-08-11T05:53:19Z	4159fc8c	1	0.866540	1.000715	6.475362	1.0000	1	58.0	cycle 455: stiffen tertiary thiolactam bends
+456	2026-08-11T06:00:25Z	65658706	0	0.866540	1.000715	6.475362	1.0000	1	80.4	cycle 456: freeze observed Hessian snapshot
+457	2026-08-11T06:07:02Z	1938c2e9	0	0.867635	1.000715	6.475362	1.0000	1	79.3	cycle 457: stiffen nonfolded methylamine bends
+458	2026-08-11T06:16:05Z	6c358d0e	0	0.866700	1.000715	6.475362	1.0000	1	73.1	cycle 458: hold trust after unexpected descent
+459	2026-08-11T06:27:24Z	70c7c89c	0	0.867156	1.000715	6.475333	1.0000	1	63.4	cycle 459: stiffen exocyclic aryl oxygen torsions
+460	2026-08-11T06:39:21Z	80cac62c	0	1000.000000	-1.000000	-1.000000	-1.0000	0	100.5	cycle 460: pull back live Hessian frame
+461	2026-08-11T06:48:45Z	6971efb8	0	0.865914	1.000680	6.475309	1.0000	1	63.1	cycle 461: bound trust growth by agreement
+462	2026-08-11T06:55:43Z	c96bcdba	0	0.867990	1.000812	6.475362	1.0000	1	75.9	cycle 462: soften terminal lone pair rotors
+463	2026-08-11T07:11:26Z	698e0c7d	0	0.866540	1.000715	6.475362	1.0000	1	62.7	cycle 463: repair transformed secant residual
+464	2026-08-11T07:19:27Z	80cd7ede	0	0.866556	1.000715	6.475362	1.0000	1	73.0	cycle 464: relax dummy dihedral trust throttle
+465	2026-08-11T07:38:26Z	238e3baa	0	0.864109	1.000715	6.475320	1.0000	1	69.1	cycle 465: soften divalent angle vertices
+466	2026-08-11T07:53:16Z	3f58a2e6	0	0.865555	1.000681	6.475362	1.0000	1	58.1	cycle 466: latentize steric contact rows
+467	2026-08-11T08:23:37Z	0135febb	0	0.866540	1.000715	6.475362	1.0000	1	77.1	cycle 467: reuse proposal reduced state for ray certificate
+468	2026-08-11T08:41:16Z	1a0274fb	0	0.866661	1.000715	6.475362	1.0000	1	72.0	cycle 468: freeze Hessian update metric at proposal state
+469	2026-08-11T08:49:01Z	00e5ac5f	0	0.871935	1.000769	6.475362	1.0000	1	82.7	cycle 469: soften diffuse phosphorus carbon torsions
+470	2026-08-11T09:00:06Z	785c0443	0	0.868347	1.000715	6.475295	1.0000	1	65.6	cycle 470: stiffen aza aromatic carbon bends
+471	2026-08-11T09:07:39Z	92ce9eb	0	1000.000000	-1.000000	-1.000000	-1.0000	0	47.7	cycle 471: transfer steric contact radius 0.93
+472	2026-08-11T09:16:30Z	828741c	0	0.866540	1.000715	6.475362	1.0000	1	80.9	cycle 472: veto trust growth after stiff realization
+473	2026-08-11T09:26:27Z	75f01d60	1	0.863851	1.000715	6.475362	1.0000	1	71.1	cycle 473: soften near-linear dummy bends
+474	2026-08-11T09:41:35Z	84280949	0	0.865712	1.000715	6.475327	1.0000	1	66.5	cycle 474: hold growth after ray shortening
+475	2026-08-11T09:55:24Z	6efab8dc	0	0.867475	1.000715	6.475286	1.0000	1	55.9	cycle 475: balance secant metric by primitive family
+476	2026-08-11T10:06:02Z	7a1df811	0	0.864215	1.000715	6.475362	1.0000	1	52.7	cycle 476: stiffen cumulenic carbon nitrogen stretches
+477	2026-08-11T10:12:34Z	4d1e4171	0	0.864293	1.000715	6.475362	1.0000	1	54.9	cycle 477: compete with signed stationarity proposal
+478	2026-08-11T10:21:47Z	a6d7a348	0	0.863851	1.000715	6.475362	1.0000	1	55.3	cycle 478: synchronize ODE chart guards
+479	2026-08-11T10:25:57Z	7f34dc54	0	0.863851	1.000715	6.475362	1.0000	1	55.1	cycle 479: soften strained disulfide bends
+480	2026-08-11T10:38:42Z	81ad7018	0	0.872814	1.000624	8.432181	1.0000	1	56.9	cycle 480: freeze the ODE connection at step origin
+481	2026-08-11T10:49:49Z	d53a384	0	0.863907	1.000715	6.475362	1.0000	1	53.8	cycle 481: use compact SVD Wilson state
+482	2026-08-11T10:55:05Z	e974433	0	0.863851	1.000715	6.475362	1.0000	1	54.8	cycle 482: hot restart after extreme model mismatch
+483	2026-08-11T11:12:36Z	f8c92e34	1	0.861468	1.000715	6.475362	1.0000	1	63.3	cycle 483: avoid stiffening diffuse ring axes
+484	2026-08-11T11:22:52Z	c86d6d5b	0	0.862411	1.000715	6.475362	1.0000	1	62.4	cycle 484: whiten secants by spectral absolute curvature
+485	2026-08-11T11:27:10Z	e80fd4ad	0	0.861524	1.000715	6.475362	1.0000	1	57.2	cycle 485: honor signed ray energy minimum
+486	2026-08-11T11:52:49Z	48a6493	0	0.861351	1.000715	6.475362	1.0000	1	55.1	cycle 486: soften branched polyfluorocarbon torsions
+487	2026-08-11T12:03:05Z	48c007e	0	0.861468	1.000715	6.475362	1.0000	1	54.8	cycle 487: canonicalize projection coordinate deltas
+488	2026-08-11T12:09:52Z	fcff3eb	0	0.860724	1.000715	6.475362	1.0000	1	54.8	cycle 488: soften phosphate ester bends
+489	2026-08-11T12:18:59Z	495cd1d	0	0.861468	1.000715	6.475362	1.0000	1	57.4	cycle 489: reject nonfinite calculator states
+490	2026-08-11T12:25:12Z	e3d3df6	0	1000.000000	-1.000000	-1.000000	-1.0000	0	50.7	cycle 490: add molecular span coordinate
+491	2026-08-11T12:33:51Z	71e7c35	0	0.861468	1.000715	6.475362	1.0000	1	52.8	cycle 491: require monotone constraint projection
+492	2026-08-11T12:37:58Z	d233c12	0	0.861468	1.000715	6.475362	1.0000	1	55.2	cycle 492: rebuild on Wilson rank transition
+493	2026-08-11T12:42:12Z	0548db1	0	0.867459	1.001052	4.151654	1.0000	1	119.0	cycle 493: normalize tetrahedral bend redundancy
+494	2026-08-11T12:53:19Z	06556a2	0	0.861468	1.000715	6.475362	1.0000	1	52.8	cycle 494: retain compact fluorine stretch curvature
+495	2026-08-11T12:56:44Z	cd0f8f1	0	0.862943	1.001081	4.151656	1.0000	1	130.9	cycle 495: require model-local thermal amplitude
+496	2026-08-11T13:08:46Z	b180319	0	0.861304	1.000715	6.475362	1.0000	1	54.8	cycle 496: preserve Cartesian passive state across projection
+497	2026-08-11T13:16:46Z	843aff1	0	0.861468	1.000715	6.475362	1.0000	1	53.8	cycle 497: complete diffuse ring-axis element scope
+498	2026-08-11T16:31:26Z	bffcd5f	0	0.861468	1.000715	6.475362	1.0000	1	57.3	cycle 498: guard learned Hessian publication
+499	2026-08-11T16:35:36Z	d02140a	0	0.861608	1.000715	6.475362	1.0000	1	55.1	cycle 499: keep solved steps strictly feasible
+500	2026-08-11T16:40:33Z	5748f0d	0	0.864089	1.000715	6.475342	1.0000	1	62.0	cycle 500: stiffen ring azine nitrogen bends
+501	2026-08-11T13:46:49Z	df99235	0	0.861468	1.000715	6.475362	1.0000	1	56.3	cycle 501: guard nonfinite trust prediction
+502	2026-08-11T14:03:41Z	85877f9	0	0.861238	1.000715	6.475328	1.0000	1	55.2	cycle 502: stiffen contracted aryl chloride stretches
+503	2026-08-11T14:15:19Z	991a286	0	0.856968	1.000049	6.475362	1.0000	1	57.3	cycle 503: couple resonance linked carbon nitrogen stretches
+504	2026-08-11T14:22:36Z	efd4540	0	0.872258	1.000715	6.475362	1.0000	1	55.2	cycle 504: restart model after refused concave secants
+505	2026-08-11T14:28:42Z	60c1d72	0	0.861449	1.000714	6.475321	1.0000	1	53.8	cycle 505: soften inter ring bridge torsions
+506	2026-08-11T14:42:37Z	dbb7736	0	0.861983	1.000715	6.475362	1.0000	1	63.7	cycle 506: stiffen acyclic amidine nitrogen bends
+507	2026-08-11T14:49:48Z	e8eff66	0	0.867183	1.000715	6.475361	1.0000	1	85.7	cycle 507: loosen geodesic relative tolerance
+508	2026-08-11T15:05:40Z	82bb81a	0	0.861468	1.000715	6.475362	1.0000	1	79.6	cycle 508: stiffen trigonal boron bends
+509	2026-08-11T15:13:59Z	210aa4d	0	0.861942	1.000715	6.475491	1.0000	1	79.3	cycle 509: connect bridged ring centroids
+510	2026-08-11T15:19:45Z	f3d46e0	0	0.861468	1.000715	6.475362	1.0000	1	72.3	cycle 510: ignore null secant history

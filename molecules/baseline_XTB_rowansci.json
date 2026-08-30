@@ -1,0 +1,177 @@
+{
+  "abemaciclib": {
+    "converged": true,
+    "final_energy": -15.92000182228126,
+    "force_calls": 17,
+    "initial_energy": -15.888577265871257,
+    "n_atoms": 69
+  },
+  "acalabrutinib": {
+    "converged": true,
+    "final_energy": -14.49608163724284,
+    "force_calls": 20,
+    "initial_energy": -14.458413782582845,
+    "n_atoms": 58
+  },
+  "apalutamide": {
+    "converged": true,
+    "final_energy": -11.753952782291526,
+    "force_calls": 18,
+    "initial_energy": -11.721975799251528,
+    "n_atoms": 48
+  },
+  "apixaban": {
+    "converged": true,
+    "final_energy": -14.413098999546252,
+    "force_calls": 16,
+    "initial_energy": -14.368337213026244,
+    "n_atoms": 59
+  },
+  "brexpiprazole": {
+    "converged": true,
+    "final_energy": -13.481510361264414,
+    "force_calls": 16,
+    "initial_energy": -13.45237145852441,
+    "n_atoms": 58
+  },
+  "cariprazine": {
+    "converged": true,
+    "final_energy": -12.777957463487597,
+    "force_calls": 24,
+    "initial_energy": -12.751520928067599,
+    "n_atoms": 60
+  },
+  "dapagliflozin": {
+    "converged": true,
+    "final_energy": -12.045083456691522,
+    "force_calls": 15,
+    "initial_energy": -12.030318830781537,
+    "n_atoms": 53
+  },
+  "empagliflozin": {
+    "converged": true,
+    "final_energy": -13.275636187117682,
+    "force_calls": 24,
+    "initial_energy": -13.256808688897689,
+    "n_atoms": 58
+  },
+  "enzalutamide": {
+    "converged": true,
+    "final_energy": -11.581769413600012,
+    "force_calls": 18,
+    "initial_energy": -11.554503899730005,
+    "n_atoms": 48
+  },
+  "ibrutinib": {
+    "converged": true,
+    "final_energy": -13.961996590012939,
+    "force_calls": 20,
+    "initial_energy": -13.91732958068294,
+    "n_atoms": 57
+  },
+  "lenalidomide": {
+    "converged": true,
+    "final_energy": -7.91422362912147,
+    "force_calls": 13,
+    "initial_energy": -7.893848903891473,
+    "n_atoms": 32
+  },
+  "lenvatinib": {
+    "converged": true,
+    "final_energy": -12.031227318120832,
+    "force_calls": 31,
+    "initial_energy": -12.001157373960831,
+    "n_atoms": 49
+  },
+  "lisdexamphetamine": {
+    "converged": true,
+    "final_energy": -9.338574125595038,
+    "force_calls": 15,
+    "initial_energy": -9.325332775185021,
+    "n_atoms": 44
+  },
+  "nintedanib": {
+    "converged": true,
+    "final_energy": -17.40543530945439,
+    "force_calls": 30,
+    "initial_energy": -17.36016926884438,
+    "n_atoms": 73
+  },
+  "olaparib": {
+    "converged": true,
+    "final_energy": -13.287221596962844,
+    "force_calls": 22,
+    "initial_energy": -13.234988964792839,
+    "n_atoms": 55
+  },
+  "osimertinib": {
+    "converged": true,
+    "final_energy": -16.377827346079304,
+    "force_calls": 33,
+    "initial_energy": -16.33936089770932,
+    "n_atoms": 70
+  },
+  "palbociclib": {
+    "converged": true,
+    "final_energy": -14.58129626155186,
+    "force_calls": 20,
+    "initial_energy": -14.541300102871851,
+    "n_atoms": 62
+  },
+  "paliperidone_palmitate": {
+    "converged": true,
+    "final_energy": -22.828703175419108,
+    "force_calls": 66,
+    "initial_energy": -22.78392694554911,
+    "n_atoms": 105
+  },
+  "pomalidomide": {
+    "converged": true,
+    "final_energy": -7.991981601476961,
+    "force_calls": 14,
+    "initial_energy": -7.973018681806953,
+    "n_atoms": 31
+  },
+  "ribociclib": {
+    "converged": true,
+    "final_energy": -14.376210764459486,
+    "force_calls": 24,
+    "initial_energy": -14.327609657929488,
+    "n_atoms": 62
+  },
+  "rivaroxaban": {
+    "converged": true,
+    "final_energy": -11.355425508894065,
+    "force_calls": 33,
+    "initial_energy": -11.317870106944063,
+    "n_atoms": 47
+  },
+  "tafamidis": {
+    "converged": true,
+    "final_energy": -7.043782614442024,
+    "force_calls": 9,
+    "initial_energy": -7.026879813722026,
+    "n_atoms": 27
+  },
+  "upadacitinib": {
+    "converged": true,
+    "final_energy": -10.73533125918399,
+    "force_calls": 15,
+    "initial_energy": -10.697008936293994,
+    "n_atoms": 46
+  },
+  "venetoclax": {
+    "converged": true,
+    "final_energy": -25.86468912538818,
+    "force_calls": 172,
+    "initial_energy": -25.752046635378157,
+    "n_atoms": 111
+  },
+  "zanubrutinib": {
+    "converged": true,
+    "final_energy": -15.22575396948949,
+    "force_calls": 23,
+    "initial_energy": -15.182051911159494,
+    "n_atoms": 64
+  }
+}

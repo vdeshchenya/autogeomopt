@@ -1,0 +1,16 @@
+export REMOTE_SSH_HOST=
+export REMOTE_VALIDATE_HOST=
+export REMOTE_REDIS_HOST=localhost
+export REMOTE_REDIS_PORT=6392
+export REMOTE_REPO=/home/opt_problem_sv250
+export REMOTE_MOLECULES_DIR=/home/opt_problem_sv250/molecules
+export REMOTE_STAGE_ROOT=/home/opt_problem_sv250_eval
+export REMOTE_CONDA_SH=/home/miniconda3/etc/profile.d/conda.sh
+export REMOTE_CONDA_ENV=autogeomopt
+export REMOTE_PYTHON=/home/miniconda3/envs/autogeomopt/bin/python
+export RALPH_BIN=/Users/user/.local/bin/ralph
+export CODEX_BIN=/Applications/ChatGPT.app/Contents/Resources/codex
+export CODEX_MODEL=gpt-5.6-sol
+export CODEX_REASONING_EFFORT=xhigh
+export ALLOW_REMOTE_RALPH_ACTIVE=1
+export SESSION_NAME=local-codex-autoresearch-20260809-strict-valid-sella250-gpt56-sol-xhigh
