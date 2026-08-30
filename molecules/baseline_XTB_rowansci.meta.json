@@ -1,0 +1,220 @@
+{
+  "artifact": {
+    "canonical_json_sha256": "898d3933d1c0538559dfcfd6ab4ca82a3344258aa4aab0a2a14a597bafe6c2ff",
+    "path": "baseline_XTB_rowansci.json",
+    "record_count": 25,
+    "sha256": "87357c7916dc3044033c725ca7518e3de9744bb6ae6a44ce9af03cacd58774a3"
+  },
+  "code": {
+    "files": {
+      "aggregate_sha256": "50a7975e5d180c672431c24f5005659c10fc14d92e25fd468f6404e76db3f698",
+      "file_count": 8,
+      "files": [
+        {
+          "path": "molecules/04_rowansci_sella.py",
+          "sha256": "ffb24004d4eb4edad908f86c646bb291197049a870613e872421ddc6dcba271f"
+        },
+        {
+          "path": "molecules/02_openmm.py",
+          "sha256": "934dc449ecd81ba9c30a8fee54f2b7c0488e79559eb5f758c8539a635a1f0f64"
+        },
+        {
+          "path": "molecules/03_sella.py",
+          "sha256": "cf5f2699f4765d46ecef3455470724ae5d822a28a8fde43f503bd6f0e9572cf3"
+        },
+        {
+          "path": "molecules/sella_wrapper.py",
+          "sha256": "c77cd5260d0fe00dff5582dc7d3df309b12f9b20c165d380360dcae6c6322095"
+        },
+        {
+          "path": "molecules/provenance.py",
+          "sha256": "f87dd5dd073e5e98d49cd443873fa263c391f20970a021fbe7e05768f07f86ea"
+        },
+        {
+          "path": "molecules/../convergence.py",
+          "sha256": "4dd335de8dfe384d7666e44b93d716745b1d9dc94b1cfcae443fdd0eaba2fd07"
+        },
+        {
+          "path": "molecules/../utils.py",
+          "sha256": "eb7f60e08260f7a374cbcc976ed50b8cda8478c37a3a3e45b1049da2a6f0d7cf"
+        },
+        {
+          "path": "molecules/../xtb_molecular_system.py",
+          "sha256": "a7e2b52b096e7e2793f44b89222f806bb2ad9b873a4f82c4846cccda67d93b92"
+        }
+      ]
+    },
+    "git": {
+      "commit": "687295fdc2937cb69b1349a8076f07fddabfb7f8",
+      "dirty": true,
+      "status_sha256": "c53d0be7a734977ba0be318851084664b2685d7e7a6e9d7dbd31a2666bcda0be"
+    }
+  },
+  "configuration": {
+    "max_force_calls": 200,
+    "method": "GFN2-xTB",
+    "minimize_molecules": true,
+    "openmm_max_iterations": 1000,
+    "openmm_platform": "Reference",
+    "openmm_tolerance": 10.0,
+    "workers": 46,
+    "xtb_accuracy": 0.2,
+    "xtb_threads_per_process": 1
+  },
+  "created_at_utc": "2026-08-05T21:25:43.832198+00:00",
+  "environment": {
+    "conda_default_env": "autogeomopt",
+    "conda_prefix": "autogeomopt",
+    "locks": {
+      "aggregate_sha256": "a8444a5bb530cbc057269a467723ce53ffd4dbcd7d6508b495aa30ee9e307f63",
+      "file_count": 1,
+      "files": [
+        {
+          "path": "conda-lock.yml",
+          "sha256": "f6377fa37168b07d65e17fd286fdffb526b6f7eb6bebee552bc5f897a0a9e2e3"
+        }
+      ]
+    },
+    "packages": {
+      "ase": "3.29.0",
+      "numpy": "2.4.6",
+      "openff-toolkit": "0.18.1",
+      "openmm": "8.5.2",
+      "rdkit": "2025.9.6",
+      "sella": "2.5.0",
+      "threadpoolctl": null,
+      "xyz2mol": "0.1.2"
+    },
+    "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 16:50:00) [GCC 14.3.0]",
+    "xtb": {
+      "path": "xtb",
+      "sha256": "501ec733416ad294c464ab33bbee1cffe00ce99d68922f1a93e13907e0c55347",
+      "version_output": "-----------------------------------------------------------      \n     |                   =====================                   |     \n     |                           x T B                           |     \n     |                   =====================                   |     \n     |                         S. Grimme                         |     \n     |          Mulliken Center for Theoretical Chemistry        |     \n     |                    University of Bonn                     |     \n      -----------------------------------------------------------      \n\n   * xtb version 6.6.1 (8d0f1dd) compiled by 'conda@1efc2f54142f' on 2023-08-01\n\nnormal termination of xtb"
+    }
+  },
+  "failures": [],
+  "inputs": {
+    "aggregate_sha256": "dd209f806d851afc05f1c26bf6ccfb697063849b958d96169939f06624f96842",
+    "file_count": 25,
+    "files": [
+      {
+        "path": "xyz_rowansci_benchmark/abemaciclib.xyz",
+        "sha256": "3aba8276526f857afc41efb8a4f9be790c189a300e6e79d299595feb7758ff1b"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/acalabrutinib.xyz",
+        "sha256": "2529b156bde67afdcbfe3e43f19cf436ff11aabc9b63965a9229fe8510eabe05"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/apalutamide.xyz",
+        "sha256": "78c4a4cd856c0606eb41a10a88af66135ac8b9ebc9b25b6295f443d76a142f35"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/apixaban.xyz",
+        "sha256": "21015cfc6d2fb8cbb5d9408981097484245e06b09395461752ee2291820d1eef"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/brexpiprazole.xyz",
+        "sha256": "793564a7b5a03a4484c27577c935c00b2e8e37355248f1ab14d4fd373514f6b5"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/cariprazine.xyz",
+        "sha256": "02b4c1a8fc5860d2ef5d5ee1fff3f4035c86620b25244e3568b38db96e18ee87"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/dapagliflozin.xyz",
+        "sha256": "a248cdbb145deb45e42ca6968f2c4f7e3fcf0fab1519bb6dd677c40730f42ecc"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/empagliflozin.xyz",
+        "sha256": "5dced95c8d3747d8195670a834c7adb36f6fa82e60979fce60fc467a4f36e94b"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/enzalutamide.xyz",
+        "sha256": "72181b15037b9b1cd1e7c2604df0d3fa9f2df59c317f843f9f1cf8f2abd97262"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/ibrutinib.xyz",
+        "sha256": "dae1ca3aa261f3c723a28d219db54261c539f51238a23e3775051dff00cbacf6"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/lenalidomide.xyz",
+        "sha256": "34dc6d9976def1900845498d451b7cd2d6f04e35e11f80dbe60c50b85226eae2"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/lenvatinib.xyz",
+        "sha256": "473ce2e9ce4d3aa1c790235a732f591f6252af50c54e4282c6bd50efaea5e4f6"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/lisdexamphetamine.xyz",
+        "sha256": "5a3cbeaaed6753d8c59d401818d6194efaaaa26c3c8b7fba182a357095220ad4"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/nintedanib.xyz",
+        "sha256": "4123a491309a3f49f79f0984666f4fc34e6e9b8219f10095c88e45406c1b60e6"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/olaparib.xyz",
+        "sha256": "8f483bb1ff578b31aefc6f30cabe493bdb374485a3a0f6dff6132560a1061700"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/osimertinib.xyz",
+        "sha256": "3a369393f48c9e88efeefcb556caf44f47e5eedb49b1c7fbd5589c1bcd5d44a6"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/palbociclib.xyz",
+        "sha256": "365db71b454927aca1bccb8c2547828a6ed2a7cfd3ac92aed07f312bd566a5b3"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/paliperidone_palmitate.xyz",
+        "sha256": "dac71e8ff687780bab7f013faaeabbac5a7288df6133fc4ee6f2579b590b4e63"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/pomalidomide.xyz",
+        "sha256": "f8eaa0a60c45139b062be66df63478924fe2ef46370e8f477a52d4204f784f75"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/ribociclib.xyz",
+        "sha256": "174391b82dc697c03bef866e3729c61b35cd7562c532b56dee7705669e123424"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/rivaroxaban.xyz",
+        "sha256": "fdb1a23c4bca573005bd8262241a68a5b01036ffbe0b635d9fabbbffdd2b0d91"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/tafamidis.xyz",
+        "sha256": "190b2849fe2ac1a929a9b608e09c264a2eb7ff9bd057a0d528a5b8c3e8e5aa41"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/upadacitinib.xyz",
+        "sha256": "aa4de87544d61dd1acfe4d89082781b8e9bb7091acd93e8a007c904af52c4879"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/venetoclax.xyz",
+        "sha256": "f46aeefb15d42116a67e7c5c0834aaad7e6ea9398c5d64ed2ec8d01616368a60"
+      },
+      {
+        "path": "xyz_rowansci_benchmark/zanubrutinib.xyz",
+        "sha256": "8dce7cce6afed5436285d8ed77c79111b28f6b3398b80600d7c6e20c31604597"
+      }
+    ]
+  },
+  "runtime": {
+    "command": [
+      "python",
+      "04_rowansci_sella.py"
+    ],
+    "machine": "x86_64",
+    "platform": "Linux-5.15.0-170-generic-x86_64-with-glibc2.35",
+    "thread_environment": {
+      "BLIS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OMP_THREAD_LIMIT": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "working_directory": "molecules"
+  },
+  "schema_version": 1
+}
