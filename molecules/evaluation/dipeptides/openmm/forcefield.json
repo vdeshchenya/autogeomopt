@@ -1,0 +1,6 @@
+{
+  "constraints": null,
+  "forcefield": "amber14-all.xml",
+  "nonbonded_method": "NoCutoff",
+  "protein_parameters": "amber14/protein.ff14SB.xml"
+}

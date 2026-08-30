@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+.virtual_documents/
+
+# macOS
+.DS_Store
+
+# Molecule dataset files
+molecules/data/
+molecules/openmm/
+molecules/xyz_rowansci_benchmark/
+
+# Generated example outputs
+examples/*_optimized.xyz
